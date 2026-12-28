@@ -16,6 +16,14 @@ image: /photos/things-to-do-1400.webp
 
 The best Scottsdale things to do change with the hour and the month. Walk the McDowell Sonoran Preserve early in the morning. Tour Taliesin West with a timed ticket. Spend hot afternoons in a museum or aquarium. Save Old Town for the evening, and time it for Thursday ArtWalk.
 
+**At a glance**
+
+- **Best free activity:** the McDowell Sonoran Preserve, with over 230 miles of trails.
+- **Best paid tour:** Taliesin West, at $44 for an adult from October to May.
+- **Best free evening:** Thursday ArtWalk, from 7 to 9 p.m.
+- **Best hot-day plan:** OdySea Aquarium and Butterfly Wonderland, on one site.
+- **Biggest 2027 events:** January 23 to 31, February 8 to 14, and spring training from February 19.
+
 We checked prices, hours and closures on December 28, 2026. This is desk research, so confirm the day you want on the official page.
 
 ## What are the main things to do in Scottsdale?
@@ -43,6 +51,30 @@ These are the easiest free plans:
 - Visit the galleries during ArtWalk on Thursdays, from 7 to 9 p.m.
 - Ride the [free city trolley](https://www.scottsdaleaz.gov/trolley) on a weekday.
 - Let small children run at the Railroad Park playgrounds.
+
+## What are the best things to do in Scottsdale with kids?
+
+Start with the Railroad Park, the aquarium and a resort pool. McCormick-Stillman Railroad Park covers 30 acres and costs nothing to enter. OdySea Aquarium and Butterfly Wonderland fill a hot afternoon. A resort with slides or a sand beach can take care of a whole day.
+
+| Family stop | Why children like it | Cost guide |
+|---|---|---|
+| [Railroad Park](https://therailroadpark.com/), 7301 E. Indian Bend Road | Train rides, playgrounds and a model railroad building | Free entry, paid rides |
+| [OdySea Aquarium](https://www.odyseaaquarium.com/) | Indoor marine animals | Ticketed, with late-day discounts at times |
+| [Butterfly Wonderland](https://butterflywonderland.com/) | Over 60 butterfly species in one conservatory | Ticketed, with combination offers |
+| Grand Hyatt Scottsdale pools | Ten pools, a tall slide and a sand beach | Day pass from $45 adult, $35 child |
+| Great Wolf Lodge | An indoor water park | Day pass from $55 |
+
+The pool prices come from [Experience Scottsdale's day pass list](https://www.experiencescottsdale.com/stories/post/best-hotel-pools-for-non-guests/). Book the pool for a weekday, because weekend passes sell out and cost more.
+
+## What events are on in Scottsdale in early 2027?
+
+Three large events run between late January and late March 2027. Barrett-Jackson fills WestWorld from January 23 to 31. The WM Phoenix Open runs from February 8 to 14. Spring training games start on February 19. Hotels, restaurants and rideshares all get busier around them.
+
+- **[Barrett-Jackson](https://www.experiencescottsdale.com/event/barrett-jackson-2027-scottsdale-auction/374418/):** over 2,000 vehicles cross the block at 16601 N. Pima Road. Gates usually open at 8 a.m.
+- **[WM Phoenix Open](https://www.experiencescottsdale.com/event/wm-phoenix-open/374417/):** the golf tournament plays at TPC Scottsdale, 17020 N. Hayden Road.
+- **[Spring training](https://www.mlb.com/press-release/press-release-mlb-announces-2027-spring-training-schedule):** the San Francisco Giants play home games at Scottsdale Stadium, 7408 E. Osborn Road.
+
+Not a fan of crowds? Visit in the first half of January, or in April after the games end.
 
 ## What should you do when it is too hot?
 
@@ -75,6 +107,18 @@ Choose a short, signed trail and check its status the same morning. The city pos
 
 Carry more water than you think you need. Bring a map, sturdy shoes and sun cover, and turn back early if the heat builds.
 
+### Where to start in the preserve
+
+Gateway Trailhead at 18333 N. Thompson Peak Parkway has water, restrooms and the Bajada Nature Trail. Lost Dog Wash also has water and an accessible trail. Granite Mountain and Fraesfield have no drinking water, so fill up first.
+
+### How much water to carry
+
+The city's hiking advice is about five ounces of water every 15 minutes. That is 20 ounces an hour, or 40 ounces for a two-hour walk. Turn around when half of it is gone.
+
+### If you want a harder climb
+
+[Pinnacle Peak Park](https://www.scottsdaleaz.gov/parks/pinnacle-peak-park) has a two-mile trail each way, with about 1,300 feet of total climbing. It sits at 26802 N. 102nd Way. The trail does not loop, so you return the same way.
+
 ## Frequently asked questions
 
 ### What is there to do in Scottsdale at night?
@@ -88,5 +132,21 @@ Yes, days are mild, with a normal high near 66 degrees. Some attractions close e
 ### Can you visit Scottsdale without a car?
 
 Yes, if you stay in or near Old Town and use rideshare for longer trips. The free trolley runs on weekdays only.
+
+### What is Scottsdale best known for?
+
+Scottsdale is known for resorts, golf, spas, Old Town and the McDowell Sonoran Preserve. The preserve alone covers more than 30,500 acres.
+
+### What can you do in Scottsdale with kids?
+
+Try McCormick-Stillman Railroad Park, OdySea Aquarium, Butterfly Wonderland and a resort pool day. The Railroad Park is free to enter.
+
+### How much is Taliesin West?
+
+The audio tour costs $44 for an adult and $22 for youth from October to May. Tickets are timed and can sell out in holiday weeks.
+
+### When is the best time to visit Scottsdale?
+
+March, April, October and November give you warm days and mild evenings. Late January to March also brings the largest crowds and events.
 
 Tell us your dates and who is coming. We can turn a [question about your trip](/contact/#guide) into the next guide.

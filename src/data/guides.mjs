@@ -37,7 +37,19 @@ const md = new Marked({
   },
 });
 // The page template prints the H1, so a leading "# Title" is dropped.
-export const render = (body) => md.parse(body.replace(/^\s*# .+\n/, ''));
+// The first paragraph is the direct answer. A list under "**At a glance**" becomes a panel.
+export const render = (body) => md.parse(body.replace(/^\s*# .+\n/, ''))
+  .replace('<p>', '<p class="guide-lead">')
+  .replace(/<p><strong>At a glance<\/strong><\/p>\s*(<ul>.*?<\/ul>)/s, '<section class="glance" aria-labelledby="glance"><p id="glance">At a glance</p>$1</section>');
+// Outside pages a guide links to, in reading order. Paid links are not sources.
+export const sourcesOf = (html) => {
+  const seen = new Map();
+  for (const [, href, text] of html.matchAll(/<a href="(https:[^"]+)"[^>]*>(.*?)<\/a>/g)) {
+    const url = href.replace(/&amp;/g, '&');
+    if (!seen.has(url) && !isAffiliate(url)) seen.set(url, { url, name: plain(text).replace(/^./, (c) => c.toUpperCase()), site: new URL(url).hostname.replace(/^www\./, '') });
+  }
+  return [...seen.values()];
+};
 export const longDate = (d) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 
 // Question and answer pairs as they appear under "Frequently asked questions",

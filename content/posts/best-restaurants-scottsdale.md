@@ -16,6 +16,14 @@ image: /photos/best-restaurants-1400.webp
 
 The best restaurants Scottsdale has right now depend on the night you are planning. FnB suits a dinner built around Arizona produce. ShinBay and Reserve suit a long tasting menu. The Mission works for a lively group in Old Town. Olive & Ivy covers brunch, lunch and a late table.
 
+**At a glance**
+
+- **Best for Arizona produce:** FnB, Old Town, dinner from Tuesday to Saturday.
+- **Best for a tasting menu:** Reserve or ShinBay, both with very few seats.
+- **Best for a group:** The Mission, open until 11 p.m. on Friday and Saturday.
+- **MICHELIN recognition:** five Scottsdale restaurants, one with a Bib Gourmand and none with a star.
+- **Hardest weeks to book:** late January to late March, when three major events overlap with peak season.
+
 This guide sorts restaurants by fit. We did not eat at them for this guide, so we do not score the food. Each pick rests on published hours, menus, locations and outside recognition, checked on December 28, 2026.
 
 ## Which Scottsdale restaurant fits your occasion?
@@ -48,6 +56,22 @@ Chef Charleen Badman has run the kitchen since 2009. The menu leans on Arizona v
 
 Both ask for time and a firm booking. Reserve serves its menu in a small Old Town cottage. ShinBay seats guests twice a night for chef Ken Tanaka's omakase. Ask about cancellation charges before you hand over a card.
 
+## What is each MICHELIN-listed restaurant known for?
+
+Scottsdale's five MICHELIN-listed restaurants cover five different meals. FnB cooks Arizona vegetables. Hush Public House serves relaxed plates in a north Scottsdale shopping center. INDIBAR cooks modern Indian food. Reserve pairs a tasting menu with a deep wine cellar. ShinBay serves omakase, where the chef picks every course.
+
+This table sums up what the inspectors and the tourism office highlighted. Dishes change, so treat them as clues to the style.
+
+| Restaurant | Chef | Signature or strength | MICHELIN status |
+|---|---|---|---|
+| FnB | Charleen Badman | Arizona vegetables and Arizona wine | Bib Gourmand, plus a Mindful Voices award |
+| Hush Public House | Dom Ruggiero | Brown butter squash, Italian beef, date cake | Selected |
+| INDIBAR | Nigel Lobo | Modern Indian cooking | Selected |
+| Reserve | Benjamin Wald | Tasting menu and a cellar of about 8,000 bottles | Selected |
+| ShinBay | Ken Tanaka | Omakase with fish flown in from Japan | Selected |
+
+Reserve's wine director, John Germain, also won the guide's only Sommelier Award across the four states. That makes Reserve the clearest choice if the wine is the point of the evening.
+
 ## Where should you eat in Old Town and North Scottsdale?
 
 Old Town gives you the most choice on foot. North Scottsdale spreads out across shopping centers and resorts, so plan to drive. Pick the area first if anyone in your group plans to drink.
@@ -60,6 +84,36 @@ These are useful starting points in each area:
 - **Paradise Valley:** El Chorro and LON's carry the resort-style evening, in a separate town.
 
 Our guide to [Old Town Scottsdale restaurants](/food-scene/old-town-scottsdale-restaurants/) covers hours and parking block by block. If you want to sit outside, [patio season runs on its own calendar](/food-scene/scottsdale-patio-restaurants/).
+
+## Which classic Scottsdale restaurants are worth knowing?
+
+Three long-running names give you a sense of the area's history. El Chorro has served guests in Paradise Valley since 1937. Sugar Bowl has scooped ice cream in Old Town since 1958. Citizen Public House has anchored a downtown corner since 2011. Each one suits a different part of the day.
+
+Use them this way:
+
+- **[El Chorro](https://elchorro.com/):** dinner from Wednesday to Sunday, plus Sunday brunch, at 5550 E. Lincoln Drive.
+- **[Sugar Bowl](https://www.sugarbowlscottsdale.com/):** an easy Old Town dessert stop with children or grandparents.
+- **[Citizen Public House](https://www.citizenpublichouse.com/):** a sit-down Old Town dinner without a tasting-menu commitment.
+- **[LON's](https://www.hermosainn.com/lons):** a resort dinner at the Hermosa Inn, 5532 N. Palo Cristi Road in Paradise Valley.
+- **[Ocean 44](https://www.ocean44.com/):** seafood and steak at 4748 N. Goldwater Boulevard, with no athletic wear allowed.
+
+## When is it hardest to get a table in Scottsdale?
+
+Late January to late March is the tightest stretch. Tourism peaks from January to April, and three big events land inside that window in 2027. If your dates match one of them, reserve before you book your flights. Outside those weeks, weekday dinners are far easier to find.
+
+| 2027 event | Dates | Pressure point |
+|---|---|---|
+| [Barrett-Jackson auction](https://www.experiencescottsdale.com/event/barrett-jackson-2027-scottsdale-auction/374418/) | January 23 to 31 | North Scottsdale, near WestWorld |
+| [WM Phoenix Open](https://www.experiencescottsdale.com/event/wm-phoenix-open/374417/) | February 8 to 14 | The whole city, with Valentine's Day on the final Sunday |
+| [Spring training](https://www.mlb.com/press-release/press-release-mlb-announces-2027-spring-training-schedule) | From February 19 into late March | Old Town, a short walk from Scottsdale Stadium |
+
+### If you missed the booking window
+
+Ask for a seat at the bar, a table after 8:30 p.m. or a weekday. Two people fit where six cannot, so split a big party if the restaurant allows it.
+
+### If your group is larger than eight
+
+Call instead of using an app. Ask about a set menu, a minimum spend and the final headcount deadline. Get those three answers in an email.
 
 ## What should you confirm before you book?
 
@@ -92,5 +146,17 @@ Book as soon as your dates are firm for winter and spring weekends, when visitor
 ### What is the dress code at Scottsdale restaurants?
 
 Most restaurants do not publish one, and resort casual is a safe guess. Reserve is the exception on this list, so ask before you go.
+
+### Which Scottsdale restaurant has a MICHELIN Bib Gourmand?
+
+FnB in Old Town Scottsdale holds the Bib Gourmand. The award marks good cooking at a fair price.
+
+### Where can you eat brunch in Scottsdale?
+
+Olive & Ivy serves weekend brunch from 10 a.m. to 3 p.m. in Old Town. El Chorro serves Sunday brunch from 9 a.m. to 2 p.m. in Paradise Valley.
+
+### Which Scottsdale restaurants suit a business dinner?
+
+Citizen Public House and Ocean 44 both suit a sit-down client dinner near downtown. Ask for a quieter table when you book, because noise varies by section.
 
 Tell us the occasion you are planning and what is hard to compare. You can [suggest a restaurant question](/contact/#guide) and we will look into it.
