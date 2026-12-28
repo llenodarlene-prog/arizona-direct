@@ -5,7 +5,7 @@ import { join } from 'node:path';
 
 const production = process.env.BUILD_ENV === 'production';
 const pages = readdirSync('dist', { recursive: true }).filter((f) => f.endsWith('.html')).map((f) => ({ f, html: readFileSync(join('dist', f), 'utf8') }));
-const expected = ['', 'about', 'food-scene', 'real-estate', 'home-living', 'wellness-beauty', 'things-to-do', 'local-services', 'business-professionals', 'places', 'contact', 'editorial-standards', 'affiliate-disclosure', 'privacy'];
+const expected = ['', 'about', 'food-scene', 'real-estate', 'home-living', 'wellness-beauty', 'things-to-do', 'local-services', 'business-professionals', 'places', 'contact', 'editorial-standards', 'affiliate-disclosure', 'privacy', 'authors/darlene-aberin'];
 const attr = (html, re) => [...html.matchAll(re)].map((m) => m[1]);
 
 test('every page in the copy document is built', () => {
@@ -59,4 +59,24 @@ test('ids are unique and structured data parses', () => {
 
 test('internal publishing notes and em dashes stay out of the pages', () => {
   for (const { f, html } of pages) assert.doesNotMatch(html, /Publisher note|qualified counsel|Launch Priorities|—/, f);
+});
+
+test('guides carry their author, a stock photo caption and matching FAQ markup', () => {
+  const guides = readdirSync('content/posts').filter((f) => f.endsWith('.md')).map((f) => readFileSync(join('content/posts', f), 'utf8')).filter((t) => /^status: published$/m.test(t));
+  for (const t of guides) {
+    const slug = t.match(/^slug: (.+)$/m)[1];
+    const html = readFileSync(join('dist', slug, 'index.html'), 'utf8');
+    assert.match(html, /<a href="\/authors\/[a-z-]+\/" rel="author">/, `${slug} byline`);
+    if (/^image: \/photos\//m.test(t)) assert.match(html, /<figcaption>Photo: [^<]*Pexels\. Stock image/, `${slug} credit`);
+    const graph = JSON.parse(attr(html, /<script type="application\/ld\+json">(.*?)<\/script>/gs)[0])['@graph'];
+    const faq = graph.find((x) => x['@type'] === 'FAQPage');
+    const asked = (t.split('## Frequently asked questions')[1] ?? '').match(/^### .+$/gm) ?? [];
+    assert.deepEqual((faq?.mainEntity ?? []).map((q) => q.name), asked.map((q) => q.slice(4)), `${slug} FAQ`);
+    assert.ok(graph.some((x) => x['@type'] === 'Person' && x.url), `${slug} author entity`);
+    assert.equal(html.includes('class="paid"') || html.includes('class="disclose"'), /^(sponsored|affiliate): true$/m.test(t), `${slug} disclosure`);
+  }
+});
+
+test('every photo a page asks for is in the build', () => {
+  for (const { f, html } of pages) for (const src of html.matchAll(/\/photos\/[\w-]+\.webp/g)) assert.ok(existsSync(join('dist', src[0])), `${f} -> ${src[0]}`);
 });

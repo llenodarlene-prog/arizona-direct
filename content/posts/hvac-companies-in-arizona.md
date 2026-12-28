@@ -1,0 +1,98 @@
+---
+id: hvac-companies-in-arizona
+title: HVAC companies in Arizona, quotes and rebates compared
+seo_title: HVAC Companies in Arizona: Compare Quotes
+description: Compare HVAC companies in Arizona by license, sizing method and written scope, plus SRP rebate rules and the federal credit that ended.
+slug: home-living/hvac-companies-in-arizona
+category: home-living
+status: published
+author: Darlene Aberin
+published: 2026-12-28
+reviewed: 2026-12-28
+affiliate: false
+sponsored: false
+image: /photos/hvac-1400.webp
+---
+
+Compare HVAC companies in Arizona on three things before price. Check the license, the sizing calculation for your house and the written scope. Get quotes in spring, before the first long heat wave. A tax credit that many quotes still mention has ended for new installs.
+
+We checked licensing rules and rebate terms on December 28, 2026. We have not tested any company, and none paid to appear.
+
+## How do you choose an HVAC company in Arizona?
+
+Start with the license, then judge the quote. Look for R-39, the [residential classification for air conditioning](https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R4-9-103), or a dual license that covers homes. Confirm it on the [Registrar of Contractors site](https://roc.az.gov/before-hire).
+
+R-39 covers installing and repairing home cooling, heating and evaporative systems. It lets the contractor add a circuit to your existing panel. It does not cover replacing the panel, so that job needs an electrician.
+
+## What should an HVAC quote include?
+
+A good quote names the equipment, the size and the work around it. A one-line price hides the parts that go wrong. Ask every company to fill in the same list.
+
+| Quote item | What to look for | Why it helps |
+|---|---|---|
+| Model numbers | Indoor and outdoor units | You can check the efficiency rating |
+| Size in tons | A load calculation, not a guess | Oversized units cycle and cool unevenly |
+| Ductwork | Inspection and repair price | New equipment cannot fix leaking ducts |
+| Permit | Who pulls it | An inspection protects you |
+| Warranty | Parts and labor, separately | Labor is often the shorter one |
+| Total price | Tax and disposal included | Totals are easy to compare |
+
+ENERGY STAR suggests having equipment [checked once it passes ten years](https://www.energystar.gov/saveathome/heating-cooling), or when comfort drops. Age alone is not proof that you need a new system.
+
+## Should you repair or replace your air conditioner?
+
+Repair if the unit is young and the fault is one part. Price a replacement if the unit is old, needs frequent visits or cannot hold temperature. Ask for both prices on the same visit.
+
+These questions separate advice from a sales pitch:
+
+- What failed, and can you show me the reading?
+- What does the repair cost with parts and labor?
+- Is the part under warranty?
+- What would you do if this were a rental you owned?
+- Can I have the old part?
+
+### When the unit fails in July
+
+Take the repair or a temporary unit if you can. Then shop with a clear head. Someone in the house may be at risk from heat, so go somewhere cool first.
+
+### When you have time
+
+Get three quotes between February and April. Your [July power bill](/places/cost-of-living-in-scottsdale/) shows what the old unit costs to run. Companies have more open slots, and you can ask harder questions.
+
+## Which rebates can Arizona homeowners still use?
+
+Your utility decides most of it. SRP's Cool Cash program pays $75 to $225 per ton, up to $1,125, says a [contractor's summary](https://rmiiiaz.com/learning-center/cost/srp-cool-cash-rebate). The amount depends on the type of system, and installs must finish by April 30, 2027.
+
+Contractor sites report that APS ended its equipment rebates on January 1, 2026. Confirm both programs with the utility named on your bill. Do that before you sign, because rules change mid-season.
+
+The [federal home improvement credit](https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit) no longer covers property placed in service after December 31, 2025. If a quote for 2026 or later subtracts it, ask for a corrected total.
+
+A worked example helps. A four-ton single-stage unit at $75 a ton would earn $300. The same size in a variable-speed unit at $225 a ton would earn $900.
+
+## What contract terms protect you?
+
+Jobs over $1,000 need a written contract with the price, dates, deposit and license number. The full list is in our guide to [checking Arizona contractors](/home-living/general-contractors-in-arizona/). Do not pay the balance until the system runs and the permit closes.
+
+Take these steps on installation day:
+
+1. Match the model numbers on the boxes to the quote.
+2. Ask for the start-up readings in writing.
+3. Test every room, not just the hallway.
+4. Register the warranty yourself.
+5. Save the permit and inspection record.
+
+## Frequently asked questions
+
+### What license does an HVAC contractor need in Arizona?
+
+For home systems, look for an R-39 classification or a dual license that covers air conditioning. Check the status on the Registrar of Contractors website.
+
+### When is the best time to replace an AC in Arizona?
+
+Late winter and spring give you more appointment choice and time to compare. Emergency replacements in summer leave you with fewer options.
+
+### Is there still a federal tax credit for a new air conditioner?
+
+No, the home improvement credit excludes property placed in service after December 31, 2025. Ask a tax professional about any other program.
+
+Have two quotes that do not match? [Send us the line that differs](/contact/#guide), without your name or address.

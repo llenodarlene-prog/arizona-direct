@@ -11,6 +11,7 @@ export const GET = () => new Response(JSON.stringify([
   ...nearby.map((a) => doc(a.name.replace(/^the /, ''), '/places/#checks', a.check)),
   doc('Heat and monsoon by month', '/#conditions', 'Weather, temperature, summer, winter, storms, and what each month changes in Arizona.'),
   doc('About Arizona Direct', '/about/', 'Research process, geographic rules, independence, revenue, and corrections.'),
+  doc('Darlene Aberin', '/authors/darlene-aberin/', 'Writer and editor of Arizona Direct. Background, method, and contact details.'),
   doc('Contact Us', '/contact/', 'Suggest a guide, report a correction, share an update, or send a business inquiry.'),
   doc('Editorial Standards', '/editorial-standards/', 'Sources, verification labels, reviews, prices, corrections, and artificial intelligence.'),
   doc('Affiliate Disclosure', '/affiliate-disclosure/', 'Commissions, sponsored content, and editorial independence.'),

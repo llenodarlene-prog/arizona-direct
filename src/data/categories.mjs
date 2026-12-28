@@ -5,7 +5,7 @@ const city = { label: 'City of Scottsdale', url: 'https://www.scottsdaleaz.gov/a
 
 export const categories = [
   {
-    slug: 'food-scene', nav: 'Food Scene', field: 'coral', art: 'food',
+    slug: 'food-scene', nav: 'Food Scene', field: 'coral', art: 'food', photo: 'hub-food',
     title: 'Scottsdale Food Guide by Occasion and Area',
     description: 'Find Scottsdale restaurants by occasion, neighborhood, price, dietary need, and reservation reality with current, practical local context.',
     h1: 'Scottsdale food choices with the details that matter',
@@ -34,7 +34,7 @@ export const categories = [
     finder: { phrase: 'where to eat', verb: 'book', pick: [1, 2, 3] },
   },
   {
-    slug: 'real-estate', nav: 'Real Estate & Moving', field: 'berry', art: 'house',
+    slug: 'real-estate', nav: 'Real Estate & Moving', field: 'berry', art: 'house', photo: 'hub-real-estate',
     title: 'Scottsdale Real Estate and Neighborhood Guide',
     description: 'Compare Scottsdale neighborhoods, housing types, ownership costs, and local market questions before renting, buying, or relocating.',
     h1: 'Understand Scottsdale real estate before you tour',
@@ -56,7 +56,7 @@ export const categories = [
     finder: { phrase: 'where to live', verb: 'tour', pick: [0, 3, 4] },
   },
   {
-    slug: 'home-living', nav: 'Home & Living', field: 'plum', art: 'home',
+    slug: 'home-living', nav: 'Home & Living', field: 'plum', art: 'home', photo: 'hub-home',
     title: 'Scottsdale Home and Living Guide for Desert Conditions',
     description: 'Make smarter Scottsdale home decisions with guides to cooling, pools, roofs, landscaping, maintenance, and Arizona contractor checks.',
     h1: 'Run a Scottsdale home with desert conditions in mind',
@@ -78,7 +78,7 @@ export const categories = [
     finder: { phrase: 'who should fix my home', verb: 'hire', pick: [0, 2, 1] },
   },
   {
-    slug: 'wellness-beauty', nav: 'Wellness & Beauty', field: 'rose', art: 'wellness',
+    slug: 'wellness-beauty', nav: 'Wellness & Beauty', field: 'rose', art: 'wellness', photo: 'hub-wellness',
     title: 'Scottsdale Wellness and Beauty Guide',
     description: 'Compare Scottsdale spas, salons, fitness, and wellness services by credentials, price, policy, location, and practical fit.',
     h1: 'Book Scottsdale wellness and beauty services with context',
@@ -100,7 +100,7 @@ export const categories = [
     finder: { phrase: 'which spa or salon to book', verb: 'book', pick: [0, 1, 2] },
   },
   {
-    slug: 'things-to-do', nav: 'Things to Do', field: 'coral', art: 'trail',
+    slug: 'things-to-do', nav: 'Things to Do', field: 'coral', art: 'trail', photo: 'hub-things',
     title: 'Things to Do in Scottsdale by Season and Area',
     description: 'Plan things to do in Scottsdale with heat-aware timing, location, cost, booking needs, and seasonal alternatives clearly explained.',
     h1: 'Things to do in Scottsdale, matched to the day',
@@ -121,7 +121,7 @@ export const categories = [
     finder: { phrase: 'what to do', verb: 'go', pick: [0, 1, 2] },
   },
   {
-    slug: 'local-services', nav: 'Local Services', field: 'berry', art: 'van',
+    slug: 'local-services', nav: 'Local Services', field: 'berry', art: 'van', photo: 'hub-services',
     title: 'Scottsdale Local Services Compared and Verified',
     description: 'Compare Scottsdale local services by coverage, licensing, price structure, availability, and fit before you call or book.',
     h1: 'Scottsdale local services with fewer unknowns',
@@ -142,7 +142,7 @@ export const categories = [
     finder: { phrase: 'which local service to call', verb: 'pay', pick: [0, 1, 2] },
   },
   {
-    slug: 'business-professionals', nav: 'Business & Professionals', field: 'violet', art: 'office',
+    slug: 'business-professionals', nav: 'Business & Professionals', field: 'violet', art: 'office', photo: 'hub-business',
     title: 'Scottsdale Business and Professional Services Guide',
     description: 'Compare Scottsdale professional services by expertise, credentials, scope, fee model, and local fit for personal or business needs.',
     h1: 'Find Scottsdale professionals by fit, not visibility',
@@ -165,7 +165,7 @@ export const categories = [
 ];
 
 export const places = {
-  slug: 'places', nav: 'Cities & Neighborhoods', field: 'violet', art: 'places',
+  slug: 'places', nav: 'Cities & Neighborhoods', field: 'violet', art: 'places', photo: 'hub-places',
   title: 'Scottsdale Neighborhoods and Arizona City Guides',
   description: 'Understand Scottsdale neighborhoods and nearby Arizona cities through boundaries, daily life, costs, travel patterns, and local tradeoffs.',
   h1: 'Scottsdale neighborhoods and Arizona places explained clearly',

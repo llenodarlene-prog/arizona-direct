@@ -41,7 +41,7 @@ const store = {
   document.addEventListener('keydown', (e) => { if (e.key === '/' && !d.open && !e.target.closest('input,textarea,select')) { e.preventDefault(); open(); } });
 }
 
-/* Hero: one time of day drives every colour in the scene */
+/* Drawn desert: one time of day drives every colour in the scene */
 {
   const hero = $('[data-hero]');
   if (hero) {
@@ -160,15 +160,6 @@ $$('[data-areas]').forEach((el) => {
     };
     bars.forEach((b) => { b.addEventListener('click', () => show(b)); b.addEventListener('focus', () => show(b)); b.addEventListener('pointerenter', (e) => e.pointerType === 'mouse' && show(b)); });
     show(bars[new Date().getMonth()]);
-  }
-}
-
-/* Section index preview */
-{
-  const list = $('[data-index-list]');
-  if (list) {
-    const art = $$('.index-art > div', list);
-    $$('a', list).forEach((a) => ['pointerenter', 'focus'].forEach((ev) => a.addEventListener(ev, () => art.forEach((d, i) => d.classList.toggle('on', i === +a.dataset.i)))));
   }
 }
 
