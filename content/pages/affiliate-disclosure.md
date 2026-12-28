@@ -1,12 +1,30 @@
 ---
 id: affiliate-disclosure
-title: Affiliate Disclosure
+title: Arizona Direct affiliate disclosure
 slug: affiliate-disclosure
 status: published
 schema_type: WebPage
 ---
-# Affiliate Disclosure
+# Arizona Direct affiliate disclosure
 
-Arizona Direct may use affiliate links in selected guides and recommendations. If a reader follows an affiliate link and completes a qualifying purchase or booking, Arizona Direct may receive a commission.
+## How Affiliate Links Work
 
-Affiliate relationships do not determine whether a business, place, product, or service is included in editorial coverage. Recommendations should remain useful without the affiliate link.
+Some merchants track referrals from Arizona Direct. If you complete a qualifying action, the merchant may pay us. Affiliate relationships help fund research, editing, fact-checking, and site operations.
+
+## How We Disclose Them
+
+We place a plain-language disclosure near the relevant recommendation or link. We do not rely on a footer page alone to explain a commercial connection. It reads:
+
+> Arizona Direct may earn a commission if you book or buy through links in this guide, at no added cost to you.
+
+## Editorial Independence
+
+Compensation does not guarantee inclusion, ranking, or positive coverage. We compare options using the criteria stated in the guide. When an affiliate partner is not the right fit, the copy should say so.
+
+## Sponsored Content
+
+Paid content is labeled Sponsored or Paid Partnership at the top of the page. Sponsored content is reviewed for factual accuracy and cannot imitate independent editorial coverage.
+
+## Questions
+
+[Contact us](/contact/) with questions about a specific disclosure or commercial relationship.

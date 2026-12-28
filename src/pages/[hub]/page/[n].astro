@@ -1,0 +1,11 @@
+---
+import Base from '../../../layouts/Base.astro';
+import GuideGrid from '../../../components/GuideGrid.astro';
+import { hubs } from '../../../data/categories.mjs';
+import { inHub, PER_PAGE } from '../../../data/guides.mjs';
+export const getStaticPaths = () => hubs.flatMap((hub) => Array.from({ length: Math.max(0, Math.ceil(inHub(hub.slug).length / PER_PAGE) - 1) }, (_, i) => ({ params: { hub: hub.slug, n: String(i + 2) }, props: { hub, n: i + 2 } })));
+const { hub, n } = Astro.props;
+---
+<Base title={`${hub.nav} guides, page ${n} | Arizona Direct`} description={`${hub.description} Page ${n}.`} trail={[[hub.nav, `/${hub.slug}/`], [`Page ${n}`]]}>
+  <section class="band"><h1>{hub.nav} guides, page {n}</h1><GuideGrid guides={inHub(hub.slug)} page={n} base={`/${hub.slug}/`} /></section>
+</Base>

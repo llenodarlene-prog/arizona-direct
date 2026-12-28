@@ -1,0 +1,88 @@
+---
+import '@fontsource-variable/manrope';
+import '@fontsource-variable/bodoni-moda/wght.css';
+import '../styles/site.css';
+import Logo from '../components/Logo.astro';
+import { site, isProduction } from '../data/site.mjs';
+import { hubs } from '../data/categories.mjs';
+
+const { title, description, crumb, trail = crumb ? [[crumb]] : [], entity, ogImage } = Astro.props;
+const canonical = new URL(Astro.url.pathname, site.url).href;
+const here = Astro.url.pathname;
+const org = `${site.url}/#organization`;
+const graph: any[] = [
+  { '@type': 'Organization', '@id': org, name: site.name, url: `${site.url}/`, description: site.description, logo: `${site.url}/icon-512.png` },
+  { '@type': 'WebSite', '@id': `${site.url}/#website`, name: site.name, url: `${site.url}/`, publisher: { '@id': org }, inLanguage: 'en-US' },
+];
+graph.push({ '@type': 'WebPage', '@id': `${canonical}#webpage`, url: canonical, name: title, description, isPartOf: { '@id': `${site.url}/#website` } });
+if (trail.length) graph.push({ '@type': 'BreadcrumbList', itemListElement: [['Home', '/'], ...trail].map(([name, path], i) => ({ '@type': 'ListItem', position: i + 1, name, item: path ? `${site.url}${path}` : canonical })) });
+if (entity) graph.push({ ...entity, mainEntityOfPage: { '@id': `${canonical}#webpage` }, publisher: { '@id': org }, ...(entity.image && { image: new URL(entity.image, site.url).href }) });
+---
+<!doctype html>
+<html lang="en-US" data-root="/">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="robots" content={isProduction ? 'index,follow' : 'noindex,nofollow,noarchive'} />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={site.name} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={new URL(ogImage ?? '/og.png', site.url).href} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#271F3F" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c')} />
+    <script is:inline>document.documentElement.classList.add('js');</script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="top">
+      <div class="top-row">
+        <a class="brand" href="/" aria-label="Arizona Direct home"><Logo tagline /></a>
+        <div class="util">
+          <a href="/about/" aria-current={here === '/about/' ? 'page' : undefined}>About Us</a>
+          <a href="/contact/" aria-current={here === '/contact/' ? 'page' : undefined}>Contact Us</a>
+        </div>
+        <button class="search-open" type="button" aria-label="Search the site"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m15.5 15.5 5 5" /></svg><span>Search</span></button>
+        <button class="menu-open" type="button" aria-expanded="false" aria-controls="nav"><i></i><span class="vh">Menu</span></button>
+      </div>
+      <nav id="nav" aria-label="Primary">
+        {hubs.map((h) => <a href={`/${h.slug}/`} aria-current={here === `/${h.slug}/` ? 'page' : undefined}>{h.nav}</a>)}
+        <a class="only-menu" href="/about/">About Us</a><a class="only-menu" href="/contact/">Contact Us</a>
+      </nav>
+    </header>
+
+    <main id="main"><slot /></main>
+
+    <footer>
+      <svg class="ridge" viewBox="0 0 1600 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120V74L90 40 170 62 290 18 380 58 520 30 640 78 800 52 940 84 1080 40C1110 22 1140 30 1160 46 1200 8 1240 4 1280 28 1330 56 1390 78 1460 70L1600 44V120Z" /></svg>
+      <div class="foot">
+        <div class="foot-brand"><Logo light tagline /><p>Arizona Direct publishes practical, source-aware guides for local decisions. We compare fit, cost, location, seasonality, and tradeoffs so readers can choose with context.</p></div>
+        {site.newsletter_endpoint ? <form class="news" data-form data-endpoint={site.newsletter_endpoint} novalidate>
+          <h2>Get useful Arizona decisions in your inbox</h2>
+          <p>New local guides, verified updates, and timely seasonal notes. No daily clutter.</p>
+          <label for="news-email">Email</label>
+          <div class="news-row"><input id="news-email" name="email" type="email" autocomplete="email" required aria-describedby="news-status" /><button class="btn coral">Send Me Arizona Direct</button></div>
+          <p class="status" id="news-status" role="status"></p>
+        </form> : <div class="news"><h2>Facing an Arizona decision we should look at?</h2><p>Tell us what you are deciding, where it applies, and which details are hard to compare.</p><p><a class="btn coral" href="/contact/#guide">Suggest a guide</a></p></div>}
+        <nav class="foot-nav" aria-label="Sections">{hubs.map((h) => <a href={`/${h.slug}/`}>{h.nav}</a>)}</nav>
+        <nav class="foot-nav" aria-label="About this site"><a href="/about/">About Us</a><a href="/contact/">Contact Us</a><a href="/editorial-standards/">Editorial Standards</a><a href="/affiliate-disclosure/">Affiliate Disclosure</a><a href="/privacy/">Privacy Policy</a></nav>
+      </div>
+      <p class="legal">© 2026 {site.publisher ?? site.name}. {site.tagline}</p>
+    </footer>
+
+    <dialog class="search" aria-label="Search Arizona Direct" data-index="/search.json">
+      <form method="dialog"><button class="close" aria-label="Close search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19" /></svg></button></form>
+      <label for="q" class="vh">Search</label>
+      <input id="q" type="search" autocomplete="off" placeholder="Search restaurants, neighborhoods, services, and things to do" />
+      <div class="results" aria-live="polite"></div>
+    </dialog>
+    <script>import '../scripts/site.js';</script>
+  </body>
+</html>

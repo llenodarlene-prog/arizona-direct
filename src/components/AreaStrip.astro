@@ -1,0 +1,32 @@
+---
+import { areas } from '../data/areas.mjs';
+import Saguaro from './Saguaro.astro';
+const { h = 'h3' } = Astro.props;
+const H = h;
+---
+<div class="areas" data-areas>
+  <div class="strip">
+    <svg viewBox="0 0 1200 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <defs><linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#CE3F4F" stop-opacity="0" /><stop offset="1" stop-color="#CE3F4F" stop-opacity=".9" /></linearGradient></defs>
+      <rect class="beam" x="0" y="0" width="240" height="400" fill="url(#beam)" />
+      <path fill="#4A2A52" d="M0 330 120 318 260 322 420 296 560 300 700 262 800 270 900 190 956 214 1030 92 1084 150 1130 118 1200 176V400H0Z" />
+      <path fill="#5B3058" d="M900 190 956 214 940 280 880 270ZM1030 92 1084 150 1070 236 1010 200 990 160ZM1130 118 1200 176V250L1140 220Z" />
+      <path fill="#672B44" d="M0 352C160 340 320 344 480 332S800 306 960 262 1120 236 1200 240V400H0Z" />
+      <g fill="#E39A8F"><path d="M36 330h38v20H36ZM92 326h44v22H92ZM154 328h36v18h-36Z" /><path fill="#9B3447" d="m32 330 23 -13 23 13ZM88 326l26 -13 26 13ZM150 328l22 -12 22 12Z" /></g>
+      <g><path fill="#F6D9C8" d="M262 268h34v76h-34ZM346 280h30v62h-30ZM420 292h38v44h-38Z" /><path fill="#CE3F4F" d="M300 244h40v100h-40ZM380 300h36v40h-36Z" /><path fill="#9B3447" d="M296 238h48v7h-48ZM376 296h44v6h-44Z" /><path fill="#362648" d="M307 256h8v10h-8ZM324 256h8v10h-8ZM307 276h8v10h-8ZM324 276h8v10h-8ZM307 296h8v10h-8ZM324 296h8v10h-8ZM269 280h20v5h-20ZM269 294h20v5h-20ZM269 308h20v5h-20Z" /></g>
+      <g><path fill="#F6D9C8" d="M516 304h44v24h-44ZM640 296h42v24h-42Z" /><path fill="#9B3447" d="M512 298h52v7h-52ZM636 290h50v7h-50Z" /><path stroke="#362648" stroke-width="5" d="M586 326v-22M612 324v-26" /><circle cx="586" cy="292" r="17" fill="#8E5A5E" /><circle cx="612" cy="284" r="20" fill="#7A4A58" /></g>
+      <g><path fill="#F6D9C8" d="M738 244h46v64h-46ZM832 262h54v36h-54Z" /><path fill="#362648" d="M744 254h34v7h-34ZM744 270h34v7h-34ZM744 286h34v7h-34Z" /><path fill="#E39A8F" d="M800 226h14v78h-14ZM794 214h26v14h-26Z" /><path fill="#FFF8F3" d="M842 176c26 -8 52 -8 74 -20l10 -16 6 2 -3 20c-22 12 -56 20 -86 18ZM872 166l-14 -20h9l24 18Z" /></g>
+      <Saguaro x={986} y={262} s={0.36} fill="#271F3F" edge="#E39A8F" /><Saguaro x={1092} y={250} s={0.5} flip fill="#271F3F" edge="#E39A8F" /><Saguaro x={1168} y={250} s={0.28} fill="#271F3F" edge="#E39A8F" />
+      <path fill="#271F3F" d="M0 372C200 356 420 366 640 350S1020 306 1200 296V400H0Z" />
+      <g class="pin"><circle r="26" fill="#E39A8F" opacity=".35" /><circle r="14" fill="#F2B3A4" /></g>
+    </svg>
+    <div class="compass"><span>South, 1,150 ft</span><span>31 miles</span><span>North, 4,877 ft</span></div>
+  </div>
+  <div class="area-tabs" role="tablist" aria-label="Scottsdale areas, south to north">
+    {areas.map((a, i) => <button type="button" role="tab" id={`tab-${a.id}`} aria-controls={`area-${a.id}`} aria-selected={i === 1 ? 'true' : 'false'} tabindex={i === 1 ? 0 : -1}>{a.short}</button>)}
+  </div>
+  <div class="area-panels">
+    {areas.map((a) => <div role="tabpanel" id={`area-${a.id}`} aria-labelledby={`tab-${a.id}`}><H>{a.name}</H><p>{a.text}</p></div>)}
+  </div>
+  <p class="source">Illustration, not to scale. City length and elevation range from the <a href="https://www.scottsdaleaz.gov/about">City of Scottsdale</a>, checked December 28, 2026.</p>
+</div>

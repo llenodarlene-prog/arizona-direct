@@ -1,0 +1,41 @@
+---
+import Base from '../layouts/Base.astro';
+import Vignette from './Vignette.astro';
+import GuideGrid from './GuideGrid.astro';
+import { inHub } from '../data/guides.mjs';
+import { hubs } from '../data/categories.mjs';
+const { hub } = Astro.props;
+const guides = inHub(hub.slug);
+const others = hubs.filter((h) => h.slug !== hub.slug);
+---
+<Base title={hub.title} description={hub.description} crumb={hub.nav}>
+  <section class:list={['hub-hero', hub.field]}>
+    <div class="hub-text"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-current="page">{hub.nav}</span></nav><h1>{hub.h1}</h1><p class="lead">{hub.intro}</p></div>
+    <Vignette name={hub.art} />
+  </section>
+
+  {guides.length > 0 && <section class="band" id="guides"><h2>{hub.nav} guides</h2><GuideGrid guides={guides} base={`/${hub.slug}/`} /></section>}
+
+  <section class="band direct"><h2>{hub.question}</h2><p>{hub.answer}</p></section>
+
+  {hub.story && <section class="band blush"><div class="split"><h2>{hub.story.h}</h2><div class="prose">{hub.story.p.map((p) => <p>{p}</p>)}</div></div>
+    {hub.starts && <><h3 class="starts-h">{hub.starts.h}</h3><dl class="starts">{hub.starts.items.map(([t, d]) => <div><dt>{t}</dt><dd>{d}</dd></div>)}</dl></>}
+  </section>}
+  <slot />
+
+  <section class="band dark" id="checks">
+    <div class="checks" data-checklist={hub.slug} data-title={`${hub.nav} checklist, Arizona Direct`}>
+      <div class="checks-head"><h2>{hub.checksTitle ?? 'What We Check'}</h2><p>Use the same list yourself. Tick what you have confirmed, and it stays saved in this browser.</p><p class="tally" aria-live="polite"><b data-n>0</b> of {hub.checks.length} confirmed</p><p class="actions"><button class="btn ghost" type="button" data-copy>Copy the list</button><button class="link" type="button" data-clear>Clear ticks</button></p></div>
+      <ul>{hub.checks.map((c, i) => <li><label><input type="checkbox" id={`c${i}`} /><span>{c}</span></label></li>)}</ul>
+    </div>
+  </section>
+
+  {(hub.before || hub.note || hub.records) && <section class="band notes">
+    {hub.before && <div><h2>{hub.before.h}</h2><p>{hub.before.p}</p></div>}
+    {hub.note && <div><h2>Important Reader Note</h2><p>{hub.note}</p></div>}
+    {hub.records && <div><h2>Official records to check</h2><ul class="records">{hub.records.map((r) => <li><a href={r.url}>{r.label}</a></li>)}</ul></div>}
+  </section>}
+
+  <section class:list={['cta', hub.field]} ><h2>{hub.cta[0]}</h2>{guides.length > 0 ? <a class="btn white" href="#guides">{hub.cta[1]}</a> : <><p>Our first guides here are in research. Tell us the decision you are facing.</p><a class="btn white" href="/contact/#guide">Suggest a guide</a></>}</section>
+  <nav class="more" aria-label="Other sections">{others.map((h) => <a href={`/${h.slug}/`}><b>{h.nav}</b><span>{h.teaser}</span></a>)}</nav>
+</Base>

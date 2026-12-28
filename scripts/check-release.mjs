@@ -1,6 +1,11 @@
 import { readFile } from 'node:fs/promises';
 const site=JSON.parse(await readFile('data/site.json','utf8'));
-if(site.launch_status!=='ready') throw new Error('Production blocked: data/site.json launch_status must be "ready"');
+const errors=[];
+if(site.launch_status!=='ready') errors.push('data/site.json launch_status must be "ready"');
 const url=String(process.env.SITE_URL||site.url||'');
-if(!/^https:\/\//.test(url)) throw new Error('Production blocked: SITE_URL must be configured with HTTPS');
+if(!/^https:\/\//.test(url)) errors.push('SITE_URL must be configured with HTTPS');
+if(!site.publisher) errors.push('publisher (legal or business name) is not set');
+if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(String(site.contact_email||''))) errors.push('contact_email is not set');
+if(site.privacy_reviewed!==true) errors.push('privacy_reviewed must be true once counsel has reviewed /privacy/');
+if(errors.length) throw new Error(`Production blocked:\n- ${errors.join('\n- ')}`);
 console.log('Production release gate passed.');

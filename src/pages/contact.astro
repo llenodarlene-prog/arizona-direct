@@ -1,0 +1,20 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../data/site.mjs';
+const reasons = [
+  ['guide', 'Suggest a guide', 'Tell us what you are trying to decide, where in Arizona it applies, and which details are hard to compare.', ['What I am trying to decide', 'Where in Arizona it applies', 'Details that are hard to compare']],
+  ['correction', 'Report a correction', 'Include the page URL, the detail that changed, your source, and the date you confirmed it. We review corrections against current evidence.', ['Page URL', 'Detail that changed', 'My source', 'Date I confirmed it']],
+  ['update', 'Share a local update', 'Openings, closures, price changes, service-area changes, and new public records may support an update. Submission does not guarantee coverage.', ['Business or place', 'Arizona location', 'What changed', 'Supporting link']],
+  ['business', 'Business and partnership inquiries', 'Businesses may provide factual information, public records, media materials, or access for review. Commercial relationships are labeled and do not guarantee positive coverage.', ['Business name', 'Arizona location', 'What I am proposing', 'Supporting link']],
+];
+const body = (f: string[]) => f.map((x) => `${x}:\n`).join('\n');
+---
+<Base title="Contact Arizona Direct" description="Contact Arizona Direct to suggest a guide, report a correction, share a local update, or discuss a transparent business opportunity." crumb="Contact Us">
+  <section class="hub-hero berry plain"><div class="hub-text"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-current="page">Contact Us</span></nav><h1>Contact Arizona Direct</h1><p class="lead">Send a guide idea, correction, local update, or business inquiry. The more specific the evidence, the faster we can review it.</p>
+    {site.contact_email ? <p class="address"><a href={`mailto:${site.contact_email}`}>{site.contact_email}</a></p> : <p class="address pending">Our editorial email address opens before launch. Choose a reason below to prepare your message.</p>}</div></section>
+  <section class="band contact" data-contact>
+    <h2>Choose a Reason</h2>
+    <div class="reasons">{reasons.map(([id, t, d, f], i) => <details id={id as string} name="reason" open={i === 0}><summary><h3>{t}</h3></summary><div class="reason"><p>{d}</p><div class="draft"><p>What to include</p><pre>{body(f as string[])}</pre><p class="actions">{site.contact_email && <a class="btn coral" href={`mailto:${site.contact_email}?subject=${encodeURIComponent(t as string)}&body=${encodeURIComponent(body(f as string[]))}`}>Start this email</a>}<button class="btn indigo" type="button" data-copy-draft>Copy this outline</button></p></div></div></details>)}</div>
+  </section>
+  <section class="band blush"><div class="split"><h2>Before You Send Sensitive Information</h2><div class="prose"><p>Do not submit medical records, financial account details, government identification numbers, passwords, or confidential legal information. Our inbox is not an emergency channel.</p><p>Submitting information does not guarantee publication or a response.</p></div></div></section>
+</Base>

@@ -1,0 +1,97 @@
+---
+import Base from '../layouts/Base.astro';
+import Scene from '../components/Scene.astro';
+import Vignette from '../components/Vignette.astro';
+import AreaStrip from '../components/AreaStrip.astro';
+import Year from '../components/Year.astro';
+import Finder from '../components/Finder.astro';
+import { hubs } from '../data/categories.mjs';
+import GuideGrid from '../components/GuideGrid.astro';
+import { published } from '../data/guides.mjs';
+import { labels } from '../data/labels.mjs';
+const paths = [
+  { kick: 'Eat around Arizona', h: 'Find the right restaurant for the occasion', p: ['Explore Scottsdale restaurants by neighborhood, cuisine, price, occasion, dietary needs and reservation difficulty.', 'From Old Town dinners and North Scottsdale restaurants to brunch, patios, date nights and practical neighborhood favorites, our guides explain why a place fits, not simply why it is popular.'], link: 'Explore the Food Scene', slug: 'food-scene', art: 'food', field: 'coral' },
+  { kick: 'Understand where you are moving', h: 'Compare neighborhoods before houses', p: ['Scottsdale is not one housing market or one lifestyle.', 'Old Town, McCormick Ranch, Gainey Ranch, DC Ranch, Grayhawk, North Scottsdale and surrounding communities can differ significantly in housing, access, daily driving, amenities and cost.', 'Our real-estate and relocation guides help you understand those differences before you start comparing listings.'], link: 'Explore Real Estate & Moving', slug: 'real-estate', art: 'house', field: 'berry' },
+  { kick: 'Make better decisions about your home', h: 'Arizona homes come with Arizona conditions', p: ['Extreme heat, strong sun, monsoon storms, pools, cooling systems, water use and desert landscaping change the way homes are maintained.', 'Arizona Direct compares home services, costs, contractor requirements and seasonal considerations so you know what to ask before approving work.'], link: 'Explore Home & Living', slug: 'home-living', art: 'home', field: 'plum' },
+  { kick: 'Compare local services', h: 'Know who you are hiring', p: ['A Scottsdale phone number does not necessarily mean a provider serves every part of Scottsdale.', 'We look at service areas, licensing where required, pricing structure, deposits, policies, availability and other details that matter before you hire.'], link: 'Explore Local Services', slug: 'local-services', art: 'van', field: 'violet' },
+  { kick: 'Find things to do in Scottsdale and beyond', h: 'What works today, in this weather', p: ['Arizona has no shortage of things to do. The better question is what works today, in this weather, for your group and in the part of Arizona you are visiting.', 'Explore activities, attractions, events, outdoor experiences, arts, shopping and local destinations with practical information about timing, cost, distance, booking and seasonal conditions.'], link: 'Find Things to Do', slug: 'things-to-do', art: 'trail', field: 'coral' },
+  { kick: 'Wellness and beauty', h: 'Wellness and beauty without the guesswork', p: ['Compare Scottsdale spas, salons, studios and wellness services by treatment, price, appointment length, credentials, amenities and policies.', 'We separate the atmosphere from the details that determine whether the appointment is right for you.'], link: 'Explore Wellness & Beauty', slug: 'wellness-beauty', art: 'wellness', field: 'berry' },
+];
+const reviews = ['official government and licensing records', 'current menus and published pricing', 'service areas and business policies', 'reservation and cancellation requirements', 'neighborhood and municipal boundaries', 'seasonal conditions', 'public data', 'direct information from businesses', 'firsthand observations when available'];
+const faq = [
+  ['What is Arizona Direct?', 'Arizona Direct is an independent local intelligence publication. It helps residents and visitors compare Arizona places, services, and experiences with practical context.'],
+  ['Is Arizona Direct only about Scottsdale?', "Scottsdale is the launch market. Coverage expands across Greater Phoenix and Arizona when a broader comparison improves the reader's decision."],
+  ['How does Arizona Direct choose recommendations?', 'We assess relevance, fit, public information, direct verification, official records, and useful local detail. Payment never guarantees positive coverage.'],
+  ['Does Arizona Direct earn commissions?', 'Some links may earn a commission at no added cost to the reader. Affiliate relationships are disclosed near the relevant recommendation.'],
+];
+const products = [
+  ['Arizona Direct Verified', 'Guides with documented source checks, a visible review date, and a clear explanation of what we could confirm.'],
+  ['Scottsdale Cost Index', 'Comparable local price samples that show typical ranges, included services, and common extra fees.'],
+  ['Neighborhood Service Matrix', 'Side-by-side coverage showing who serves each area, where travel fees may apply, and which option suits each situation.'],
+  ['Local Price Pulse', 'Short updates that track changing rates, seasonal premiums, and new fees in high-interest local categories.'],
+];
+---
+<Base title="Arizona Local Guide for Better Decisions | Arizona Direct" description="Compare places, services, neighborhoods, and experiences across Scottsdale and Arizona with current local context and clear tradeoffs.">
+  <section class="hero" data-hero>
+    <Scene />
+    <div class="hero-text">
+      <p class="eyebrow">Scottsdale first. Arizona when useful.</p>
+      <h1>Arizona choices, verified</h1>
+      <p class="lead">Where should you eat? Which neighborhood fits your life? Is that home-service quote reasonable? Which spa, contractor, professional, hotel or experience is worth your time and money?</p>
+      <p class="lead">Arizona Direct helps answer the questions behind those decisions.</p>
+      <p class="actions"><a class="btn coral" href="#scottsdale">Explore Scottsdale</a><a class="btn ghost" href="#guides">Browse Latest Guides</a></p>
+      <p class="trust"><span>Independent research</span><span>Local context</span><span>Sources and review dates shown</span></p>
+    </div>
+    <div class="hour">
+      <p class="hour-read" aria-live="polite"><b data-clock>6:00 PM</b> <span data-hour-note>Patio hour. Check shade, parking, and reservation rules before you book.</span></p>
+      <label for="hour">Move the sun. The hour changes the answer.</label>
+      <input id="hour" type="range" min="300" max="1320" step="15" value="1080" />
+    </div>
+  </section>
+
+  <section class="band wide-head" id="decide">
+    <div class="split"><h2>Make the Arizona decision, not just a list</h2><div class="prose"><p>We research restaurants, neighborhoods, services, businesses and experiences across Scottsdale and Arizona, then compare the details that can change the choice: location, cost, availability, credentials, seasonality and tradeoffs.</p><p>There is no shortage of recommendations online. The harder part is knowing whether a recommendation fits you.</p><p>A restaurant that works for a birthday group may be wrong for a quiet dinner. A contractor serving central Scottsdale may charge more to reach a gated community farther north. A resort that looks affordable in summer can be a very different decision during peak visitor season.</p><p>Arizona Direct starts with the decision you are trying to make and works backward from there. We compare what matters before you book, call, hire, tour, move or spend.</p></div></div>
+    <Finder />
+  </section>
+
+  <div class="paths">
+    {paths.map((x) => <section class:list={['path', x.field]}><div class="path-text"><p class="kick">{x.kick}</p><h2>{x.h}</h2>{x.p.map((p) => <p>{p}</p>)}<a href={`/${x.slug}/`}>{x.link}</a></div><Vignette name={x.art} /></section>)}
+  </div>
+
+  <section class="band dark" id="scottsdale">
+    <div class="split"><h2>Start with Scottsdale</h2><div class="prose"><p>Scottsdale stretches far beyond Old Town. Different parts of the city have different restaurant scenes, housing patterns, service coverage, driving distances and everyday routines. Arizona Direct builds location into every recommendation.</p><p>Explore Old Town Scottsdale, South Scottsdale, Central Scottsdale, the Shea corridor, the Airpark, Kierland, North Scottsdale and surrounding communities.</p><p>Paradise Valley is treated as its own town, and Phoenix, Tempe, Mesa, Chandler, Gilbert and other Arizona cities are clearly identified when they are included.</p></div></div>
+    <AreaStrip />
+    <p><a class="btn ghost" href="/places/">Explore Scottsdale Neighborhoods</a></p>
+  </section>
+
+  <section class="band" id="conditions">
+    <div class="split"><h2>Built for Arizona Conditions</h2><div class="prose"><p>Local advice should account for the place where people will use it. Our coverage considers:</p><ul class="ticks two"><li>Heat, shade, hydration, and safe timing</li><li>Monsoon disruptions and seasonal maintenance</li><li>Resort, event, and winter visitor demand</li><li>Driving distance across Greater Phoenix</li><li>Contractor and professional licensing</li><li>Water, cooling, pool, roof, and landscape needs</li></ul></div></div>
+    <Year />
+  </section>
+
+  <section class="band blush" id="verify">
+    <div class="split"><h2>How Arizona Direct researches recommendations</h2><div class="prose"><p>We do not start with whoever appears first in a directory. We start with the question the reader needs answered. Depending on the topic, we may review:</p><ul class="ticks two">{reviews.map((x) => <li>{x[0].toUpperCase() + x.slice(1)}</li>)}</ul><p>We also tell you when information was reviewed because prices, availability and local businesses change.</p><p><a class="btn indigo" href="/editorial-standards/">Read Our Editorial Standards</a></p></div></div>
+    <dl class="labels">{labels.map(([t, d]) => <div><dt>{t}</dt><dd>{d}</dd></div>)}</dl>
+  </section>
+
+  <section class="band" id="guides">
+    <div class="split"><h2>Arizona Direct guides</h2><div class="prose"><p>{published.length ? 'The latest guides, then every section.' : 'Our first guides are in research. Until they publish, each section shows what to check before you spend.'}</p></div></div>
+    {published.length > 0 && <GuideGrid guides={published.slice(0, 7)} base="/" />}
+    <div class="index" data-index-list>
+      <ul>{hubs.map((h, i) => <li><a href={`/${h.slug}/`} data-i={i}><b>{h.nav}</b><span>{h.teaser}</span></a></li>)}</ul>
+      <div class="index-art" aria-hidden="true">{hubs.map((h, i) => <div class:list={[h.field, { on: i === 0 }]}><Vignette name={h.art} /></div>)}</div>
+    </div>
+  </section>
+
+  <section class="band berry-band">
+    <div class="split"><h2>Featured Editorial Products</h2><div class="prose"><p>These four are in development. None has published yet.</p></div></div>
+    <div class="products">{products.map(([h, p]) => <div><h3>{h}</h3><p>{p}</p></div>)}</div>
+  </section>
+
+  <section class="band faq">
+    <h2>Frequently Asked Questions</h2>
+    <div>{faq.map(([q, a], i) => <details open={i === 0}><summary><h3>{q}</h3></summary><p>{a}</p></details>)}</div>
+  </section>
+
+  <section class="cta coral"><h2>Better Arizona decisions start with better context</h2><p>Whether you are choosing dinner tonight, researching a Scottsdale neighborhood, planning a weekend, comparing contractors or looking for a local professional, start with the details that can change the answer.</p><a class="btn white" href="#guides">Browse Arizona Direct Guides</a></section>
+</Base>

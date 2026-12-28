@@ -1,0 +1,19 @@
+---
+import { WORDMARK, TAGLINE } from '../data/wordmark.mjs';
+const { light = false, tagline = false } = Astro.props;
+const id = light ? 'lg-l' : 'lg-d';
+const ink = light ? '#fff' : '#271F3F';
+---
+<svg class="logo" viewBox={tagline ? '0 0 1640 290' : '0 0 1640 290'} role="img" aria-label="Arizona Direct">
+  <defs>
+    <linearGradient id={`${id}-r`} x1="0" y1="0" x2="1" y2=".6"><stop stop-color="#CE4A4F" /><stop offset="1" stop-color="#9B2F50" /></linearGradient>
+    <linearGradient id={`${id}-d`} x1="0" y1="0" x2="1" y2="0"><stop stop-color="#D27A75" /><stop offset="1" stop-color="#C56A74" /></linearGradient>
+  </defs>
+  <g transform="scale(.597) translate(-262 -375)">
+    <path fill={ink} d="M511 375 741 860H554L441 610H370Z" />
+    <path fill={`url(#${id}-r)`} d="M582 376H712C762 376 800 402 819 443L987 808 788 772 638 445C626 420 600 398 582 376Z" />
+    <circle cx="352" cy="771" r="89" fill={`url(#${id}-d)`} />
+  </g>
+  <path fill={ink} transform={tagline ? 'translate(440 30)' : 'translate(440 62)'} d={WORDMARK} />
+  {tagline && <path fill={ink} opacity=".85" transform="translate(475 232)" d={TAGLINE} />}
+</svg>
