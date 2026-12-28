@@ -10,9 +10,11 @@ import AuthorBox from '../components/AuthorBox.astro';
 import GuideGrid from '../components/GuideGrid.astro';
 import { hubs } from '../data/categories.mjs';
 import { published } from '../data/guides.mjs';
+import { labels } from '../data/labels.mjs';
 import { authors } from '../data/authors.mjs';
 // One guide from each section, so the front page is not five of the same thing.
 const lead = hubs.map((h) => published.find((g) => g.meta.category === h.slug && !g.meta.sponsored)).filter(Boolean);
+const reviews = ['Government and licensing records', 'Current menus and published prices', 'Service areas and business policies', 'Booking and cancellation rules', 'City and neighborhood boundaries', 'Seasonal conditions'];
 const faq = [
   ['What is Arizona Direct?', 'Arizona Direct is an independent local intelligence publication. It helps residents and visitors compare Arizona places, services, and experiences with practical context.'],
   ['Is Arizona Direct only about Scottsdale?', "Scottsdale is the launch market. Coverage expands across Greater Phoenix and Arizona when a broader comparison improves the reader's decision."],
@@ -33,8 +35,7 @@ const faq = [
   </section>
 
   <section class="band" id="decide">
-    <div class="intro"><h2>Make the Arizona decision, not just a list</h2><p>Pick what you are deciding, where and when. We will show you what to check first.</p></div>
-    <Finder />
+    <Finder><h2>Make the Arizona decision, not just a list</h2><p>Pick what you are deciding, where and when. We will show you what to check first.</p></Finder>
   </section>
 
   <section class="band blush" id="guides">
@@ -69,9 +70,17 @@ const faq = [
   </section>
 
   <section class="band blush" id="verify">
-    <div class="intro"><h2>Who checks the guides</h2></div>
+    <div class="research">
+      <div>
+        <h2>How Arizona Direct researches recommendations</h2>
+        <p>We start with the question you need answered, not with whoever appears first in a directory. Depending on the topic, we may review:</p>
+        <ul class="ticks">{reviews.map((r) => <li>{r}</li>)}</ul>
+        <p>Prices and businesses change, so each guide shows the date we checked it.</p>
+        <p><a class="btn indigo" href="/editorial-standards/">Read Our Editorial Standards</a></p>
+      </div>
+      <div class="label-card"><h3>What our labels mean</h3><dl class="labels rows">{labels.map(([t, d]) => <div><dt>{t}</dt><dd>{d}</dd></div>)}</dl></div>
+    </div>
     <AuthorBox author={authors[0]} h="h3" />
-    <p class="after"><a class="btn indigo" href="/editorial-standards/">Read Our Editorial Standards</a></p>
   </section>
 
   <section class="band faq">

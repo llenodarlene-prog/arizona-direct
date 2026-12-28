@@ -1,0 +1,11 @@
+---
+// Quiet desert skyline for the closing band. Tints come from the band's own colour.
+import Saguaro from './Saguaro.astro';
+---
+<svg class="desert" viewBox="0 0 720 420" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+  <circle cx="500" cy="170" r="92" fill="#fff" opacity=".16" />
+  <path fill="#271F3F" opacity=".22" d="M0 420L92 372 168 338 270 246 340 286 438 196 520 262 600 214 720 288V420Z" />
+  <path fill="#271F3F" opacity=".45" d="M0 420L140 384 262 382 390 326 520 356 640 318 720 338V420Z" />
+  <Saguaro x={610} y={402} s={1.12} fill="#271F3F" edge="#E39A8F" /><Saguaro x={452} y={408} s={0.62} flip fill="#271F3F" edge="#E39A8F" />
+  <path fill="#271F3F" d="M120 420Q300 388 480 398T720 384V420Z" />
+</svg>
