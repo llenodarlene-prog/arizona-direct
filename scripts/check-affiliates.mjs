@@ -9,7 +9,7 @@ for(const doc of docs){
     if(!/^https?:\/\//.test(href)) continue;
     const host=new URL(href).hostname.toLowerCase().replace(/^www\./,'');
     const merchant=[...domains].find(d=>host===d||host.endsWith('.'+d));
-    if(merchant){ count++; if(!config.enabled) errors.push(`${doc.file}: affiliate link present while affiliates disabled`); }
+    if(merchant){ count++; if(doc.meta.affiliate!==true&&doc.file.startsWith('content/posts/')) errors.push(`${doc.file}: affiliate link needs affiliate: true so the disclosure renders`); if(!config.enabled) errors.push(`${doc.file}: affiliate link present while affiliates disabled`); }
   }
 }
 if(count>0){

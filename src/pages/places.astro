@@ -1,0 +1,9 @@
+---
+import Hub from '../components/Hub.astro';
+import AreaStrip from '../components/AreaStrip.astro';
+import { places } from '../data/categories.mjs';
+---
+<Hub hub={{ ...places, checksTitle: 'What Each Place Guide Includes' }}>
+  <section class="band dark strip-band"><div class="split"><h2>Start With Scottsdale</h2><div class="prose"><p>Scottsdale is a long city with distinct activity centers and residential patterns. Our guides use official geography where possible and plain local language where it helps.</p></div></div><AreaStrip /></section>
+  <section class="band blush"><div class="split"><h2>Nearby Places Need Their Own Labels</h2><div class="prose"><p>Paradise Valley is an incorporated town with its own government and predominantly residential land pattern. Phoenix, Tempe, Mesa, Chandler, Gilbert, and other communities also have distinct public services, regulations, and local character.</p><p>Arizona Direct will use Greater Phoenix for true regional comparisons, not as a substitute for precise location.</p></div></div></section>
+</Hub>

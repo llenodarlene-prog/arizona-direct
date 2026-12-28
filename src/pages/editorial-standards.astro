@@ -1,0 +1,16 @@
+---
+import Doc from '../layouts/Doc.astro';
+import { labels } from '../data/labels.mjs';
+const sections = [
+  { h: 'Evidence Before Superlatives', html: '<p>We avoid unsupported labels such as best, top, safest, or most affordable. When we use a comparative term, we define the criteria and show the evidence or method behind it.</p>' },
+  { h: 'Source Priority', html: '<p>We prefer primary sources for facts that affect a decision. These include government records, license databases, official policies, published menus, direct provider confirmation, and firsthand observation.</p><p>Secondary sources can add context. They do not replace an official record when one is available.</p>' },
+  { h: 'Verification Labels', html: `<p>We may use visible labels to show whether a detail was verified directly, checked against an official record, observed in person, or reviewed through current public pricing. A missing label does not imply independent verification.</p><dl class="labels">${labels.map(([t, d]) => `<div><dt>${t}</dt><dd>${d}</dd></div>`).join('')}</dl>` },
+  { h: 'Reviews and Recommendations', html: '<p>Recommendations are based on stated criteria and fit. A business cannot buy a positive conclusion. Complimentary access, hosted experiences, sponsorships, affiliate links, and referral payments are disclosed.</p>' },
+  { h: 'Prices and Availability', html: '<p>Prices, hours, inventory, and policies can change after publication. We show review dates and encourage readers to confirm material terms before purchase.</p>' },
+  { h: 'Professional and Safety Information', html: '<p>We link to official licensing or public-record tools where relevant. Arizona Direct does not replace medical, legal, financial, tax, real-estate, or other professional advice.</p>' },
+  { h: 'Corrections', html: '<p>We correct factual errors when current evidence supports a change. Minor updates may be made without a note. Material changes to a conclusion, safety detail, or quoted fact may receive a correction note.</p>' },
+  { h: 'Artificial Intelligence', html: '<p>Technology may assist with organization, transcription, analysis, or drafting. A human editor remains responsible for sourcing, review, local accuracy, disclosures, and the published conclusion.</p>' },
+  { h: 'Contact the Editorial Team', html: '<p>Use the <a href="/contact/#correction">contact page</a> and include the page URL, disputed detail, supporting source, and confirmation date.</p>' },
+];
+---
+<Doc title="Arizona Direct Editorial Standards" description="See how Arizona Direct researches local guides, verifies claims, labels commercial relationships, updates pages, and handles corrections." crumb="Editorial Standards" h1="Arizona Direct editorial standards" lead="Our job is to make a local decision clearer. These standards explain how we gather evidence, compare options, disclose commercial relationships, and correct errors." sections={sections} />

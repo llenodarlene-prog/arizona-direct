@@ -1,0 +1,20 @@
+---
+import { months } from '../data/climate.mjs';
+const lo = 40, hi = 112, pct = (v: number) => ((v - lo) / (hi - lo)) * 100;
+const now = 6;
+---
+<div class="year" data-year>
+  <div class="year-read" aria-live="polite">
+    <p class="year-m">{months[now].m}</p>
+    <p class="year-hi"><b>{Math.round(months[now].hi)}°</b> <span>normal high, with a normal low of <i>{Math.round(months[now].lo)}°</i></span></p>
+    <p class="year-note">{months[now].note}</p>
+  </div>
+  <div class="plot">
+    <div class="bars">
+      <div class="hundred" style={`bottom:${pct(100)}%`}><span>100°F</span></div>
+      {months.map((m, i) => <button type="button" class:list={{ storm: m.monsoon }} aria-pressed={i === now ? 'true' : 'false'} aria-label={`${m.m}: normal high ${m.hi}°F, normal low ${m.lo}°F`} data-m={m.m} data-hi={Math.round(m.hi)} data-lo={Math.round(m.lo)} data-note={m.note}><span class="bar" style={`bottom:${pct(m.lo)}%;height:${pct(m.hi) - pct(m.lo)}%`}></span><span class="mon">{m.m.slice(0, 3)}</span></button>)}
+    </div>
+  </div>
+  <details class="table"><summary>See the figures as a table</summary><table><thead><tr><th>Month</th><th>Normal high</th><th>Normal low</th></tr></thead><tbody>{months.map((m) => <tr><td>{m.m}</td><td>{m.hi}°F</td><td>{m.lo}°F</td></tr>)}</tbody></table></details>
+  <p class="source">Bars run from normal low to normal high. Phoenix Sky Harbor Airport, 1991 to 2020 <a href="https://www.weather.gov/psr/19912020Normals">climate normals</a> from NOAA, retrieved December 28, 2026. Scottsdale readings differ with elevation. Shaded months fall fully inside the official <a href="https://www.weather.gov/psr/monsoonawarenessweek">monsoon season</a>, June 15 to September 30.</p>
+</div>

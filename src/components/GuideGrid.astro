@@ -1,0 +1,11 @@
+---
+import { url, longDate, PER_PAGE } from '../data/guides.mjs';
+const { guides, page = 1, base, feature = true } = Astro.props;
+const pages = Math.ceil(guides.length / PER_PAGE);
+const shown = guides.slice((page - 1) * PER_PAGE, page * PER_PAGE);
+const at = (n: number) => (n === 1 ? base : `${base}page/${n}/`);
+---
+<div class:list={['guides', { feature: feature && page === 1 }]}>
+  {shown.map((g) => <a href={url(g)}>{g.meta.image && <img src={g.meta.image} alt="" loading="lazy" />}<b>{g.meta.title}</b><span>{g.meta.description}</span><small>{g.meta.sponsored && <strong>Sponsored. </strong>}Reviewed {longDate(g.meta.reviewed ?? g.meta.published)}</small></a>)}
+</div>
+{pages > 1 && <nav class="pages" aria-label="Pages">{Array.from({ length: pages }, (_, i) => <a href={at(i + 1)} aria-current={i + 1 === page ? 'page' : undefined}>{i + 1}</a>)}</nav>}

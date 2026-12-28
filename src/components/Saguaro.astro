@@ -1,0 +1,10 @@
+---
+// Rounded-stroke saguaro. Origin is the base of the trunk.
+const { x, y, s = 1, flip = false, fill = 'var(--plant)', edge = 'var(--edge)' } = Astro.props;
+const arms = 'M0 0V-215M0 -78H-34Q-50 -78 -50 -94V-142M0 -112H36Q54 -112 54 -130V-182';
+---
+<g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s})`} fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d={arms} stroke={fill} stroke-width="25" />
+  <path d="M-6 -6V-212M-54 -96V-140M50 -132V-180" stroke={edge} stroke-width="3.5" opacity=".75" />
+  <path d="M4 -4V-210" stroke="#000" stroke-width="3" opacity=".16" />
+</g>

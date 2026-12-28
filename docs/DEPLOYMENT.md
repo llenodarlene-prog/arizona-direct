@@ -16,4 +16,13 @@ Secrets: `DEPLOY_HOST`, `DEPLOY_USER`, `DEPLOY_ROOT` (must end in `/staging`), `
 Variables: `DEPLOY_PORT`, `SITE_URL`, `SITE_NAME`.
 Secrets: `DEPLOY_HOST`, `DEPLOY_USER`, `DEPLOY_ROOT`, `DEPLOY_SSH_KEY`, `SSH_KNOWN_HOSTS`.
 
-Production remains blocked while `data/site.json` has `launch_status: prelaunch`.
+## Production gate
+
+`npm run release:check` blocks production until `data/site.json` has all of these:
+
+- `launch_status` set to `ready`
+- `publisher`, the legal name shown in the footer and policies
+- `contact_email`, a monitored address shown on Contact Us
+- `privacy_reviewed` set to `true` after a qualified review of the privacy policy
+
+`SITE_URL` must also be the HTTPS production address. `newsletter_endpoint` is optional, and the signup form stays hidden until it is set.

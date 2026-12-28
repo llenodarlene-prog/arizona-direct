@@ -1,0 +1,12 @@
+---
+import Base from './Base.astro';
+const { title, description, crumb, h1, lead, field = 'violet', sections } = Astro.props;
+const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/-$/, '');
+---
+<Base title={title} description={description} crumb={crumb}>
+  <section class:list={['hub-hero plain', field]}><div class="hub-text"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-current="page">{crumb}</span></nav><h1>{h1}</h1><p class="lead">{lead}</p></div></section>
+  <div class="band doc">
+    <nav class="toc" aria-label="On this page" data-toc>{sections.map((s) => <a href={`#${slug(s.h)}`}>{s.h}</a>)}</nav>
+    <div class="doc-body">{sections.map((s) => <section id={slug(s.h)}><h2>{s.h}</h2><Fragment set:html={s.html} /></section>)}<slot /></div>
+  </div>
+</Base>

@@ -49,6 +49,9 @@ export function slugOf(doc) {
 }
 
 export function isPublished(doc) {
+  // A post dated in the future stays out of every build until its date arrives.
+  const today=process.env.PUBLISH_DATE||new Date().toISOString().slice(0,10);
+  if (isPost(doc) && String(doc.meta.published||'')>today) return false;
   return String(doc.meta.status||'draft').toLowerCase()==='published' && doc.meta.draft!==true;
 }
 
