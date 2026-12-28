@@ -1,17 +1,20 @@
 ---
 import Base from '../layouts/Base.astro';
-import Vignette from './Vignette.astro';
+import Photo from './Photo.astro';
+import Tiles from './Tiles.astro';
+import { photos } from '../data/photos.mjs';
 import GuideGrid from './GuideGrid.astro';
 import { inHub } from '../data/guides.mjs';
 import { hubs } from '../data/categories.mjs';
 const { hub } = Astro.props;
 const guides = inHub(hub.slug);
-const others = hubs.filter((h) => h.slug !== hub.slug);
+const at = hubs.findIndex((h) => h.slug === hub.slug);
+const others = [...hubs.slice(at + 1), ...hubs.slice(0, at)];
 ---
 <Base title={hub.title} description={hub.description} crumb={hub.nav}>
   <section class:list={['hub-hero', hub.field]}>
     <div class="hub-text"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-current="page">{hub.nav}</span></nav><h1>{hub.h1}</h1><p class="lead">{hub.intro}</p></div>
-    <Vignette name={hub.art} />
+    <figure class="hero-shot"><Photo name={hub.photo} eager sizes="(max-width: 860px) 100vw, 45vw" /><figcaption>Photo: {photos[hub.photo].by ? `${photos[hub.photo].by} / Pexels` : 'Pexels'}</figcaption></figure>
   </section>
 
   {guides.length > 0 && <section class="band" id="guides"><h2>{hub.nav} guides</h2><GuideGrid guides={guides} base={`/${hub.slug}/`} /></section>}
@@ -37,5 +40,5 @@ const others = hubs.filter((h) => h.slug !== hub.slug);
   </section>}
 
   <section class:list={['cta', hub.field]} ><h2>{hub.cta[0]}</h2>{guides.length > 0 ? <a class="btn white" href="#guides">{hub.cta[1]}</a> : <><p>Our first guides here are in research. Tell us the decision you are facing.</p><a class="btn white" href="/contact/#guide">Suggest a guide</a></>}</section>
-  <nav class="more" aria-label="Other sections">{others.map((h) => <a href={`/${h.slug}/`}><b>{h.nav}</b><span>{h.teaser}</span></a>)}</nav>
+  <nav class="band" aria-label="Other sections"><h2>Keep exploring</h2><Tiles hubs={others.slice(0, 4)} /></nav>
 </Base>

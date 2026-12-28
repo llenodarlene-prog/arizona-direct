@@ -1,0 +1,5 @@
+---
+import Vignette from './Vignette.astro';
+const { hubs } = Astro.props;
+---
+<div class="tiles">{hubs.map((h) => <a href={`/${h.slug}/`}><span class:list={['shot drawn', h.field]}><Vignette name={h.art} /></span><b>{h.nav}</b><span>{h.teaser}</span></a>)}</div>

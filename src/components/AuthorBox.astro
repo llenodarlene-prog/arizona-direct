@@ -1,0 +1,5 @@
+---
+const { author, h = 'h2' } = Astro.props;
+const H = h;
+---
+<div class="author"><img src={`/photos/${author.slug}.webp`} width="640" height="800" alt={`Portrait of ${author.name}`} loading="lazy" decoding="async" /><div><H>{author.name}</H><p class="role">{author.role}</p><p>{author.short}</p><p><a href={`/authors/${author.slug}/`}>Read the full bio for {author.name}</a></p></div></div>

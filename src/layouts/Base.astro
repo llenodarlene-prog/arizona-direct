@@ -6,7 +6,7 @@ import Logo from '../components/Logo.astro';
 import { site, isProduction } from '../data/site.mjs';
 import { hubs } from '../data/categories.mjs';
 
-const { title, description, crumb, trail = crumb ? [[crumb]] : [], entity, ogImage } = Astro.props;
+const { title, description, crumb, trail = crumb ? [[crumb]] : [], entity, extra = [], ogImage } = Astro.props;
 const canonical = new URL(Astro.url.pathname, site.url).href;
 const here = Astro.url.pathname;
 const org = `${site.url}/#organization`;
@@ -17,6 +17,7 @@ const graph: any[] = [
 graph.push({ '@type': 'WebPage', '@id': `${canonical}#webpage`, url: canonical, name: title, description, isPartOf: { '@id': `${site.url}/#website` } });
 if (trail.length) graph.push({ '@type': 'BreadcrumbList', itemListElement: [['Home', '/'], ...trail].map(([name, path], i) => ({ '@type': 'ListItem', position: i + 1, name, item: path ? `${site.url}${path}` : canonical })) });
 if (entity) graph.push({ ...entity, mainEntityOfPage: { '@id': `${canonical}#webpage` }, publisher: { '@id': org }, ...(entity.image && { image: new URL(entity.image, site.url).href }) });
+graph.push(...extra);
 ---
 <!doctype html>
 <html lang="en-US" data-root="/">

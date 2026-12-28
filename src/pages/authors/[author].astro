@@ -1,0 +1,19 @@
+---
+import Base from '../../layouts/Base.astro';
+import GuideGrid from '../../components/GuideGrid.astro';
+import { authors, personOf } from '../../data/authors.mjs';
+import { published } from '../../data/guides.mjs';
+import { site } from '../../data/site.mjs';
+export const getStaticPaths = () => authors.map((a) => ({ params: { author: a.slug }, props: { a } }));
+const { a } = Astro.props;
+const guides = published.filter((g) => g.meta.author === a.name);
+const path = `/authors/${a.slug}/`;
+const extra = [personOf(a), { '@type': 'ProfilePage', '@id': `${site.url}${path}#profile`, url: `${site.url}${path}`, mainEntity: { '@id': `${site.url}${path}#person` } }];
+---
+<Base title={`${a.name}, Writer and Editor | Arizona Direct`} description={`${a.name} writes and edits Arizona Direct. Read about the background, research method and limits behind each local guide.`} crumb={a.name} extra={extra} ogImage={`/photos/${a.slug}.webp`}>
+  <section class="bio-head"><div><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <a href="/about/">About</a> <span aria-current="page">{a.name}</span></nav><h1>{a.name}</h1><p class="role">{a.role}</p><p class="lead">{a.lead}</p><p class="actions"><a class="btn indigo" href={`mailto:${site.contact_email}`}>Email {a.name.split(' ')[0]}</a>{a.links.map(([t, u]) => <a class="btn line" href={u} rel="me">{t}</a>)}</p></div><img src={`/photos/${a.slug}.webp`} width="640" height="800" alt={`Portrait of ${a.name}`} fetchpriority="high" /></section>
+  <section class="band"><div class="split"><h2>Background</h2><div class="prose">{a.background.map((p) => <p>{p}</p>)}</div></div></section>
+  <section class="band blush"><div class="split"><h2>How each guide gets checked</h2><div class="prose"><p>Every guide follows the same routine before it publishes.</p><ul class="ticks">{a.method.map((p) => <li>{p}</li>)}</ul></div></div></section>
+  <section class="band"><div class="split"><h2>What this work does not claim</h2><div class="prose">{a.limits.map((p) => <p>{p}</p>)}<p>Spotted an error? The <a href="/contact/#correction">corrections form</a> explains what to send.</p></div></div></section>
+  {guides.length > 0 && <section class="band blush"><h2>Guides by {a.name}</h2><GuideGrid guides={guides.slice(0, 6)} base={path} feature={false} label /></section>}
+</Base>

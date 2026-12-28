@@ -39,3 +39,11 @@ const md = new Marked({
 // The page template prints the H1, so a leading "# Title" is dropped.
 export const render = (body) => md.parse(body.replace(/^\s*# .+\n/, ''));
 export const longDate = (d) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+
+// Question and answer pairs as they appear under "Frequently asked questions",
+// so FAQ markup can never say more than the page does.
+const plain = (h) => h.replace(/<[^>]+>/g, '').replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&').trim();
+export const faqOf = (html) => {
+  const part = html.split(/<h2 id="frequently-asked-questions">.*?<\/h2>/)[1]?.split('<h2')[0] ?? '';
+  return [...part.matchAll(/<h3[^>]*>(.*?)<\/h3>\s*<p>(.*?)<\/p>/gs)].map((x) => [plain(x[1]), plain(x[2])]);
+};

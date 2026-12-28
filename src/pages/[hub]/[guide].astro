@@ -2,26 +2,39 @@
 import Base from '../../layouts/Base.astro';
 import GuideGrid from '../../components/GuideGrid.astro';
 import { hubs } from '../../data/categories.mjs';
-import { published, inHub, render, longDate } from '../../data/guides.mjs';
+import Photo from '../../components/Photo.astro';
+import AuthorBox from '../../components/AuthorBox.astro';
+import { authorOf, personOf } from '../../data/authors.mjs';
+import { photos, nameOf } from '../../data/photos.mjs';
+import { published, inHub, render, faqOf, longDate } from '../../data/guides.mjs';
 export const getStaticPaths = () => published.map((g) => { const [hub, guide] = String(g.meta.slug).split('/'); return { params: { hub, guide }, props: { g, hub: hubs.find((h) => h.slug === hub) } }; });
 const { g, hub } = Astro.props;
 const m = g.meta;
 const html = render(g.body);
 const toc = [...html.matchAll(/<h2 id="([^"]+)">(.*?)<\/h2>/g)].map((x) => [x[1], x[2].replace(/<[^>]+>/g, '')]);
 const more = inHub(hub.slug).filter((x) => x !== g).slice(0, 3);
-const article = { '@type': m.schema_type ?? 'Article', headline: m.title, description: m.description, datePublished: m.published, dateModified: m.modified ?? m.published, author: { '@type': 'Person', name: m.author }, articleSection: hub.nav, ...(m.image && { image: m.image }) };
+const author = authorOf(m.author);
+const shot = nameOf(m.image);
+const credit = shot ? `Photo: ${photos[shot].by ? `${photos[shot].by} / ` : ''}Pexels. Stock image, not a place or business named here.` : m.image_credit;
+const article = { '@type': m.schema_type ?? 'Article', headline: m.title, description: m.description, datePublished: m.published, dateModified: m.modified ?? m.published, author: author ? { '@id': personOf(author)['@id'], '@type': 'Person', name: author.name, url: personOf(author).url } : { '@type': 'Person', name: m.author }, articleSection: hub.nav, ...(m.image && { image: m.image }) };
+const faq = faqOf(html);
+const extra = [...(author ? [personOf(author)] : []), ...(faq.length ? [{ '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] : [])];
+const checked = m.reviewed ?? m.published;
 ---
-<Base title={`${m.seo_title ?? m.title} | Arizona Direct`} description={m.description} trail={[[hub.nav, `/${hub.slug}/`], [m.title]]} entity={article} ogImage={m.image}>
+<Base title={`${m.seo_title ?? m.title} | Arizona Direct`} description={m.description} trail={[[hub.nav, `/${hub.slug}/`], [m.title]]} entity={article} extra={extra} ogImage={m.image}>
   <article>
-    <header class:list={['hub-hero plain', hub.field]}><div class="hub-text"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <a href={`/${hub.slug}/`}>{hub.nav}</a></nav>{m.sponsored && <p class="paid">Sponsored</p>}<h1>{m.title}</h1><p class="lead">{m.description}</p><p class="byline">By {m.author}. Published <time datetime={m.published}>{longDate(m.published)}</time>. Reviewed <time datetime={m.reviewed ?? m.published}>{longDate(m.reviewed ?? m.published)}</time>.</p></div></header>
+    <header class="guide-head">
+      <div><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <a href={`/${hub.slug}/`}>{hub.nav}</a></nav>{m.sponsored && <p class="paid">Sponsored</p>}<h1>{m.title}</h1><p class="lead">{m.description}</p><p class="byline">By {author ? <a href={`/authors/${author.slug}/`} rel="author">{author.name}</a> : m.author}<br />Published <time datetime={m.published}>{longDate(m.published)}</time>. Sources checked <time datetime={checked}>{longDate(checked)}</time>.</p></div>
+      {m.image && <figure>{shot ? <Photo name={shot} eager sizes="(max-width: 980px) 90vw, 45vw" /> : <img src={m.image} alt={m.image_alt ?? ''} />}{credit && <figcaption>{credit}</figcaption>}</figure>}
+    </header>
     <div class="band doc">
       <nav class="toc" aria-label="On this page" data-toc>{toc.map(([id, t]) => <a href={`#${id}`} set:html={t} />)}</nav>
       <div class="guide-body">
         {m.affiliate === true && <aside class="disclose">Arizona Direct may earn a commission if you book or buy through links in this guide, at no added cost to you. <a href="/affiliate-disclosure/">Read our disclosure</a>.</aside>}
-        {m.image && <figure><img src={m.image} alt={m.image_alt ?? ''} />{m.image_credit && <figcaption>{m.image_credit}</figcaption>}</figure>}
         <Fragment set:html={html} />
       </div>
     </div>
   </article>
-  {more.length > 0 && <section class="band blush"><h2>More in {hub.nav}</h2><GuideGrid guides={more} base={`/${hub.slug}/`} feature={false} /></section>}
+  {author && <section class="band blush"><AuthorBox author={author} /></section>}
+  {more.length > 0 && <section class="band"><h2>More in {hub.nav}</h2><GuideGrid guides={more} base={`/${hub.slug}/`} feature={false} /></section>}
 </Base>
