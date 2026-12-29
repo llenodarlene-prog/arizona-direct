@@ -35,9 +35,9 @@ Six stops cover most first visits. They mix desert, design, history and family t
 | [McDowell Sonoran Preserve](https://www.scottsdaleaz.gov/preserve) | Free | One to four hours | Tom's Thumb Trailhead has been closed since November 18 |
 | [Taliesin West](https://franklloydwright.org/taliesin-west/) audio tour | $44 adult, $22 youth, October to May | 60 to 75 minutes | Buy a timed ticket ahead |
 | [Western Spirit museum](https://scottsdalemuseumwest.org/) | See the museum page | One to two hours | Open to 8 p.m. on Thursdays, November to April |
-| [Old Town Farmers Market](https://arizonacommunityfarmersmarkets.com/old-town-scottsdale) | Free entry | One hour | Saturdays, 8 a.m. to 1 p.m. in winter |
+| [Old Town Farmers Market](https://arizonacommunityfarmersmarkets.com/old-town-scottsdale) | Free entry | One hour | Saturdays, 8 a.m. to 1 p.m., October to April |
 | [McCormick-Stillman Railroad Park](https://therailroadpark.com/) | Free entry, paid rides | One to two hours | Check event nights for ride changes |
-| [Desert Botanical Garden](https://dbg.org/visit/), Phoenix | From $32.95 adult, $14.95 child | Two hours | Early closing at 3:30 p.m. through January 3 |
+| [Desert Botanical Garden](https://dbg.org/visit/), Phoenix | $34.95 adult, $16.95 child, through February 26 | Two hours | Early closing at 3:30 p.m. through January 3 |
 
 The garden sits in Phoenix, not Scottsdale. It is close enough to fit the same day.
 

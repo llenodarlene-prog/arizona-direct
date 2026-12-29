@@ -34,8 +34,8 @@ Ask for two names, the person holding the needle and the supervising clinician. 
 
 | Person | Where to check | What to confirm |
 |---|---|---|
-| Physician | [Arizona Medical Board](https://www.azmd.gov/) | Active license and any actions |
-| Nurse or nurse practitioner | [Arizona State Board of Nursing](https://www.azbn.gov/) | Active license and level |
+| Physician | [Arizona Medical Board](https://azmd.gov/DoctorSearch/DoctorSearch) | Active license and any actions |
+| Nurse or nurse practitioner | [Arizona State Board of Nursing](https://azbn.gov/license-verification) | Active license and level |
 | Laser technician | [Arizona Department of Health Services](https://www.azdhs.gov/licensing/radiation-regulatory/laser-techs/) | Certificate for your type of treatment |
 
 If the front desk will not give you names, you have your answer. Book somewhere else.

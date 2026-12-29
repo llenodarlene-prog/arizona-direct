@@ -47,7 +47,7 @@ The Mission drops to a limited menu from 3 to 5 p.m. each day. If your group wan
 
 ### For a farmers market morning
 
-The [Old Town Farmers Market](https://arizonacommunityfarmersmarkets.com/old-town-scottsdale) runs on Saturdays from 8 a.m. to 1 p.m. in winter. It now sets up at 3939 N. Drinkwater Boulevard. Brunch after the market makes an easy walk.
+The [Old Town Farmers Market](https://arizonacommunityfarmersmarkets.com/old-town-scottsdale) runs on Saturdays from 8 a.m. to 1 p.m., October to April. It now sets up at 3939 N. Drinkwater Boulevard. Brunch after the market makes an easy walk.
 
 ### For a gallery evening
 

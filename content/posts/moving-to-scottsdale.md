@@ -65,7 +65,7 @@ You may be a resident for vehicle purposes if you:
 - Enroll a child in public school without paying nonresident tuition.
 - Declare residency to get resident rates.
 
-Winter visitors need to count their days. Many vehicles in the Phoenix area also need an emissions test. The [state's new resident page](https://azdot.gov/motor-vehicles/new-az-welcome) lists the exemptions, including electric cars and newer vehicles.
+Winter visitors need to count their days. Many vehicles in the Phoenix area also need an emissions test. The [state's new resident page](https://azdot.gov/mvd/services/driver-license-ID/new-to-arizona) lists the exemptions, including electric cars and newer vehicles.
 
 ## How much does it cost to move to Scottsdale?
 

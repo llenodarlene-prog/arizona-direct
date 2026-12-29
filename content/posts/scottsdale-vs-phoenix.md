@@ -67,7 +67,7 @@ Scottsdale is older, higher earning and slower growing than the county around it
 | Median household income | $104,893 | $90,967 |
 | In the labor force | 61.7 percent | 65.9 percent |
 
-The older profile shows up in the schools. Scottsdale Unified's enrollment has [dropped 26 percent since 2010](https://azpbs.org/2026/10/scottsdale-district-will-close-2-schools-adding-to-valley-school-closures/), and the district keeps closing campuses. Ask about the assigned school if you have children.
+The older profile shows up in the schools. Scottsdale Unified's enrollment has [dropped 26 percent since 2010](https://www.kjzz.org/education/2026-10-07/scottsdale-unified-to-close-copper-ridge-and-laguna-prep-following-the-2026-27-school-year), and the district keeps closing campuses. Ask about the assigned school if you have children.
 
 ## Should you stay in Scottsdale or Phoenix on vacation?
 
