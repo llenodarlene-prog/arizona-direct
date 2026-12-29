@@ -1,0 +1,92 @@
+---
+import Base from '../layouts/Base.astro';
+import Scene from '../components/Scene.astro';
+import Photo from '../components/Photo.astro';
+import Tiles from '../components/Tiles.astro';
+import AreaStrip from '../components/AreaStrip.astro';
+import Year from '../components/Year.astro';
+import Finder from '../components/Finder.astro';
+import AuthorBox from '../components/AuthorBox.astro';
+import GuideGrid from '../components/GuideGrid.astro';
+import { hubs } from '../data/categories.mjs';
+import { published } from '../data/guides.mjs';
+import { labels } from '../data/labels.mjs';
+import { authors } from '../data/authors.mjs';
+// One guide from each section, so the front page is not five of the same thing.
+const lead = hubs.map((h) => published.find((g) => g.meta.category === h.slug && !g.meta.sponsored)).filter(Boolean);
+const reviews = ['Government and licensing records', 'Current menus and published prices', 'Service areas and business policies', 'Booking and cancellation rules', 'City and neighborhood boundaries', 'Seasonal conditions'];
+const faq = [
+  ['What is Arizona Direct?', 'Arizona Direct is an independent local intelligence publication. It helps residents and visitors compare Arizona places, services, and experiences with practical context.'],
+  ['Is Arizona Direct only about Scottsdale?', "Scottsdale is the launch market. Coverage expands across Greater Phoenix and Arizona when a broader comparison improves the reader's decision."],
+  ['How does Arizona Direct choose recommendations?', 'We assess relevance, fit, public information, direct verification, official records, and useful local detail. Payment never guarantees positive coverage.'],
+  ['Does Arizona Direct earn commissions?', 'Some links may earn a commission at no added cost to the reader. Affiliate relationships are disclosed near the relevant recommendation.'],
+];
+---
+<Base title="Arizona Local Guide for Better Decisions | Arizona Direct" description="Compare places, services, neighborhoods, and experiences across Scottsdale and Arizona with current local context and clear tradeoffs.">
+  <section class="hero">
+    <Photo name="hero" eager />
+    <div class="hero-text">
+      <p class="eyebrow">Scottsdale first. Arizona when useful.</p>
+      <h1>Arizona choices, verified</h1>
+      <p class="lead">Where to eat, live, stay and hire, with the sources shown and the tradeoffs explained.</p>
+      <p class="actions"><a class="btn coral" href="#guides">Browse Latest Guides</a><a class="btn ghost" href="#scottsdale">Explore Scottsdale</a></p>
+    </div>
+    <p class="credit">Photo: Nate Hovee / Pexels</p>
+  </section>
+
+  <section class="band" id="decide">
+    <Finder><h2>Make the Arizona decision, not just a list</h2><p>Pick what you are deciding, where and when. We will show you what to check first.</p></Finder>
+  </section>
+
+  <section class="band blush" id="guides">
+    <div class="intro"><h2>Latest guides</h2><p>{lead.length ? 'Each one answers a single question, then shows its sources.' : 'Our first guides are in research. Each section below shows what to check before you spend.'}</p></div>
+    {lead.length > 0 && <GuideGrid guides={lead.slice(0, 5)} base="/" label />}
+  </section>
+
+  <section class="band" id="sections">
+    <div class="intro"><h2>Find your question</h2></div>
+    <Tiles hubs={hubs} />
+  </section>
+
+  <section class="band dark" id="scottsdale">
+    <div class="intro"><h2>Start with Scottsdale</h2><p>Scottsdale runs 31 miles from south to north. Pick a part of the city to see how it differs.</p></div>
+    <AreaStrip />
+    <p><a class="btn ghost" href="/places/">Explore Scottsdale Neighborhoods</a></p>
+  </section>
+
+  <section class="band" id="conditions">
+    <div class="intro"><h2>Built for Arizona conditions</h2><p>Heat, storms and visitor season change the right answer. Pick a month.</p></div>
+    <Year />
+  </section>
+
+  <section class="sky" data-hero>
+    <Scene />
+    <div class="sky-text"><h2>The hour changes the answer</h2><p>Drag the sun across the day. A patio, a trail and a repair visit each have a better time.</p></div>
+    <div class="hour">
+      <p class="hour-read" aria-live="polite"><b data-clock>6:00 PM</b> <span data-hour-note>Patio hour. Check shade, parking, and reservation rules before you book.</span></p>
+      <label for="hour">Move the sun</label>
+      <input id="hour" type="range" min="300" max="1320" step="15" value="1080" />
+    </div>
+  </section>
+
+  <section class="band blush" id="verify">
+    <div class="research">
+      <div>
+        <h2>How Arizona Direct researches recommendations</h2>
+        <p>We start with the question you need answered, not with whoever appears first in a directory. Depending on the topic, we may review:</p>
+        <ul class="ticks">{reviews.map((r) => <li>{r}</li>)}</ul>
+        <p>Prices and businesses change, so each guide shows the date we checked it.</p>
+        <p><a class="btn indigo" href="/editorial-standards/">Read Our Editorial Standards</a></p>
+      </div>
+      <div class="label-card"><h3>What our labels mean</h3><dl class="labels rows">{labels.map(([t, d]) => <div><dt>{t}</dt><dd>{d}</dd></div>)}</dl></div>
+    </div>
+    <AuthorBox author={authors[0]} h="h3" />
+  </section>
+
+  <section class="band faq">
+    <h2>Frequently asked questions</h2>
+    <div>{faq.map(([q, a], i) => <details open={i === 0}><summary><h3>{q}</h3></summary><p>{a}</p></details>)}</div>
+  </section>
+
+  <section class="cta photo"><Photo name="night" decorative /><h2>Better Arizona decisions start with better context</h2><p>Tell us what you are deciding, and which details are hard to compare.</p><a class="btn white" href="/contact/#guide">Suggest a guide</a></section>
+</Base>

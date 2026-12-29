@@ -1,0 +1,6 @@
+---
+import Hub from '../../components/Hub.astro';
+import { categories } from '../../data/categories.mjs';
+export const getStaticPaths = () => categories.map((hub) => ({ params: { hub: hub.slug }, props: { hub } }));
+---
+<Hub hub={Astro.props.hub} />

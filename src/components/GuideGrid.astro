@@ -1,0 +1,19 @@
+---
+import { url, PER_PAGE } from '../data/guides.mjs';
+import { hubs } from '../data/categories.mjs';
+import { nameOf } from '../data/photos.mjs';
+import Photo from './Photo.astro';
+const { guides, page = 1, base, feature = true, label = false } = Astro.props;
+const pages = Math.ceil(guides.length / PER_PAGE);
+const shown = guides.slice((page - 1) * PER_PAGE, page * PER_PAGE);
+const at = (n: number) => (n === 1 ? base : `${base}page/${n}/`);
+const wide = feature && page === 1 && shown.length > 2;
+const nav = (g) => hubs.find((h) => h.slug === g.meta.category)?.nav;
+---
+<div class:list={['guides', { feature: wide }]}>
+  {shown.map((g, i) => <a href={url(g)}>
+    <span class="shot">{nameOf(g.meta.image) ? <Photo name={nameOf(g.meta.image)} decorative sizes={wide && i === 0 ? '(max-width: 860px) 90vw, 60vw' : '(max-width: 620px) 90vw, (max-width: 980px) 45vw, 30vw'} /> : g.meta.image && <img src={g.meta.image} alt="" loading="lazy" />}</span>
+    <span class="card-text">{g.meta.sponsored && <strong class="paid">Sponsored</strong>}{label && <small>{nav(g)}</small>}<b>{g.meta.title}</b><span>{g.meta.description}</span></span>
+  </a>)}
+</div>
+{pages > 1 && <nav class="pages" aria-label="Pages">{Array.from({ length: pages }, (_, i) => <a href={at(i + 1)} aria-current={i + 1 === page ? 'page' : undefined}>{i + 1}</a>)}</nav>}

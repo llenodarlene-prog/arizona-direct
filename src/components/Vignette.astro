@@ -1,0 +1,101 @@
+---
+import Saguaro from './Saguaro.astro';
+// One flat illustration per section. The logo's dot is the sun in each.
+const { name } = Astro.props;
+const I = '#271F3F', C = '#CE3F4F', B = '#9B3447', P = '#672B44', R = '#E39A8F', S = '#F6D9C8', W = '#FFF8F3', V = '#362648';
+---
+<svg class="vignette" viewBox="0 0 520 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  {name === 'food' && <>
+    <circle cx="396" cy="104" r="58" fill={R} />
+    <path fill={P} d="M0 300 90 236 160 268 260 206 350 262 430 228 520 280V420H0Z" />
+    <path fill={V} d="M0 352H520V420H0Z" />
+    <path fill={I} d="M255 96h10v270h-10Z" />
+    <path fill={W} d="M260 62C160 66 92 116 80 178H440C428 116 360 66 260 62Z" />
+    <path fill={C} d="M260 62C222 74 200 126 196 178H140C148 120 196 72 260 62ZM260 62C298 74 320 126 324 178H380C372 120 324 72 260 62Z" />
+    <path fill={B} d="M80 178q30 22 60 0q28 22 56 0q32 22 64 0q32 22 64 0q28 22 56 0q30 22 60 0v-6H80Z" />
+    <path fill={S} d="M120 276H400V290H120Z" /><path fill={R} d="M120 290H400V298H120Z" />
+    <path fill={I} d="M150 298h10v84h-10ZM360 298h10v84h-10Z" />
+    <ellipse cx="190" cy="272" rx="38" ry="7" fill={W} /><path fill={C} d="M164 268q26 -26 52 0Z" />
+    <path fill={W} d="M306 224h34q0 26 -14 29v17h9v5h-24v-5h9v-17q-14 -3 -14 -29Z" /><path fill={C} d="M308 233h30q-2 16 -15 16t-15 -16Z" />
+    <path fill={I} d="M56 270h10v112h-10ZM56 322h62v9H56ZM110 326h8v56h-8ZM454 270h10v112h-10ZM402 322h62v9h-62ZM402 326h8v56h-8Z" />
+  </>}
+  {name === 'house' && <>
+    <circle cx="120" cy="112" r="58" fill={R} />
+    <path fill={P} d="M0 280 100 200 180 244 300 156 400 226 520 180V420H0Z" />
+    <path fill={V} d="M0 340C160 322 340 346 520 330V420H0Z" />
+    <path fill={W} d="M196 180H430V346H196Z" /><path fill={S} d="M120 240H270V346H120Z" />
+    <path fill={I} d="M180 166H452V184H180ZM104 226H278V242H104Z" />
+    <path fill={B} d="M290 184h42v162h-42Z" /><path stroke={P} stroke-width="3" d="M290 210h42M290 236h42M290 262h42M290 288h42M290 314h42M310 184v26M318 210v26M306 236v26M316 262v26M304 288v26M314 314v32" />
+    <path fill={R} d="M346 204h70v52h-70ZM210 200h64v24h-64Z" /><path fill={C} d="M352 276h44v70h-44Z" /><circle cx="388" cy="312" r="3.5" fill={W} />
+    <path fill={V} d="M138 262h52v42h-52ZM204 262h48v42h-48Z" /><path fill={R} d="M138 262h52l-52 42Z" />
+    <path fill={W} opacity=".9" d="M352 346h44l44 74H320Z" />
+    <Saguaro x={76} y={372} s={0.72} fill={I} edge={R} />
+    <g transform="translate(474 372)" fill={I}>{[-70, -45, -20, 0, 20, 45, 70].map((a) => <path transform={`rotate(${a})`} d="M-6 4Q-9 -30 0 -62 9 -30 6 4Z" />)}</g>
+  </>}
+  {name === 'home' && <>
+    <circle cx="404" cy="96" r="58" fill={R} />
+    <path fill={B} d="M0 250 120 180 220 222 330 160 440 214 520 190V420H0Z" />
+    <path fill={W} d="M60 176H330V318H60Z" /><path fill={I} d="M40 160H350V180H40Z" />
+    <path fill={S} d="M96 116h84v44H96Z" /><circle cx="138" cy="138" r="16" fill={V} /><path stroke={S} stroke-width="3" d="M124 138h28M138 124v28" />
+    <path fill={V} d="M86 206h104v112H86Z" /><path fill={R} d="M92 212h44v106H92Z" /><path fill={C} d="M218 214h84v54h-84Z" /><path stroke={W} stroke-width="4" d="M260 214v54" />
+    <path fill={V} d="M0 318H520V420H0Z" />
+    <path fill={S} d="M150 334H476L520 404H108Z" /><path fill={I} d="M166 342H462L496 396H134Z" />
+    <path fill={C} opacity=".75" d="M176 348H456L462 358Q430 366 400 358T340 358 280 358 220 358 168 360Z" />
+    <path stroke={R} stroke-width="3" fill="none" d="M190 378q20 -8 40 0t40 0 40 0 40 0 40 0" />
+    <path stroke={W} stroke-width="6" fill="none" stroke-linecap="round" d="M400 366v-44q0 -14 14 -14t14 14M428 366v-44M400 336h28" />
+    <Saguaro x={400} y={326} s={0.62} fill={I} edge={R} />
+  </>}
+  {name === 'wellness' && <>
+    <circle cx="260" cy="150" r="112" fill={C} /><circle cx="260" cy="150" r="78" fill={R} />
+    <path fill={P} d="M0 286 110 226 190 262 290 214 400 258 520 220V420H0Z" />
+    <path fill={V} d="M0 318H520V420H0Z" />
+    <path stroke={R} stroke-width="4" fill="none" stroke-linecap="round" d="M70 352h90M190 352h180M400 352h50M120 376h120M280 376h130M180 400h170" />
+    <ellipse cx="260" cy="312" rx="92" ry="26" fill={I} /><ellipse cx="260" cy="304" rx="78" ry="15" fill={P} />
+    <ellipse cx="256" cy="270" rx="66" ry="22" fill={W} /><ellipse cx="248" cy="263" rx="46" ry="9" fill="#fff" />
+    <ellipse cx="264" cy="234" rx="46" ry="17" fill={S} /><ellipse cx="258" cy="206" rx="29" ry="13" fill={W} />
+    <path fill={I} d="M412 330Q404 260 440 196 446 262 428 330ZM430 330Q440 276 488 236 474 290 446 332ZM406 330Q398 284 360 250 370 300 394 332Z" />
+    <path fill={B} d="M424 326Q420 262 440 196 432 262 420 326Z" />
+  </>}
+  {name === 'trail' && <>
+    <circle cx="372" cy="120" r="58" fill={W} />
+    <path fill={R} d="M0 250 84 176 150 212 268 92 330 150 382 128 520 236V420H0Z" />
+    <path fill={B} d="M268 92 330 150 316 216 270 238 240 176ZM84 176 150 212 130 260 60 250Z" />
+    <path fill={P} d="M0 282C120 238 230 282 330 250S470 244 520 262V420H0Z" />
+    <path fill={V} d="M0 344C140 312 330 352 520 322V420H0Z" />
+    <path fill={S} d="M236 420C250 376 380 372 352 338 332 316 250 318 262 292 268 280 300 272 306 262 312 276 286 284 286 294 290 312 390 304 410 338 424 372 330 384 330 420Z" />
+    <path fill={I} d="M122 196h12v190h-12Z" /><path fill={W} d="M80 208h116l20 19 -20 19H80Z" /><path fill={S} d="M176 258H70l-18 17 18 17h106Z" />
+    <path fill={B} d="M94 222h76v9H94ZM88 270h64v9H88Z" />
+    <Saguaro x={452} y={378} s={1.02} fill={I} edge={C} />
+  </>}
+  {name === 'van' && <>
+    <circle cx="112" cy="110" r="58" fill={R} />
+    <path fill={P} d="M0 262 120 190 210 232 310 172 430 228 520 196V420H0Z" />
+    <path fill={V} d="M0 318H520V420H0Z" /><path stroke={R} stroke-width="6" stroke-dasharray="44 30" d="M0 388H520" />
+    <path fill={I} d="M110 146h190v9H110ZM130 155h8v14h-8ZM270 155h8v14h-8ZM116 132h178v6H116Z" />
+    <path fill={W} d="M84 180Q84 168 96 168H330Q352 168 364 186L396 238 430 250Q442 254 442 268V330H84Z" />
+    <path fill={V} d="M306 188H334Q344 188 350 198L374 238H306Z" /><path fill={R} d="M306 188h30l-30 40Z" />
+    <path fill={C} d="M84 268H442V286H84Z" /><path fill={S} d="M428 296h14v16h-14Z" />
+    <circle cx="190" cy="222" r="30" fill={C} /><path fill={W} d="M190 202l12 24h-9v14h-7v-14h-9Z" />
+    {[158, 366].map((x) => <><circle cx={x} cy="330" r="34" fill={I} /><circle cx={x} cy="330" r="15" fill={S} /></>)}
+  </>}
+  {name === 'office' && <>
+    <circle cx="404" cy="112" r="58" fill={C} />
+    <path fill={P} d="M0 300 110 240 210 280 330 226 520 280V420H0Z" />
+    <path fill={W} d="M176 84H296V352H176Z" /><path fill={S} d="M296 84 330 108V352H296Z" />
+    {Array.from({ length: 8 }, (_, i) => <path fill={i % 3 === 1 ? C : V} d={`M192 ${104 + i * 28}h88v14h-88Z`} />)}
+    <path fill={R} d="M66 176H176V352H66Z" /><path fill={B} d="M66 176 176 152V176Z" />
+    {[0, 1, 2, 3].map((i) => <path fill={P} d={`M82 ${200 + i * 34}h34v18h-34ZM128 ${200 + i * 34}h34v18h-34Z`} />)}
+    <path fill={C} d="M330 214H456V352H330Z" /><path fill={I} d="M322 202H464V216H322Z" />
+    {[0, 1, 2].map((i) => <path fill={i === 1 ? W : S} d={`M${346 + i * 36} 236h24v92h-24Z`} />)}
+    <path fill={I} d="M0 352H520V420H0Z" /><path fill={R} d="M220 318h32v34h-32Z" />
+  </>}
+  {name === 'places' && <>
+    <circle cx="128" cy="104" r="58" fill={C} />
+    <path fill={P} d="M0 270 96 194 176 232 292 134 392 208 520 158V420H0Z" /><path fill={B} d="M292 134 392 208 350 262 280 232ZM96 194 176 232 140 268 70 250Z" />
+    {[[150, 66], [176, 98], [206, 78], [234, 120], [266, 90], [296, 58]].map(([x, h], i) => <path fill={i % 2 ? W : R} d={`M${x} ${300 - h}h24v${h}h-24Z`} />)}
+    <path fill={I} d="M0 300C160 280 340 308 520 288V420H0Z" />
+    <path fill="none" stroke={R} stroke-width="5" stroke-dasharray="3 15" stroke-linecap="round" d="M70 388C150 330 220 404 300 356S400 320 416 300" />
+    <path fill={C} d="M416 172c36 0 60 26 60 58 0 40 -44 60 -60 88 -16 -28 -60 -48 -60 -88 0 -32 24 -58 60 -58Z" /><circle cx="416" cy="230" r="24" fill={W} />
+    <circle cx="70" cy="388" r="13" fill={W} />
+  </>}
+</svg>

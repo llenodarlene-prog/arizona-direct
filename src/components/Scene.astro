@@ -1,0 +1,65 @@
+---
+import Saguaro from './Saguaro.astro';
+// Deterministic pseudo-random so every build draws the same city.
+let seed = 7;
+const r = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const stars = Array.from({ length: 70 }, () => [r() * 1600, r() * 430, 0.8 + r() * 1.7]);
+const towers = Array.from({ length: 17 }, (_, i) => {
+  const w = 20 + r() * 20, d = Math.abs(i - 8) / 8;
+  return { x: 760 + i * 25, w, h: 28 + (1 - d) * 70 * (0.5 + r() * 0.7) };
+});
+const homes = Array.from({ length: 34 }, () => ({ x: r() * 1500, y: 640 + r() * 62, w: 34 + r() * 34, tree: r() > 0.5 }));
+const agave = [-78, -60, -42, -25, -8, 8, 25, 42, 60, 78];
+---
+<svg class="scene-art" viewBox="0 0 1600 900" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+  <defs>
+    <radialGradient id="glow"><stop stop-color="var(--sun)" stop-opacity=".75" /><stop offset=".35" stop-color="var(--sun)" stop-opacity=".28" /><stop offset="1" stop-color="var(--sun)" stop-opacity="0" /></radialGradient>
+    <linearGradient id="haze" x1="0" y1="0" x2="0" y2="1"><stop stop-color="var(--s4)" stop-opacity="0" /><stop offset="1" stop-color="var(--s4)" stop-opacity=".55" /></linearGradient>
+  </defs>
+  <g class="stars" fill="#fff">{stars.map(([x, y, s]) => <circle cx={x.toFixed(0)} cy={y.toFixed(0)} r={s.toFixed(1)} />)}</g>
+  <g class="moon"><circle cx="1120" cy="190" r="44" fill="#F6E3D6" /><circle cx="1106" cy="180" r="8" fill="#DFC3B6" /><circle cx="1134" cy="204" r="11" fill="#DFC3B6" /><circle cx="1128" cy="170" r="5" fill="#DFC3B6" /></g>
+  <g class="sun"><circle r="300" fill="url(#glow)" /><circle class="sun-disc" r="58" fill="var(--sun)" /></g>
+
+  <g class="clouds" fill="var(--cloud)">
+    <path d="M880 262C960 244 1010 262 1080 254S1210 232 1290 250C1220 264 1180 262 1120 270S960 280 880 262Z" />
+    <path d="M1240 340C1320 326 1390 338 1450 330S1560 318 1600 326V346C1530 350 1480 346 1420 354S1300 356 1240 340Z" />
+    <path d="M620 372C700 362 760 372 830 366S940 356 990 366C930 380 880 376 820 384S690 386 620 372Z" />
+  </g>
+
+  <path fill="var(--far)" d="M0 560 70 520 130 534 214 470 262 492 330 446 392 486 452 474 520 520 600 506 690 548 780 532 868 560 960 524 1030 540 1112 492 1168 508 1236 462 1300 500 1362 482 1440 530 1520 512 1600 540V760H0Z" />
+  <path fill="var(--far2)" d="M214 470 262 492 330 446 352 520 300 560 240 540ZM1236 462 1300 500 1290 556 1220 540 1200 500ZM1112 492 1168 508 1150 560 1080 552ZM452 474 520 520 500 566 440 540Z" />
+  <path fill="var(--mid)" d="M0 640C90 604 170 612 260 588 330 570 380 582 450 604 540 632 610 622 700 634L900 632C980 628 1030 602 1078 574 1104 558 1126 560 1144 574 1160 586 1176 584 1190 566 1222 526 1262 512 1300 532 1352 560 1400 596 1470 606 1520 612 1560 606 1600 598V800H0Z" />
+  <path fill="var(--mid2)" d="M1190 566C1222 526 1262 512 1300 532 1290 572 1262 588 1250 630L1180 632C1200 610 1196 588 1190 566ZM1078 574C1104 558 1126 560 1144 574 1140 600 1120 612 1116 634L1050 634C1070 612 1070 592 1078 574Z" />
+
+  <g>{towers.map((t, i) => <g><rect x={t.x} y={650 - t.h} width={t.w} height={t.h + 16} fill={i % 2 ? 'var(--city)' : 'var(--city2)'} /><g class="win" fill="var(--lit)">{Array.from({ length: Math.floor(t.h / 14) }, (_, k) => (k * 7 + i * 3) % 4 ? <rect x={t.x + 5} y={656 - t.h + k * 13} width={t.w - 12} height="4" /> : null)}</g></g>)}</g>
+  <path fill="url(#haze)" d="M0 560H1600V690H0Z" />
+  <path fill="var(--near)" d="M0 660C200 640 420 668 640 654S1100 640 1600 662V900H0Z" />
+  <g>{homes.map((h) => <g><path d={`M${h.x} ${h.y}h${h.w}v13h${-h.w}Z`} fill="var(--city)" /><path d={`M${h.x - 3} ${h.y}h${h.w + 6}v-5h${-h.w - 6}Z`} fill="var(--roof)" /><rect class="win" x={h.x + 7} y={h.y + 3} width="8" height="6" fill="var(--lit)" />{h.tree && <ellipse cx={h.x + h.w + 13} cy={h.y + 4} rx="15" ry="10" fill="var(--plant)" opacity=".8" />}</g>)}</g>
+
+  <path fill="var(--ground)" d="M0 742C180 712 380 742 560 730S900 704 1100 726 1420 712 1600 722V900H0Z" />
+
+  <g>
+    <path fill="var(--wall)" d="M1240 640H1600V770H1240Z" />
+    <path fill="var(--stone)" d="M1300 586H1366V772H1300Z" />
+    <path stroke="var(--ground)" stroke-width="2.5" opacity=".5" fill="none" d="M1300 610h66M1300 634h66M1300 658h66M1300 682h66M1300 706h66M1300 730h66M1322 586v24M1344 610v24M1318 634v24M1350 658v24M1324 682v24M1342 706v24M1318 730v24" />
+    <path class="glass" fill="var(--lit)" d="M1378 652H1600V762H1378Z" />
+    <path fill="var(--wall)" d="M1448 652h8v110h-8ZM1524 652h8v110h-8Z" />
+    <path fill="var(--stone)" d="M1398 734h38v28h-38ZM1392 722h50v14h-50ZM1548 700q14 -22 28 0v62h-28Z" opacity=".8" />
+    <path fill="var(--glass2)" d="M1252 668h36v52h-36Z" />
+    <path fill="var(--roof)" d="M1222 624H1600V646H1222ZM1410 560H1600V578H1410Z" />
+    <path fill="var(--wall)" d="M1430 578H1600V626H1430Z" />
+    <path class="glass" fill="var(--lit)" d="M1452 588H1600V620H1452Z" />
+    <path fill="var(--edge)" opacity=".8" d="M1222 624H1600V627H1222ZM1410 560H1600V563H1410Z" />
+    <path fill="var(--wall)" d="M1150 736H1600V780H1150Z" /><path fill="var(--edge)" opacity=".5" d="M1150 736H1600V739H1150Z" />
+  </g>
+
+  <Saguaro x={1010} y={770} s={0.62} />
+  <Saguaro x={1112} y={842} s={1.22} flip />
+
+  <path fill="var(--front)" d="M0 830C220 790 420 836 640 820S980 792 1180 820 1460 800 1600 812V900H0Z" />
+  <g fill="var(--rock)"><path d="M1196 852C1200 812 1240 790 1284 796 1330 800 1352 826 1356 856Z" /><path d="M1330 862C1336 832 1370 818 1404 826 1436 834 1448 850 1450 866Z" /><path d="M700 858C706 836 730 826 756 830 780 836 790 848 790 862Z" /></g>
+  <g fill="var(--edge)" opacity=".5"><path d="M1212 826C1226 800 1258 792 1290 800 1262 802 1236 810 1212 826ZM1346 844C1358 828 1384 822 1408 830 1386 830 1364 834 1346 844Z" /></g>
+  {[[1500, 868, 1.25], [830, 866, 0.7], [1040, 880, 0.8]].map(([x, y, s]) => (
+    <g transform={`translate(${x} ${y}) scale(${s})`}>{agave.map((a, i) => <path transform={`rotate(${a})`} d="M-9 6Q-13 -40 0 -92 13 -40 9 6Z" fill={i % 2 ? 'var(--plant)' : 'var(--plant2)'} />)}</g>
+  ))}
+</svg>

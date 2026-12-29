@@ -1,0 +1,12 @@
+{
+  "name": "Arizona Direct",
+  "tagline": "Arizona Choices Verified.",
+  "url": "https://arizonadirect.org",
+  "description": "Arizona Direct is an independent local guide to eating, living, hiring, booking, and exploring across Scottsdale and Arizona.",
+  "locale": "en-US",
+  "launch_status": "ready",
+  "publisher": "Arizona Direct",
+  "contact_email": "darleneaberin@gmail.com",
+  "newsletter_endpoint": null,
+  "privacy_reviewed": true
+}

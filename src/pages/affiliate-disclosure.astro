@@ -1,0 +1,7 @@
+---
+import Doc from '../layouts/Doc.astro';
+import { page, render } from '../data/guides.mjs';
+// content/pages/affiliate-disclosure.md is the source; the affiliate check requires it.
+const sections = page('affiliate-disclosure').body.split(/^## /m).slice(1).map((s) => { const i = s.indexOf('\n'); return { h: s.slice(0, i).trim(), html: render(s.slice(i + 1)) }; });
+---
+<Doc title="Arizona Direct Affiliate Disclosure" description="Learn how affiliate links and other commercial relationships support Arizona Direct without determining editorial conclusions." crumb="Affiliate Disclosure" field="plum" h1="Arizona Direct affiliate disclosure" lead="Arizona Direct may earn a commission when a reader purchases or books through certain links. This does not increase the reader's price unless a page clearly states otherwise." sections={sections} />
