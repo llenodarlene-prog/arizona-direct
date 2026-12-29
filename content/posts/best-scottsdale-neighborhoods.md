@@ -109,7 +109,7 @@ The age figures come from a [Census profile](https://proximityone.com/da2/da2nar
 
 ## Which schools are closing in Scottsdale?
 
-Scottsdale Unified closed Pima Elementary and Echo Canyon after a December 2025 vote. The board has now voted to close [Copper Ridge and Laguna Elementary](https://azpbs.org/2026/10/scottsdale-district-will-close-2-schools-adding-to-valley-school-closures/) after the 2026-27 school year.
+Scottsdale Unified closed Pima Elementary and Echo Canyon after a December 2025 vote. The board has now voted to close [Copper Ridge and Laguna Prep](https://www.kjzz.org/education/2026-10-07/scottsdale-unified-to-close-copper-ridge-and-laguna-prep-following-the-2026-27-school-year) after the 2026-27 school year.
 
 That can change the assigned school for homes that never moved. Ask the district about the exact address and the year your child would start.
 

@@ -9,6 +9,7 @@ status: published
 author: Darlene Aberin
 published: 2026-12-28
 reviewed: 2026-12-28
+modified: 2026-12-29
 affiliate: false
 sponsored: false
 image: /photos/hvac-1400.webp
@@ -21,7 +22,7 @@ Compare HVAC companies in Arizona on three things before price. Check the licens
 - **License to look for:** R-39, or a dual license that covers home air conditioning.
 - **Typical central AC replacement:** about $6,500 in Phoenix, within a $4,500 to $9,000 range.
 - **Three-ton heat pump:** about $10,000 to $13,000 installed.
-- **SRP rebate:** $75 to $225 per ton, up to $1,125, through April 30, 2027.
+- **SRP rebate:** $75 to $225 per ton, up to $1,125, if installed before April 30, 2027.
 - **Federal credit:** ended for equipment placed in service after December 31, 2025.
 
 We checked licensing rules and rebate terms on December 28, 2026. We have not tested any company, and none paid to appear.
@@ -93,13 +94,24 @@ Get three quotes between February and April. Your [July power bill](/places/cost
 
 ## Which rebates can Arizona homeowners still use?
 
-Your utility decides most of it. SRP's Cool Cash program pays $75 to $225 per ton, up to $1,125, says a [contractor's summary](https://rmiiiaz.com/learning-center/cost/srp-cool-cash-rebate). The amount depends on the type of system, and installs must finish by April 30, 2027.
+Your utility decides most of it. [SRP's Cool Cash rebate](https://www.srpnet.com/energy-savings-rebates/home/rebates/air-conditioner) pays $75 to $225 per ton, up to $1,125. We checked these terms with SRP on December 29, 2026. A licensed contractor must install the system before April 30, 2027.
 
-Contractor sites report that APS ended its equipment rebates on January 1, 2026. Confirm both programs with the utility named on your bill. Do that before you sign, because rules change mid-season.
+SRP pays by compressor type, and each system needs a 15.2 SEER2 rating or higher:
+
+| System type | SRP rebate per ton | Four-ton example |
+|---|---|---|
+| Single-stage | $75 | $300 |
+| Multi-stage | $150 | $600 |
+| Variable-capacity | $225 | $900 |
+
+Two rules can cost you the money:
+
+- **Load calculation:** SRP wants the Manual J report with every single-stage application.
+- **Filing window:** send the application within six months of the install.
+
+Contractor sites report that APS ended its equipment rebates on January 1, 2026. Check with your own utility before you sign, because either one can change its program.
 
 The [federal home improvement credit](https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit) no longer covers property placed in service after December 31, 2025. If a quote for 2026 or later subtracts it, ask for a corrected total.
-
-A worked example helps. A four-ton single-stage unit at $75 a ton would earn $300. The same size in a variable-speed unit at $225 a ton would earn $900.
 
 ## How do you keep an air conditioner running in Arizona?
 
@@ -149,6 +161,6 @@ Square feet cannot settle it, because windows, insulation and ducts change the l
 
 ### How much is the SRP rebate for a new AC?
 
-A contractor's summary lists $75 to $225 per ton, up to $1,125, through April 30, 2027. Confirm the amount with SRP before you sign.
+SRP pays $75 to $225 per ton, up to $1,125, depending on the compressor. A licensed contractor must install the system before April 30, 2027.
 
 Have two quotes that do not match? [Send us the line that differs](/contact/#guide), without your name or address.
