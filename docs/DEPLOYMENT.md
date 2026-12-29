@@ -26,3 +26,7 @@ Secrets: `DEPLOY_HOST`, `DEPLOY_USER`, `DEPLOY_ROOT`, `DEPLOY_SSH_KEY`, `SSH_KNO
 - `privacy_reviewed` set to `true` after a qualified review of the privacy policy
 
 `SITE_URL` must also be the HTTPS production address. `newsletter_endpoint` is optional, and the signup form stays hidden until it is set.
+
+## Server rules
+
+`public/.htaccess` ships with every build. It shows `404.html` for missing pages and redirects `www.arizonadirect.org` to `arizonadirect.org`.

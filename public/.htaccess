@@ -1,0 +1,10 @@
+# Show the site's own "not found" page and keep the 404 status.
+ErrorDocument 404 /404.html
+
+# One address: send www to the main domain. Certificate checks are left alone.
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^www\.arizonadirect\.org$ [NC]
+RewriteCond %{REQUEST_URI} !^/\.well-known/
+RewriteRule ^ https://arizonadirect.org%{REQUEST_URI} [R=301,L,NE]
+</IfModule>

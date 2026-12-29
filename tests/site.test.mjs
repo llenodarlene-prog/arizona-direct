@@ -87,3 +87,10 @@ test('guides carry their author, a stock photo caption and matching FAQ markup',
 test('every photo a page asks for is in the build', () => {
   for (const { f, html } of pages) for (const src of html.matchAll(/\/photos\/[\w-]+\.webp/g)) assert.ok(existsSync(join('dist', src[0])), `${f} -> ${src[0]}`);
 });
+
+test('server rules ship with the build', () => {
+  const rules = readFileSync('dist/.htaccess', 'utf8');
+  assert.match(rules, /^ErrorDocument 404 \/404\.html$/m);
+  assert.match(rules, /\^www\\\.arizonadirect\\\.org\$/);
+  assert.match(rules, /RewriteRule \^ https:\/\/arizonadirect\.org%\{REQUEST_URI\} \[R=301,/);
+});
