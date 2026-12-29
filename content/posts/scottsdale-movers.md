@@ -116,7 +116,7 @@ Federal rules cover a move that crosses a state line, and the Arizona contract l
 
 Here is the federal math on a $5,000 non-binding estimate. You owe no more than $5,500 at the door for the listed goods and services. The mover can bill any remaining balance later. The [federal rule](https://www.law.cornell.edu/cfr/text/49/375.405) spells this out.
 
-Look up the company's USDOT number in the [federal mover database](https://www.fmcsa.dot.gov/protect-your-move) before you pay a deposit. No number means no deal on an interstate move.
+Look up the company's USDOT number in the [federal mover database](https://www.fmcsa.dot.gov/protect-your-move/search-mover) before you pay a deposit. No number means no deal on an interstate move.
 
 ## How did we research this?
 
