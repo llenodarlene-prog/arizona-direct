@@ -16,6 +16,14 @@ image: /photos/cost-of-living-1400.webp
 
 The cost of living in Scottsdale is driven by housing. Typical rent was $2,117 a month in 2024, about 16 percent above Maricopa County. The typical owned home was worth $856,700, against $482,800 countywide. Most other local costs sit close to the rest of the metro area.
 
+**At a glance**
+
+- **Typical rent:** $2,117 a month in 2024, 16 percent above the county.
+- **Typical owned home:** $856,700 in 2024, 77 percent above the county.
+- **Sales tax:** 8 percent on most purchases, and 1.7 percent on groceries.
+- **State income tax:** 2.5 percent, with no city income tax.
+- **Power bills:** APS raises a typical home bill by 9.65 percent from January 1, 2027.
+
 The housing figures come from [Census survey data for 2024](https://proximityone.com/da2/da2narrative0465000_04013_2024%201.htm), republished by ProximityOne. Survey numbers lag the market, so use them for comparison, not as a quote.
 
 ## How much does housing cost in Scottsdale?
@@ -45,7 +53,27 @@ Arizona taxes personal income at one flat rate. The state listed [2.5 percent fo
 
 You will also pay sales tax on most purchases. The [combined rate in Scottsdale](https://www.scottsdaleaz.gov/taxes) is 8 percent, and the city's share is 1.7 percent. On a $1,000 sofa, that adds $80.
 
-Property tax depends on the parcel, so look up the exact address with the county. Do not rely on a citywide average.
+Property tax depends on the parcel, so look up the exact address with the county. The city's own share was $0.9124 per $100 of assessed value for 2025/26. Schools and the county add more on top.
+
+### Taxes on groceries and rent
+
+Arizona and Maricopa County do not tax groceries, but Scottsdale charges its 1.7 percent. That is $1.70 on a $100 shop. Scottsdale stopped taxing home rent on January 1, 2025, for stays longer than 29 days.
+
+### Tax on your car
+
+Arizona charges a yearly vehicle license tax. The [state formula](https://www.azleg.gov/ars/28/05801.htm) starts at 60 percent of the base retail price, then charges $2.80 per $100. A new car with a $40,000 base price works out to about $672 in the first year. The taxable value then falls 16.25 percent a year.
+
+## How much does electricity cost in Scottsdale?
+
+Budget for a high summer and a mild winter, not for an average month. [EnergySage](https://www.energysage.com/local-data/electricity-cost/az/maricopa-county/phoenix/) puts the Phoenix average near $276 a month. Its users may use more power than most. Scottsdale homes use APS or SRP, depending on the address. APS bills rise in January 2027, so an old bill understates the cost.
+
+APS told regulators that typical home bills will [rise 9.65 percent on average](https://www.azfamily.com/2026/12/23/aps-says-typical-residential-bill-will-rise-nearly-10-under-new-rates/) from January 1, 2027. A $300 July bill from 2026 would become about $329 on the same use. Duke University research found that [average cooling costs](https://www.kjzz.org/the-show/2026-08-20/cooling-cost-for-average-phoenix-area-household-went-up-120-in-just-6-years-report-says) in the Phoenix area rose $120 in six years.
+
+Three questions narrow the number for a specific home:
+
+- Which utility serves the address, APS or SRP?
+- What did the past two July and August bills say?
+- How old is the air conditioner, and does the house have a pool pump?
 
 ## What monthly costs do newcomers miss?
 
@@ -72,6 +100,29 @@ Use your own quotes, then test the worst month instead of the average one. This 
 
 Here is a worked example for rent alone. Many landlords ask for income of three times the rent. At $2,117 a month, that rule points to about $76,200 a year before tax.
 
+## What does a sample monthly budget look like?
+
+A renter at the Scottsdale median needs about $3,300 a month. That covers housing, power, food and a car, before health care and savings. We built that from public figures plus stated assumptions. Replace each line with your own quote, because the assumptions carry most of the error.
+
+| Line | Monthly amount | Where the number comes from |
+|---|---|---|
+| Rent | $2,117 | Census median for 2024 |
+| Summer electricity | $300 | Our assumption for a small home |
+| Water, trash and internet | $150 | Our assumption |
+| Groceries, with city tax | $458 | $450 assumed, plus 1.7 percent |
+| Car fuel and insurance | $300 | Our assumption, with no car payment |
+| Total | $3,325 | Sum of the lines above |
+
+That comes to $39,900 a year. On $80,000 of pay, rent alone takes about 32 percent before tax. At the city's median income of $104,893, it takes about 24 percent.
+
+### If you plan to buy
+
+Run the same table with principal, interest, insurance, property tax and dues. The same brokerage quoted a 7.18 percent mortgage survey rate in early November 2026. Ask a lender for your own rate.
+
+### If you live here part of the year
+
+Price the empty months too. Pool care, pest control and a warm but safe thermostat setting still cost money. HOA dues do not pause.
+
 ## Why is Scottsdale so expensive?
 
 Housing demand is the plain answer. Scottsdale earns more than the county as a whole. It also draws visitors and second-home buyers. Large lots, resorts and protected desert also limit how much new housing fits.
@@ -91,5 +142,17 @@ Work back from your housing cost, because no single salary fits every household.
 ### Does Scottsdale have a city income tax?
 
 No, Arizona charges a flat state income tax and Scottsdale adds none. You still pay federal income tax.
+
+### What is the average rent in Scottsdale?
+
+The Census median was $2,117 a month in 2024, including a mix of home sizes. Asking rents for new leases can run higher.
+
+### Are groceries taxed in Scottsdale?
+
+Yes, but only by the city, at 1.7 percent. Arizona and Maricopa County do not tax food for home use.
+
+### How much is property tax in Scottsdale?
+
+It depends on the parcel, the school district and the assessed value. The city's own part was $0.9124 per $100 of assessed value for 2025/26.
 
 This guide gives general information, not tax or lending advice. If you are weighing a move, send us [the cost you cannot pin down](/contact/#guide).

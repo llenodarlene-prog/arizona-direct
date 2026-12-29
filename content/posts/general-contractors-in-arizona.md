@@ -16,6 +16,14 @@ image: /photos/contractors-1400.webp
 
 Check general contractors in Arizona in three steps. Look up the license, match its classification to your job, and get a written contract. State law requires a detailed contract for most work over $1,000. If a problem comes up, that license is what opens the door to a state complaint.
 
+**At a glance**
+
+- **License needed:** for most jobs of $1,000 or more, or any job that needs a permit.
+- **Where to check:** the Arizona Registrar of Contractors license search.
+- **Written contract:** required for most work over $1,000.
+- **Complaint deadline:** two years after the project ends.
+- **Recovery fund limit:** $30,000 per homeowner and $200,000 per license.
+
 We read the statutes and rules linked here on December 28, 2026. This is general information, not legal advice.
 
 ## How do you check an Arizona contractor license?
@@ -53,6 +61,30 @@ Sometimes. State law exempts small jobs where the whole price is under $1,000, i
 
 An unlicensed worker leaves you without the main state remedy. The [recovery fund](https://www.azleg.gov/ars/32/01132.htm) has conditions, and one of them is that you hired a licensed contractor. A small saving can cost you that protection.
 
+## How do you compare contractor bids?
+
+Give every contractor the same written scope, then compare line by line. A low bid often leaves something out. Three bids on one scope show you the fair range, and which contractor read your plans. Never compare a detailed bid with a one-line price.
+
+Send the same package to each bidder:
+
+- Drawings or marked photos, with measurements.
+- Model numbers for fixtures, or a set allowance for each.
+- Who pulls the permit and pays for it.
+- Working hours, access rules and HOA limits.
+- The date you need the space back.
+
+This table shows how to read three bids on one kitchen. The numbers are our example.
+
+| Line | Bid A | Bid B | Bid C |
+|---|---|---|---|
+| Headline price | $42,000 | $47,500 | $38,000 |
+| Permit | Included | Included | Not mentioned |
+| Fixture allowance | $4,000 | $6,000 | $1,500 |
+| Disposal | Included | Included | $900 extra |
+| Price with a $6,000 allowance and disposal | $44,000 | $47,500 | $43,400 |
+
+Bid C looked $9,500 cheaper than Bid B. The gap shrinks to $4,100 once the scopes match, and C still has no permit line.
+
 ## What must the contract say?
 
 Arizona sets [minimum contract contents](https://www.azleg.gov/ars/32/01158.htm) for jobs over $1,000. The contractor gives you a signed copy. Ask for a receipt for any cash you pay.
@@ -81,6 +113,20 @@ Write to the contractor first, with photos and dates. If that fails, file with t
 
 Keep every text, invoice and photo in one folder. Dates win disputes.
 
+## How much can the Arizona recovery fund pay?
+
+Arizona's Residential Contractors' Recovery Fund pays up to $30,000 per homeowner. Each license has a $200,000 limit, shared by everyone who claims against it. The fund covers the cost to finish or repair the work, not your stress or legal fees. You must have hired a licensed contractor to qualify.
+
+The [damages section of the law](https://www.azleg.gov/ars/32/01132-01.htm) measures loss with bids from licensed contractors. It subtracts any part of the price that you never paid. Say you paid a deposit and nothing happened. The loss is then the deposit plus 10 percent yearly interest, inside the same cap.
+
+### Why the shared limit counts
+
+A Scottsdale pool builder lost its license in June 2026 after 85 complaints, [FOX 10 reported](https://www.fox10phoenix.com/news/arizona-registrar-contractors-explains-payout-limits-following-sun-state-pools-claims). A $200,000 limit covers fewer than seven full claims of $30,000. So a small deposit protects you better than the fund does.
+
+### How long you have to complain
+
+[Arizona law](https://www.azleg.gov/ars/32/01162.htm) gives you two years to file with the registrar. For most projects, the clock starts when the project ends. For a new home, it starts at closing or move-in, whichever comes first.
+
 ## Frequently asked questions
 
 ### Do general contractors need a license in Arizona?
@@ -94,5 +140,17 @@ Use the search on the Registrar of Contractors website and enter the license num
 ### What is the difference between a B and a B-3 license?
 
 A B- license covers building and repairing homes. A B-3 license covers remodeling and repair work.
+
+### How long do you have to file an ROC complaint in Arizona?
+
+You have two years after the project ends for most work. For a new home, the two years start at close of escrow or occupancy, whichever is earlier.
+
+### How much does the Arizona contractor recovery fund pay?
+
+The fund pays up to $30,000 per claimant. All claims against one residential license share a $200,000 limit.
+
+### Can a homeowner act as their own contractor in Arizona?
+
+Yes, [state law](https://www.azleg.gov/ars/32/01121.htm) exempts owners who build or improve their own property. The exemption does not fit work you plan to sell or rent within a year.
 
 Replacing a cooling system? Use the [HVAC quote checks](/home-living/hvac-companies-in-arizona/) for that trade. For any other quote, [send us what looks unclear](/contact/#guide).

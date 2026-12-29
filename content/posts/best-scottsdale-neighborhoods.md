@@ -16,6 +16,14 @@ image: /photos/neighborhoods-1400.webp
 
 The best Scottsdale neighborhoods depend on your weekday, not your weekend. Old Town suits people who want to walk to dinner. McCormick Ranch and Gainey Ranch suit a central routine. Grayhawk and DC Ranch suit golf and trail access. South Scottsdale usually costs less to buy into.
 
+**At a glance**
+
+- **Lowest median price:** 85257 in South Scottsdale, at $635,000 in October 2026.
+- **Highest median price:** 85255 in the north, at $1,820,000.
+- **Fastest sales:** 85257, at a median of 45 days.
+- **Slowest sales:** 85262 in the far north, at a median of 154 days.
+- **Biggest trap:** a Scottsdale mailing address that sits inside Phoenix.
+
 We compared areas using public records and a brokerage price report, checked on December 28, 2026. We have not rated streets or schools, and we do not label any area as safest.
 
 ## Which part of Scottsdale fits your routine?
@@ -32,6 +40,33 @@ Start with the trip you make most often. The city is about 31 miles long, so the
 | Far north, 85262 | You want desert space | Long drives and slower resale | $1,537,500 |
 
 Prices are single-family medians from a [Scottsdale brokerage report](https://celinaacosta.com/blog/scottsdale-is-the-valleys-strongest-sellers-market-which-scottsdale-do-the-numbers-mean). One month in one ZIP code can swing on a few sales. Treat the column as a rough order, not a valuation.
+
+## How fast do homes sell in each Scottsdale ZIP code?
+
+Homes sold about three times faster in South Scottsdale than in the far north. In October 2026, the median sale took 45 days in 85257 and 154 days in 85262. Days on market tells buyers where they can negotiate. A slow ZIP code gives you more time and more room on price.
+
+The same [October 2026 brokerage report](https://celinaacosta.com/blog/scottsdale-is-the-valleys-strongest-sellers-market-which-scottsdale-do-the-numbers-mean) supplies these figures. Citywide, the median was $1,225,000 from 325 sales.
+
+| ZIP code | Median price | Days on market | What that means for a buyer |
+|---|---|---|---|
+| 85257 | $635,000 | 45 | Have financing ready before you tour |
+| 85254 | $995,000 | 48 | Sellers got 98.4 percent of list price |
+| 85259 | $1,499,000 | 51 | Steady demand near the preserve |
+| 85260 | $1,125,000 | 60 | Only 15 sales, so one house can shift it |
+| 85251 | $819,250 | 73 | Compare condos and houses separately |
+| 85258 | $1,235,000 | 76 | Time to read HOA documents |
+| 85266 | $1,650,000 | 77 | Larger lots, longer drives |
+| 85255 | $1,820,000 | 81 | Wide range between communities |
+| 85250 | $825,000 | 89 | Central location with room to negotiate |
+| 85262 | $1,537,500 | 154 | Plan for a slow resale too |
+
+### Why the average misleads
+
+The citywide average was $1,618,450, almost $400,000 above the median. A few very expensive sales pull it up. Use the median when you compare areas.
+
+### Why the supply figure helps
+
+The report put October supply at 3.0 months in 85254 and 7.1 months in 85262. More supply usually means more room to ask for repairs or closing costs.
 
 ## What is it like to live in each area?
 
@@ -59,6 +94,18 @@ Confirm these four points for any address:
 - **School district:** some northern and western areas fall outside Scottsdale Unified.
 - **HOA:** ask for the rules, dues and rental limits.
 - **Town line:** Paradise Valley is its own town with its own rules.
+
+## Which Scottsdale area suits retirees, families or commuters?
+
+Match the area to the errand you repeat. Central ZIP codes suit commuters, because they sit between the two ends of the city. Planned northern communities suit golfers. Old Town suits people who want to drive less. About 28 percent of Scottsdale residents are 65 or older, against 16.9 percent across Maricopa County.
+
+The age figures come from a [Census profile](https://proximityone.com/da2/da2narrative0465000_04013_2024%201.htm). These starting points come from distance and price:
+
+- **Working in Tempe or near the airport:** start with 85257, then 85251.
+- **Working at the Airpark:** start with 85260 and 85254.
+- **Downsizing without yard work:** compare condos in 85251 and 85258.
+- **Golf or trails most weeks:** start with 85255, 85259 and 85262.
+- **School-led search:** pick the school first, then draw the boundary around it.
 
 ## Which schools are closing in Scottsdale?
 
@@ -91,5 +138,17 @@ The [police chief reported](https://www.scottsdale.org/city_news/despite-shootin
 ### What is the cheapest part of Scottsdale to buy in?
 
 Among the ZIP codes in our table, 85257 in South Scottsdale had the lowest median at $635,000. Condos can cost less than houses in several areas.
+
+### What is the most expensive ZIP code in Scottsdale?
+
+Among the ZIP codes in our October 2026 table, 85255 had the highest single-family median at $1,820,000. It covers northern communities around DC Ranch and Grayhawk.
+
+### Is 85254 in Scottsdale or Phoenix?
+
+ZIP code 85254 uses Scottsdale as its mailing city, but much of it sits inside Phoenix. Check the county parcel record for the exact house.
+
+### What is the median home price in Scottsdale?
+
+The single-family median was $1,225,000 in October 2026, up 5.6 percent in a year. That figure comes from a brokerage summary of 325 sales.
 
 Stuck between two areas? [Send us both and your commute](/contact/#guide), and we will look at what separates them.

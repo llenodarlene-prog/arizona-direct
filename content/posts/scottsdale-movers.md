@@ -16,6 +16,14 @@ image: /photos/movers-1400.webp
 
 Compare Scottsdale movers on one thing first, a signed contract that states the total price. Arizona law requires that contract before a mover starts loading. If the mover follows the law, you owe the agreed total plus any extras you approved. Walk away from any company that will not commit.
 
+**At a glance**
+
+- **Local move, three to four bedrooms:** about $1,009 to $1,786 in one 2026 estimate.
+- **Two-person crew, labor only:** about $135 an hour in Scottsdale.
+- **Required in Arizona:** a signed contract with the total price before work starts.
+- **Cancel:** any time before services begin.
+- **From another state:** federal rules cap a non-binding bill at 110 percent on delivery day.
+
 This guide covers moves within Arizona. The rules come from the [state mover statutes](https://www.azleg.gov/ars/44/01612.htm), read on December 28, 2026. It is general information, not legal advice.
 
 ## What must a moving contract include in Arizona?
@@ -31,6 +39,27 @@ Look for these items on the page:
 - Your right to cancel before services begin.
 
 A phone estimate does not meet that standard. Neither does an email that says "from $129 an hour" with no total.
+
+## How much do movers cost in Scottsdale?
+
+One 2026 estimate puts a local three to four bedroom move at $1,009 to $1,786. A studio or one-bedroom move runs about $178 to $393. Labor-only help costs about $135 an hour for two people. Stairs, long carries and peak dates push the bill up.
+
+| Home size | Full-service local estimate | What usually changes it |
+|---|---|---|
+| Studio or one bedroom | $178 to $393 | Minimum hours |
+| Two bedrooms | $426 to $655 | Elevators and parking |
+| Three to four bedrooms | $1,009 to $1,786 | Crew size and packing |
+| Five or more bedrooms | $1,797 to $2,765 | A second truck |
+
+These ranges come from [moveBuddha, updated in November 2026](https://www.movebuddha.com/moving-cost-calculator/az/scottsdale/). The labor rate comes from [HireAHelper's Scottsdale page](https://www.hireahelper.com/movers/scottsdale_az/). Both sites earn money from bookings. Use the numbers to spot a strange quote, then rely on your written totals.
+
+### A simple check on an hourly quote
+
+Say a company quotes $140 an hour, a three-hour minimum and a $95 travel charge. A five-hour job costs $795, not $700. Ask every mover to do that sum for you in writing.
+
+### When prices rise
+
+The same moveBuddha page counts May to September, weekends and month ends as peak time. It suggests rates run 20 to 30 percent higher then.
 
 ## Can a mover hold your belongings for more money?
 
@@ -72,17 +101,32 @@ Use this order in the final weeks:
 4. Move candles, wine and electronics out of the hot truck load.
 5. Photograph furniture before the crew arrives.
 
-If you are coming from another state, federal rules apply instead of the Arizona statute. Look up the mover's USDOT number with the [federal mover database](https://www.fmcsa.dot.gov/protect-your-move). Our [moving to Scottsdale timeline](/real-estate/moving-to-scottsdale/) covers vehicles, schools and utilities.
+Our [moving to Scottsdale timeline](/real-estate/moving-to-scottsdale/) covers vehicles, schools and utilities.
+
+## What rules apply to a move from another state?
+
+Federal rules cover a move that crosses a state line, and the Arizona contract law does not. Your mover must give you a written estimate. With a binding estimate, you pay that price. With a non-binding one, the mover cannot demand more than 110 percent of it on delivery day.
+
+| Question | Move inside Arizona | Move across state lines |
+|---|---|---|
+| Who sets the rules? | Arizona statute | Federal motor carrier rules |
+| What price protects you? | The contract total | The binding or non-binding estimate |
+| What can they demand at delivery? | The total, plus extras you approved in writing | 100 percent if binding, 110 percent if not |
+| Where do you check the mover? | Attorney General complaints | USDOT number in the federal database |
+
+Here is the federal math on a $5,000 non-binding estimate. You owe no more than $5,500 at the door for the listed goods and services. The mover can bill any remaining balance later. The [federal rule](https://www.law.cornell.edu/cfr/text/49/375.405) spells this out.
+
+Look up the company's USDOT number in the [federal mover database](https://www.fmcsa.dot.gov/protect-your-move) before you pay a deposit. No number means no deal on an interstate move.
 
 ## How did we research this?
 
-We read the statutes and current search results for local movers. Most pages rank companies or sell bookings. Few explain what the contract must say, so we focused on that. We do not rank movers here, because we have not verified local prices.
+We read the statutes, federal rules and current search results for local movers. Most pages rank companies or sell bookings. Few explain what the contract must say, so we focused on that. We do not rank movers here, because we have not tested any of them.
 
 ## Frequently asked questions
 
-### How much do movers cost in Scottsdale?
+### How much do movers charge per hour in Scottsdale?
 
-We do not publish an average, because we could not verify one from comparable local quotes. Three written totals for your own list will tell you more.
+HireAHelper lists about $135 an hour for a two-person, labor-only crew in Scottsdale. Full-service companies often charge more, and many set a minimum number of hours.
 
 ### Can you cancel a moving contract in Arizona?
 
@@ -91,5 +135,17 @@ Yes, state law lets you cancel any time before the services begin. Send the noti
 ### Should you tip movers in Scottsdale?
 
 Tipping is optional, and it is not part of the contract total. Decide after the job, based on the work.
+
+### Can movers charge more than the estimate in Arizona?
+
+Inside Arizona, a mover needs your written agreement before adding a service or fee. On an interstate move, a non-binding estimate caps the delivery-day bill at 110 percent.
+
+### What should you not put on a moving truck?
+
+Keep medicine, documents, jewelry and chargers with you. In a Scottsdale summer, also carry candles, wine, cosmetics and electronics in your own cooled car.
+
+### How do you report a bad mover in Arizona?
+
+File a complaint with the Arizona Attorney General's consumer office for a move inside the state. For an interstate move, report it to the federal motor carrier agency.
 
 Got a quote that does not add up? You can [send us the question](/contact/#guide) with personal details removed.

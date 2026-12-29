@@ -16,6 +16,14 @@ image: /photos/property-management-1400.webp
 
 Scottsdale property management fees usually run from 8 to 12 percent of monthly rent. A leasing fee applies when a new tenant moves in. Some companies charge a flat monthly rate instead. The leasing fee, renewal fee and repair markup can change the yearly cost more than the percentage.
 
+**At a glance**
+
+- **Typical fee:** 8 to 12 percent of monthly rent.
+- **Flat-fee example:** $99 a month for a single-family home.
+- **New tenant fee:** often 50 to 100 percent of one month of rent.
+- **Short-term rentals:** one manager publishes 20 percent.
+- **Deposit limit in Arizona:** one and a half months of rent.
+
 We compared fee pages that Scottsdale managers publish themselves, checked on December 28, 2026. No company paid to appear, and the order is not a ranking.
 
 ## How much do Scottsdale property managers charge?
@@ -41,6 +49,41 @@ Work out the full year, including one leasing event. Here is a sum at $2,167 a m
 | Yearly total | $3,684 | $2,272 |
 
 The flat plan looks cheaper here. That can flip if it leaves out inspections, renewals or repair coordination. We used the same tenant fee for both plans, so replace it with the real one.
+
+## At what rent does a flat fee beat a percentage?
+
+A $99 flat fee beats a 10 percent fee once rent passes $990 a month. Almost every Scottsdale house rents for more than that. So the flat plan wins on the monthly line alone. The real question is what the flat plan leaves out, and what each extra costs.
+
+| Monthly rent | 8 percent | 10 percent | 12 percent | $99 flat |
+|---|---|---|---|---|
+| $2,000 | $160 | $200 | $240 | $99 |
+| $2,500 | $200 | $250 | $300 | $99 |
+| $3,500 | $280 | $350 | $420 | $99 |
+| $5,000 | $400 | $500 | $600 | $99 |
+
+At $3,500 a month, the yearly gap between 10 percent and $99 flat is $3,012. Spend part of that gap on inspections and repair visits, and the two plans can meet. Ask both companies to price the same list.
+
+## Should you use a manager for a short-term rental?
+
+Hire one if you live far away or cannot answer the phone at night. Short-term management costs about twice as much, because guests change every few days. Lux Management publishes 20 percent for short stays against 10 percent for long leases. The manager also has to handle cleaning, noise calls and city rules.
+
+Compare the two models on the work, not just the income:
+
+| Question | Long-term lease | Short-term rental |
+|---|---|---|
+| Published fee at one manager | 10 percent | 20 percent |
+| City paperwork | A $10 registration, says Action Properties | A $250 yearly license |
+| Lodging tax | No city rent tax on stays over 29 days | 5 percent lodging tax plus the sales tax |
+| Insurance rule | Set by you and the lender | At least $500,000 in liability |
+| Night calls | Rare | Expect them |
+
+### Rules that catch new hosts
+
+Scottsdale wants neighbors notified within 30 days of getting the license. Hosts must also post a notice inside the front and back doors. A pool needs a barrier that meets the city's standard.
+
+### Rules that catch landlords
+
+A newly bought rental that misses county registration can draw a $1,000 city penalty. Return the deposit list within 14 business days. A tenant can sue for twice any amount you wrongly keep.
 
 ## What fees do owners miss?
 
@@ -80,6 +123,19 @@ Hiring a manager does not remove your duties. Arizona caps a security deposit at
 
 Owners who live outside Arizona need a statutory agent in the state. Short-term rentals have another layer. Scottsdale charges [$250 a year per property](https://www.scottsdaleaz.gov/codes-and-ordinances/vacation-and-short-term-rentals/information-for-owners-and-operators) and asks for neighbor notice and $500,000 in liability cover.
 
+## How do you choose a property manager in Scottsdale?
+
+Interview three, ask for a sample owner statement and call two current clients. The statement shows you how the company reports repairs, reserves and late rent. Treat a refusal as a warning sign, because you will read that page every month.
+
+Score each company on these points:
+
+1. A broker license you can find in the state database.
+2. A written fee sheet with every charge.
+3. A repair limit that needs your approval above a set amount.
+4. The average days to fill a vacancy, with the period stated.
+5. Photos and notes from inspections, on a fixed schedule.
+6. A cancellation term you can live with.
+
 ## Frequently asked questions
 
 ### What percentage do property managers take in Scottsdale?
@@ -93,5 +149,21 @@ Some do and some do not. A fee on collected rent stops when rent stops, but leas
 ### Does Scottsdale allow Airbnb rentals?
 
 Yes, with a city license, a tax license, neighbor notice and liability insurance. HOA rules can still ban short stays.
+
+### Is a flat fee or a percentage better for property management?
+
+A $99 flat fee costs less than 10 percent once rent passes $990 a month. Check what the flat plan leaves out before you decide.
+
+### How much do managers charge for short-term rentals in Scottsdale?
+
+Lux Management publishes 20 percent for short-term rentals, double its long-term rate. Cleaning, supplies and city license costs are separate questions.
+
+### How much security deposit can an Arizona landlord charge?
+
+State law caps it at one and a half months of rent. On a $2,000 lease, that means $3,000.
+
+### How long does an Arizona landlord have to return a deposit?
+
+The landlord has 14 business days, counted once you have moved out and asked for it. The tenant should get an itemized list of any deductions.
 
 Buying a rental first? Compare [home prices by Scottsdale area](/places/best-scottsdale-neighborhoods/). This guide is general information, not legal or tax advice. You can [send us a fee sheet question](/contact/#guide) with names removed.

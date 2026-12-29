@@ -16,6 +16,14 @@ image: /photos/patio-restaurants-1400.webp
 
 Scottsdale patio restaurants work best from late October to April, when normal highs stay below 90. Book lunch outside in December and January. Book dinner outside in April and October. From June to September, ask for an indoor table and treat the patio as a bonus.
 
+**At a glance**
+
+- **Best months for lunch outside:** November to March.
+- **Best months for dinner outside:** April, early May and October.
+- **Hardest months:** June to September, with normal highs of 100 to 107 degrees.
+- **Storm season:** June 15 to September 30.
+- **Dogs welcome:** at least five Scottsdale patios, listed below.
+
 The temperatures come from [NOAA climate normals](https://www.weather.gov/psr/19912020Normals) for Phoenix Sky Harbor Airport. Scottsdale climbs as you go north, so evenings there can feel cooler.
 
 ## When is patio season in Scottsdale?
@@ -43,6 +51,42 @@ Two places make good starting points because the patio is part of the draw. We c
 ### El Chorro, Paradise Valley
 
 [El Chorro](https://elchorro.com/) is at 5550 E. Lincoln Drive, in the town of Paradise Valley. [Visit Phoenix](https://www.visitphoenix.com/stories/post/best-phoenix-restaurant-patios/) lists its patio below Camelback Mountain. It serves dinner from Wednesday to Sunday and brunch on Sunday. Give yourself extra drive time from North Scottsdale.
+
+## Which Scottsdale patios allow dogs?
+
+Five Scottsdale patios publish something for dogs, according to the tourism office. They are Farm & Craft, Brat Haus, Morning Squeeze, Olive & Ivy and O.H.S.O. Brewery. The first four sit in or beside Old Town. Call ahead for a weekend, because patio seats go first in cool months.
+
+| Patio | Known for | Dog extra |
+|---|---|---|
+| Farm & Craft | Bowls, salads and cocktails | Chicken and grain bowl |
+| Brat Haus | Brats, imported beer and lawn games | A brat made for dogs |
+| Morning Squeeze | Breakfast plates | Tail Wagger menu |
+| Olive & Ivy | Mediterranean food by the canal | Free marketplace bones |
+| O.H.S.O. Brewery | Beer on a temperature-controlled patio | Biscuits made from spent grain |
+
+The details come from [Experience Scottsdale's dog guide](https://www.experiencescottsdale.com/stories/post/scottsdales-dog-friendly-spots/). The O.H.S.O. note stands out for non-dog owners too. A temperature-controlled patio stretches the season at both ends.
+
+## What time should you book an outdoor table?
+
+Book the outdoor table around the sun, not around your appetite. In winter, choose noon to 2 p.m. for warmth. In spring and fall, choose a table that starts near sunset. In summer, eat outside only at breakfast. The daily swing is about 20 to 25 degrees, so two hours changes a lot.
+
+| Season | Best start time | What to wear or bring |
+|---|---|---|
+| December to February | Noon to 2 p.m. | A layer for shade, and a coat after sunset |
+| March and April | 5:30 to 7 p.m. | A light layer |
+| May | After 7:30 p.m. | Sunglasses until sunset |
+| June to September | Before 8 a.m. | Water and a backup plan |
+| October and November | Noon, or 5:30 p.m. | A light layer by November |
+
+These times are our reading of the climate normals, not a rule from any restaurant. A shaded north-facing patio can beat a sunny one by an hour or more.
+
+### How the sun moves around the table
+
+West-facing patios keep direct sun until it sets. East-facing patios lose it by early afternoon. Ask which way your section faces, then choose the time.
+
+### How heaters and misters change the answer
+
+One heater warms the closest seats, not the whole patio. Misters work best in dry air, so they help less once monsoon humidity arrives. Ask how many tables each one covers.
 
 ## How do you book a patio table that works?
 
@@ -77,5 +121,17 @@ Usually yes, because normal highs pass 100 degrees from June to September. Early
 ### Do Scottsdale patios have heaters and misters?
 
 Many do, but coverage varies from table to table. Ask about your table when you book.
+
+### What are the best months for outdoor dining in Scottsdale?
+
+March, April, October and November give you the widest choice of times. Normal highs in those months run from about 77 to 89 degrees.
+
+### Which Scottsdale restaurants have dog-friendly patios?
+
+Farm & Craft, Brat Haus, Morning Squeeze, Olive & Ivy and O.H.S.O. Brewery all appear in the tourism office's dog guide. Ask about leash rules when you book.
+
+### Does it cool down at night in Scottsdale in summer?
+
+Not by much, because normal summer lows sit between 78 and 85 degrees. The heat stored in walls and paving keeps patios warm after dark.
 
 Planning a longer stay? See which area puts you closest to dinner in our guide to [where to stay in Scottsdale](/places/where-to-stay-in-scottsdale/). If a patio policy confuses you, [send us the question](/contact/#guide).

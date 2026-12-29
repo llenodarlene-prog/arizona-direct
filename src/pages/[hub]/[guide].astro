@@ -6,7 +6,7 @@ import Photo from '../../components/Photo.astro';
 import AuthorBox from '../../components/AuthorBox.astro';
 import { authorOf, personOf } from '../../data/authors.mjs';
 import { photos, nameOf } from '../../data/photos.mjs';
-import { published, inHub, render, faqOf, longDate } from '../../data/guides.mjs';
+import { published, inHub, render, faqOf, sourcesOf, longDate } from '../../data/guides.mjs';
 export const getStaticPaths = () => published.map((g) => { const [hub, guide] = String(g.meta.slug).split('/'); return { params: { hub, guide }, props: { g, hub: hubs.find((h) => h.slug === hub) } }; });
 const { g, hub } = Astro.props;
 const m = g.meta;
@@ -20,6 +20,9 @@ const article = { '@type': m.schema_type ?? 'Article', headline: m.title, descri
 const faq = faqOf(html);
 const extra = [...(author ? [personOf(author)] : []), ...(faq.length ? [{ '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] : [])];
 const checked = m.reviewed ?? m.published;
+const sources = sourcesOf(html);
+if (sources.length) article.citation = sources.map((s) => ({ '@type': 'WebPage', name: s.name, url: s.url }));
+article.speakable = { '@type': 'SpeakableSpecification', cssSelector: ['.guide-lead', ...(html.includes('class="glance"') ? ['.glance'] : [])] };
 ---
 <Base title={`${m.seo_title ?? m.title} | Arizona Direct`} description={m.description} trail={[[hub.nav, `/${hub.slug}/`], [m.title]]} entity={article} extra={extra} ogImage={m.image}>
   <article>
@@ -28,10 +31,11 @@ const checked = m.reviewed ?? m.published;
       {m.image && <figure>{shot ? <Photo name={shot} eager sizes="(max-width: 980px) 90vw, 45vw" /> : <img src={m.image} alt={m.image_alt ?? ''} />}{credit && <figcaption>{credit}</figcaption>}</figure>}
     </header>
     <div class="band doc">
-      <nav class="toc" aria-label="On this page" data-toc>{toc.map(([id, t]) => <a href={`#${id}`} set:html={t} />)}</nav>
+      <nav class="toc" aria-label="On this page" data-toc>{toc.map(([id, t]) => <a href={`#${id}`} set:html={t} />)}{sources.length > 0 && <a href="#sources">Sources</a>}</nav>
       <div class="guide-body">
         {m.affiliate === true && <aside class="disclose">Arizona Direct may earn a commission if you book or buy through links in this guide, at no added cost to you. <a href="/affiliate-disclosure/">Read our disclosure</a>.</aside>}
         <Fragment set:html={html} />
+        {sources.length > 0 && <section class="sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><p>The facts in this guide come from these pages. Follow them for the current price, rule or schedule.</p><ol>{sources.map((s) => <li><a href={s.url}>{s.name}</a> <span>{s.site}</span></li>)}</ol></section>}
       </div>
     </div>
   </article>

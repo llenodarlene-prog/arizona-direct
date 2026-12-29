@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Vignette from '../components/Vignette.astro';
+import Desert from '../components/Desert.astro';
 import AuthorBox from '../components/AuthorBox.astro';
 import { authors } from '../data/authors.mjs';
 import { products } from '../data/products.mjs';
@@ -22,5 +23,5 @@ const steps = [
   <section class="band"><div class="split"><h2>Our Geographic Rules</h2><div class="prose"><p>Arizona place names can overlap in casual use. Arizona Direct uses official city or town names when boundaries affect the answer. Paradise Valley is a separate town. Phoenix neighborhoods are not labeled as Scottsdale. Regional terms such as Greater Phoenix are used only when the coverage truly spans multiple municipalities.</p></div></div></section>
   <section class="band blush notes"><div><h2>Independence and Revenue</h2><p>Arizona Direct may earn revenue from advertising, sponsorships, lead referrals, and affiliate links. Commercial relationships do not buy favorable editorial conclusions. Paid placements are labeled, and affiliate disclosures appear close to relevant links.</p></div><div><h2>Corrections and Updates</h2><p>Local information changes quickly. If you see an outdated price, closed business, changed policy, or factual error, send the page link and supporting detail through our <a href="/contact/#correction">contact page</a>.</p><p>We review correction requests against current evidence. Material corrections are updated promptly and may include a visible note.</p></div><div><h2>Who Arizona Direct Serves</h2><p>Arizona Direct is written for residents, newcomers, homeowners, visitors, and professionals who want useful specifics before acting. It is also a resource for local businesses that value accurate, transparent coverage.</p></div></section>
   <section class="band"><div class="split"><h2>In Development</h2><div class="prose"><p>These four editorial products are planned. None has published yet.</p></div></div><div class="products">{products.map(([h, p]) => <div><h3>{h}</h3><p>{p}</p></div>)}</div></section>
-  <section class="cta coral"><h2>Help make Arizona information more useful</h2><p>Suggest a question we should investigate, report a change, or share a local detail that deserves verification.</p><a class="btn white" href="/contact/">Contact the Editorial Team</a></section>
+  <section class="cta coral"><Desert /><h2>Help make Arizona information more useful</h2><p>Suggest a question we should investigate, report a change, or share a local detail that deserves verification.</p><a class="btn white" href="/contact/">Contact the Editorial Team</a></section>
 </Base>

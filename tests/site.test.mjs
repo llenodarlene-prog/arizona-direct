@@ -73,6 +73,13 @@ test('guides carry their author, a stock photo caption and matching FAQ markup',
     const asked = (t.split('## Frequently asked questions')[1] ?? '').match(/^### .+$/gm) ?? [];
     assert.deepEqual((faq?.mainEntity ?? []).map((q) => q.name), asked.map((q) => q.slice(4)), `${slug} FAQ`);
     assert.ok(graph.some((x) => x['@type'] === 'Person' && x.url), `${slug} author entity`);
+    const article = graph.find((x) => x['@type'] === 'Article');
+    const listed = [...(html.match(/<section class="sources".*?<\/section>/s)?.[0] ?? '').matchAll(/<a href="([^"]+)"/g)].map((x) => x[1].replace(/&(amp|#38);/g, '&'));
+    assert.ok(listed.length, `${slug} sources`);
+    assert.deepEqual((article.citation ?? []).map((c) => c.url), listed, `${slug} citations match the visible list`);
+    assert.match(html, /<p class="guide-lead">/, `${slug} direct answer`);
+    assert.equal(html.includes('class="glance"'), t.includes('**At a glance**'), `${slug} glance panel`);
+    for (const s of article.speakable.cssSelector) assert.ok(html.includes(`class="${s.slice(1)}"`), `${slug} speakable ${s}`);
     assert.equal(html.includes('class="paid"') || html.includes('class="disclose"'), /^(sponsored|affiliate): true$/m.test(t), `${slug} disclosure`);
   }
 });

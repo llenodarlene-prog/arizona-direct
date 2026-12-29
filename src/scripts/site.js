@@ -114,7 +114,7 @@ const store = {
     const fit = (s) => { const c = document.createElement('span'); c.className = 'ruler'; c.textContent = s.selectedOptions[0].textContent; s.after(c); s.style.width = `${c.offsetWidth}px`; c.remove(); };
     const update = () => {
       const w = data.what.find((x) => x.id === what.value);
-      $('[data-verb]', f).textContent = w.verb;
+      $('[data-verb]', f).textContent = w.verb; $$('[data-art]', f).forEach((a) => a.classList.toggle('on', a.dataset.art === w.id));
       $('[data-checks]', f).replaceChildren(...w.checks.map((c) => Object.assign(document.createElement('li'), { textContent: c })));
       $('[data-where]', f).textContent = data.where.find((x) => x.id === where.value).check;
       $('[data-when]', f).textContent = data.when.find((x) => x.id === when.value).check;
@@ -166,7 +166,7 @@ $$('[data-areas]').forEach((el) => {
 /* Checklists */
 $$('[data-checklist]').forEach((el) => {
   const key = `azd-check-${el.dataset.checklist}`, boxes = $$('input', el), saved = store.get(key) ?? [];
-  const tally = () => { $('[data-n]', el).textContent = boxes.filter((b) => b.checked).length; };
+  const tally = () => { const n = boxes.filter((b) => b.checked).length; $('[data-n]', el).textContent = n; el.style.setProperty('--done', n / boxes.length); };
   boxes.forEach((b) => { b.checked = saved.includes(b.id); b.addEventListener('change', () => { store.set(key, boxes.filter((x) => x.checked).map((x) => x.id)); tally(); }); });
   $('[data-clear]', el).addEventListener('click', () => { boxes.forEach((b) => { b.checked = false; }); store.set(key, []); tally(); });
   const copy = $('[data-copy]', el), label = copy.textContent;

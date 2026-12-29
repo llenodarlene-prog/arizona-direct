@@ -16,6 +16,14 @@ image: /photos/old-town-restaurants-1400.webp
 
 Old Town Scottsdale restaurants cover every meal, but few cover all of them well for you. Olive & Ivy opens its marketplace at 7 a.m. The Mission serves lunch and dinner daily. FnB opens for dinner only. Malee's closes early on most nights, so plan it as a first stop.
 
+**At a glance**
+
+- **Earliest coffee:** Olive & Ivy's marketplace, from 7 a.m.
+- **Latest kitchens to check:** The Mission and Olive & Ivy, both open to 11 p.m. on weekends.
+- **Dinner only:** FnB, from Tuesday to Saturday.
+- **Parking:** free public garages, with a three-hour limit on historic core streets.
+- **Dog-friendly patios:** Farm & Craft, Brat Haus, Morning Squeeze and Olive & Ivy.
+
 We checked hours and addresses on December 28, 2026, using restaurant pages. This is desk research, and we have not reviewed the food in person.
 
 ## Which Old Town restaurants are open for each meal?
@@ -60,6 +68,30 @@ These habits save time on a busy night:
 
 If you are staying nearby, you may not need the car at all. The free trolley and short walks cover much of [Scottsdale without a car](/things-to-do/scottsdale-without-a-car/).
 
+## Which Old Town restaurants are dog friendly?
+
+Four Old Town spots welcome dogs on the patio, says the city's tourism office. They are Farm & Craft, Brat Haus, Morning Squeeze and Olive & Ivy. All four have something for the dog. Rules can change on busy nights, so ask when you book.
+
+The details come from the [Experience Scottsdale dog guide](https://www.experiencescottsdale.com/stories/post/scottsdales-dog-friendly-spots/). Our [patio season guide](/food-scene/scottsdale-patio-restaurants/) compares what each one offers. Pavement gets hot long before the air feels hot. In warm months, walk the dog early and ask for a shaded table.
+
+## How do you plan one full evening in Old Town?
+
+Pick one anchor, then keep everything else within a short walk. Dinner is the usual anchor, so book it first. Add a gallery, a dessert stop or a waterfront walk around it. Thursday gives you the most to do, because the galleries stay open for ArtWalk.
+
+These three plans use only places in this guide:
+
+1. **Gallery Thursday:** Malee's at 5:30 p.m., then ArtWalk on Main Street from 7 to 9 p.m.
+2. **Produce-led Friday:** FnB at 6 p.m., then a walk along the canal by Soleri Bridge.
+3. **Group Saturday:** a farmers market morning, a pool afternoon and The Mission after 8 p.m.
+
+### If one person wants dessert only
+
+[Sugar Bowl](https://www.sugarbowlscottsdale.com/) has served ice cream in Old Town since 1958. It works as a meeting point before or after dinner.
+
+### If the group splits up
+
+Choose a landmark such as Soleri Bridge or the library garage as the meeting point. Phones run flat on a long night, and Old Town has several similar corners.
+
 ## Which Old Town restaurant suits your group?
 
 Match the format to the group before you compare menus. A large party needs shared plates and a late kitchen. A couple can book somewhere smaller and slower.
@@ -84,5 +116,17 @@ Public garages, lots and street spaces are free, according to the local parking 
 ### Which Old Town restaurants open late?
 
 The Mission and Olive & Ivy both list 11 p.m. closing times on Friday and Saturday. Kitchens can close earlier, so ask about last seating.
+
+### What is Old Town Scottsdale known for eating?
+
+Old Town mixes Arizona produce, modern Latin cooking, steak, seafood and casual patios. FnB, The Mission and Olive & Ivy show three very different sides of it.
+
+### Where can you park overnight in Old Town Scottsdale?
+
+Check the sign at the garage entrance, because time limits vary by structure. Street spaces in the historic core allow three hours.
+
+### Which Old Town restaurants take large groups?
+
+The Mission lists a family-style menu and private events. Call any restaurant for eight or more people, and ask about a minimum spend.
 
 Hours change faster than any guide. If you find one that is out of date, [send us a correction](/contact/#correction) with the restaurant's page.
