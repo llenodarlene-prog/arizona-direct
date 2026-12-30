@@ -98,11 +98,12 @@ test('scheduled guides wait for their date on the live site and preview on stagi
   }
 });
 
-test('brand screenshots are captioned, described and in the build', () => {
+test('brand and place photos are credited, described and in the build', () => {
   for (const { f, html } of pages) for (const [fig, src, alt] of html.matchAll(/<figure class="brand-shot"><img src="([^"]+)" alt="([^"]*)".*?<\/figure>/gs)) {
     assert.ok(existsSync(join('dist', src)), `${f} -> ${src}`);
     assert.ok(alt.length > 15, `${f} ${src} alt text`);
-    assert.match(fig, /<figcaption>Screenshot of the official page for <a href="https:[^"]+">[^<]+<\/a>, captured \w+ \d+, \d{4}\./, `${f} ${src} caption`);
+    assert.match(fig, /<figcaption><a href="https:[^"]+">[^<]+<\/a>[^<]*\. <small class="photo-credit">Photo by <a href="https:[^"]+">[^<]+<\/a>, (public domain|<a href="https:\/\/creativecommons\.org\/licenses\/by(-sa)?\/\d\.\d\/">CC BY(-SA)? \d\.\d<\/a>)\./, `${f} ${src} credit`);
+    assert.doesNotMatch(fig, /screenshot/i, `${f} ${src} shows the place, not its website`);
   }
 });
 

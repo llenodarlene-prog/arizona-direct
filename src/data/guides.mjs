@@ -34,7 +34,9 @@ const md = new Marked({
     image({ href, text }) {
       const shot = brands[href.replace('brand:', '')];
       if (!href.startsWith('brand:') || !shot) throw new Error(`Guide image ${href} is not in src/data/brands.mjs`);
-      return `<figure class="brand-shot"><img src="/brands/${href.slice(6)}.webp" alt="${esc(text)}" width="1000" height="625" loading="lazy" decoding="async"><figcaption>Screenshot of the official page for <a href="${esc(shot.url)}">${esc(shot.name)}</a>, captured ${longDate(shot.on)}.</figcaption></figure>`;
+      const [license, terms] = shot.license;
+      const credit = `Photo by <a href="${esc(shot.photo)}">${esc(shot.by)}</a>, ${terms ? `<a href="${terms}">${license}</a>` : license}. Cropped.`;
+      return `<figure class="brand-shot"><img src="/brands/${href.slice(6)}.webp" alt="${esc(text)}" width="1000" height="625" loading="lazy" decoding="async"><figcaption><a href="${esc(shot.url)}">${esc(shot.name)}</a>${shot.note ? ` ${esc(shot.note)}` : ''}. <small class="photo-credit">${credit}</small></figcaption></figure>`;
     },
     heading({ tokens, depth }) {
       const text = this.parser.parseInline(tokens);
@@ -52,10 +54,10 @@ export const render = (body) => md.parse(body.replace(/^\s*# .+\n/, ''))
   .replace(/<p>(<figure.*?<\/figure>)<\/p>/gs, '$1')
   .replace('<p>', '<p class="guide-lead">')
   .replace(/<p><strong>At a glance<\/strong><\/p>\s*(<ul>.*?<\/ul>)/s, '<section class="glance" aria-labelledby="glance"><p id="glance">At a glance</p>$1</section>');
-// Outside pages a guide links to, in reading order. Paid links are not sources.
+// Outside pages a guide links to, in reading order. Paid links and photo credits are not sources.
 export const sourcesOf = (html) => {
   const seen = new Map();
-  for (const [, href, text] of html.matchAll(/<a href="(https:[^"]+)"[^>]*>(.*?)<\/a>/g)) {
+  for (const [, href, text] of html.replace(/<small class="photo-credit">.*?<\/small>/gs, '').matchAll(/<a href="(https:[^"]+)"[^>]*>(.*?)<\/a>/g)) {
     const url = href.replace(/&amp;/g, '&');
     if (!seen.has(url) && !isAffiliate(url)) seen.set(url, { url, name: plain(text).replace(/^./, (c) => c.toUpperCase()), site: new URL(url).hostname.replace(/^www\./, '') });
   }
