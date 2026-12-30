@@ -103,7 +103,7 @@ Going further north? Read the [Grand Canyon from Phoenix](/things-to-do/grand-ca
 
 ## Which hikes suit beginners?
 
-Choose a short, signed trail and check its status the same morning. The city posts trailhead closures on the preserve page. Pinnacle Peak Park is another choice, but it bans dogs and bikes on the trail.
+Choose a [short, signed trail](/things-to-do/best-hikes-in-scottsdale/) and check its status the same morning. The city posts trailhead closures on the preserve page. Pinnacle Peak Park is another choice, but it bans dogs and bikes on the trail.
 
 Carry more water than you think you need. Bring a map, sturdy shoes and sun cover, and turn back early if the heat builds.
 
@@ -135,7 +135,7 @@ Yes, if you stay in or near Old Town and use rideshare for longer trips. The fre
 
 ### What is Scottsdale best known for?
 
-Scottsdale is known for resorts, golf, spas, Old Town and the McDowell Sonoran Preserve. The preserve alone covers more than 30,500 acres.
+Scottsdale is known for resorts, [golf](/things-to-do/best-golf-courses-in-scottsdale/), spas, Old Town and the McDowell Sonoran Preserve. The preserve alone covers more than 30,500 acres.
 
 ### What can you do in Scottsdale with kids?
 
@@ -147,6 +147,6 @@ The audio tour costs $44 for an adult and $22 for youth from October to May. Tic
 
 ### When is the best time to visit Scottsdale?
 
-March, April, October and November give you warm days and mild evenings. Late January to March also brings the largest crowds and events.
+[March, April, October and November](/things-to-do/best-time-to-visit-scottsdale/) give you warm days and mild evenings. Late January to March also brings the largest crowds and events.
 
 Tell us your dates and who is coming. We can turn a [question about your trip](/contact/#guide) into the next guide.

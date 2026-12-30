@@ -2,9 +2,13 @@
 // repository checks use. The slug carries the hub: food-scene/some-guide.
 import { Marked } from 'marked';
 import { readDocuments, slugOf, isPublished, isPost } from '../../scripts/lib/content.mjs';
+import { brands } from './brands.mjs';
 import affiliate from '../../data/affiliate.json' with { type: 'json' };
 
-const docs = (await readDocuments()).filter(isPublished);
+const all = await readDocuments();
+const docs = all.filter(isPublished);
+// Links to a guide that is still scheduled read as plain text until it is live.
+const waiting = new Set(all.filter((d) => isPost(d) && !isPublished(d)).map(slugOf));
 export const published = docs.filter(isPost).sort((a, b) => String(b.meta.published).localeCompare(String(a.meta.published)));
 export const page = (id) => docs.find((d) => !isPost(d) && d.meta.id === id);
 export const url = slugOf;
@@ -23,8 +27,14 @@ export const slugify = (s) => s.toLowerCase().replace(/<[^>]+>|&\w+;/g, '').repl
 const md = new Marked({
   renderer: {
     link({ href, tokens }) {
+      if (waiting.has(href.split('#')[0])) return this.parser.parseInline(tokens);
       const rel = isAffiliate(href) ? ` rel="${affiliate.default_rel.join(' ')}"` : '';
       return `<a href="${esc(href)}"${rel}>${this.parser.parseInline(tokens)}</a>`;
+    },
+    image({ href, text }) {
+      const shot = brands[href.replace('brand:', '')];
+      if (!href.startsWith('brand:') || !shot) throw new Error(`Guide image ${href} is not in src/data/brands.mjs`);
+      return `<figure class="brand-shot"><img src="/brands/${href.slice(6)}.webp" alt="${esc(text)}" width="1000" height="625" loading="lazy" decoding="async"><figcaption>Screenshot of the official page for <a href="${esc(shot.url)}">${esc(shot.name)}</a>, captured ${longDate(shot.on)}.</figcaption></figure>`;
     },
     heading({ tokens, depth }) {
       const text = this.parser.parseInline(tokens);
@@ -39,6 +49,7 @@ const md = new Marked({
 // The page template prints the H1, so a leading "# Title" is dropped.
 // The first paragraph is the direct answer. A list under "**At a glance**" becomes a panel.
 export const render = (body) => md.parse(body.replace(/^\s*# .+\n/, ''))
+  .replace(/<p>(<figure.*?<\/figure>)<\/p>/gs, '$1')
   .replace('<p>', '<p class="guide-lead">')
   .replace(/<p><strong>At a glance<\/strong><\/p>\s*(<ul>.*?<\/ul>)/s, '<section class="glance" aria-labelledby="glance"><p id="glance">At a glance</p>$1</section>');
 // Outside pages a guide links to, in reading order. Paid links are not sources.
