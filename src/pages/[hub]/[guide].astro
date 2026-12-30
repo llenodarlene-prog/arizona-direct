@@ -15,7 +15,7 @@ const toc = [...html.matchAll(/<h2 id="([^"]+)">(.*?)<\/h2>/g)].map((x) => [x[1]
 const more = inHub(hub.slug).filter((x) => x !== g).slice(0, 3);
 const author = authorOf(m.author);
 const shot = nameOf(m.image);
-const credit = shot ? `Photo: ${photos[shot].by ? `${photos[shot].by} / ` : ''}Pexels. Stock image, not a place or business named here.` : m.image_credit;
+const credit = shot ? `Photo: ${photos[shot].by ? `${photos[shot].by} / ` : ''}Pexels. Stock image${photos[shot].shows ?? ', not a place or business named here'}.` : m.image_credit;
 const article = { '@type': m.schema_type ?? 'Article', headline: m.title, description: m.description, datePublished: m.published, dateModified: m.modified ?? m.published, author: author ? { '@id': personOf(author)['@id'], '@type': 'Person', name: author.name, url: personOf(author).url } : { '@type': 'Person', name: m.author }, articleSection: hub.nav, ...(m.image && { image: m.image }) };
 const faq = faqOf(html);
 const extra = [...(author ? [personOf(author)] : []), ...(faq.length ? [{ '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] : [])];
