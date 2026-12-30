@@ -2,11 +2,14 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
+import { readDocuments, isPublished, isPost } from '../scripts/lib/content.mjs';
 
 const production = process.env.BUILD_ENV === 'production';
 const pages = readdirSync('dist', { recursive: true }).filter((f) => f.endsWith('.html')).map((f) => ({ f, html: readFileSync(join('dist', f), 'utf8') }));
 const expected = ['', 'about', 'food-scene', 'real-estate', 'home-living', 'wellness-beauty', 'things-to-do', 'local-services', 'business-professionals', 'places', 'contact', 'editorial-standards', 'affiliate-disclosure', 'privacy', 'authors/darlene-aberin'];
 const attr = (html, re) => [...html.matchAll(re)].map((m) => m[1]);
+
+const docs = await readDocuments();
 
 test('every page in the copy document is built', () => {
   for (const p of expected) assert.ok(existsSync(join('dist', p, 'index.html')), p || 'home');
@@ -62,7 +65,7 @@ test('internal publishing notes and em dashes stay out of the pages', () => {
 });
 
 test('guides carry their author, a stock photo caption and matching FAQ markup', () => {
-  const guides = readdirSync('content/posts').filter((f) => f.endsWith('.md')).map((f) => readFileSync(join('content/posts', f), 'utf8')).filter((t) => /^status: published$/m.test(t));
+  const guides = docs.filter((d) => isPost(d) && isPublished(d)).map((d) => readFileSync(d.file, 'utf8'));
   for (const t of guides) {
     const slug = t.match(/^slug: (.+)$/m)[1];
     const html = readFileSync(join('dist', slug, 'index.html'), 'utf8');
@@ -81,6 +84,25 @@ test('guides carry their author, a stock photo caption and matching FAQ markup',
     assert.equal(html.includes('class="glance"'), t.includes('**At a glance**'), `${slug} glance panel`);
     for (const s of article.speakable.cssSelector) assert.ok(html.includes(`class="${s.slice(1)}"`), `${slug} speakable ${s}`);
     assert.equal(html.includes('class="paid"') || html.includes('class="disclose"'), /^(sponsored|affiliate): true$/m.test(t), `${slug} disclosure`);
+  }
+});
+
+test('scheduled guides wait for their date on the live site and preview on staging', () => {
+  const preview = process.env.BUILD_ENV === 'staging';
+  const scheduled = docs.filter((d) => isPost(d) && d.meta.status === 'published' && String(d.meta.published) > (process.env.PUBLISH_DATE || new Date().toISOString().slice(0, 10)));
+  const search = readFileSync('dist/search.json', 'utf8');
+  const map = readFileSync('dist/sitemap.xml', 'utf8');
+  for (const { meta } of scheduled) {
+    assert.equal(existsSync(join('dist', meta.slug, 'index.html')), preview, `${meta.slug} page`);
+    if (!preview) for (const [where, text] of [['search', search], ['sitemap', map], ...pages.map((p) => [p.f, p.html])]) assert.ok(!text.includes(`/${meta.slug}/`), `${where} mentions ${meta.slug} early`);
+  }
+});
+
+test('brand screenshots are captioned, described and in the build', () => {
+  for (const { f, html } of pages) for (const [fig, src, alt] of html.matchAll(/<figure class="brand-shot"><img src="([^"]+)" alt="([^"]*)".*?<\/figure>/gs)) {
+    assert.ok(existsSync(join('dist', src)), `${f} -> ${src}`);
+    assert.ok(alt.length > 15, `${f} ${src} alt text`);
+    assert.match(fig, /<figcaption>Screenshot of the official page for <a href="https:[^"]+">[^<]+<\/a>, captured \w+ \d+, \d{4}\./, `${f} ${src} caption`);
   }
 });
 

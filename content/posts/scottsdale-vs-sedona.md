@@ -7,7 +7,7 @@ slug: places/scottsdale-vs-sedona
 category: places
 status: published
 author: Darlene Aberin
-published: 2026-12-30
+published: 2027-01-02
 reviewed: 2026-12-30
 affiliate: false
 sponsored: false
@@ -66,9 +66,35 @@ Many Sedona lots need a Red Rock Pass. It costs $5 a day, $15 a week or $20 a ye
 
 The free [Sedona Shuttle](https://sedonashuttle.com/trailhead-shuttle) serves five popular trailheads from Thursday to Sunday, all year. It needs no reservation. The [Cathedral Rock lot](https://redrockpass.com/trailheads/) closes to private cars while the shuttle runs. A pass will not get you in then.
 
+![Sedona Shuttle page describing free rides to five trailheads from Thursday to Sunday](brand:shuttle)
+
+Use the route numbers to match a shuttle to your hike:
+
+| Shuttle route | Trailheads | Where you park for free |
+|---|---|---|
+| Route 11 | Dry Creek Vista and Mescal | West SR 89A lot |
+| Route 12 | Dry Creek Vista | Posse Grounds lot |
+| Route 14 | Soldier Pass | Posse Grounds lot |
+| Route 15 | Cathedral Rock and Little Horse | North SR 179 lot |
+
+The first buses leave at 7 a.m. on Routes 11 and 15. [Route 15](https://sedonashuttle.com/routes/route-15/) then runs about every 15 minutes. The shuttle adds days during spring break and some holidays.
+
 ### What to know about Scottsdale trailheads
 
 The McDowell Sonoran Preserve costs nothing and opens around sunrise. Gateway and Lost Dog Wash suit a first visit. Our guide to the [best hikes in Scottsdale](/things-to-do/best-hikes-in-scottsdale/) compares distance and climbing for each one.
+
+### How do the famous hikes compare?
+
+Sedona's best-known trails are short and steep. Scottsdale's are longer and steadier. The Sedona figures come from the Forest Service pages for [Cathedral Rock](https://www.fs.usda.gov/r03/coconino/recreation/trails/cathedral-rock-trail-no-170) and [Devil's Bridge](https://www.fs.usda.gov/r03/coconino/recreation/trails/devils-bridge-trail-no-120).
+
+| Hike | Where | Round trip | Climb |
+|---|---|---|---|
+| Cathedral Rock | Sedona | 1.1 miles | 669 ft |
+| Devil's Bridge | Sedona | 1.6 miles | 371 ft |
+| Gateway Loop | Scottsdale | 4.4 miles | 655 ft |
+| Pinnacle Peak | Scottsdale | 4 miles | 1,300 ft in total |
+
+Devil's Bridge gets longer if you ride the shuttle. The 1.6 miles start at its own trailhead. Other guides list about four miles from Dry Creek Vista.
 
 ## Which costs more?
 
@@ -83,6 +109,38 @@ We could not find matching hotel averages from one source for both places. So we
 
 Slide Rock charges $30 from May to September and $20 the rest of the year. That covers up to four people. The room figure is from the [Scottsdale lodging report](https://www.scottsdaleaz.gov/docs/default-source/scottsdaleaz/tourism/lodging-statistics-report.pdf?sfvrsn=c0a645f2_8). To compare fairly, price the same two nights in both places with taxes and resort fees included.
 
+### A worked example for two hikers
+
+Say two people spend three days on trails with one car. In Scottsdale, parking costs nothing. In Sedona, one $15 weekly pass covers the parking at pass sites. Add one October to April stop at Slide Rock for $20, and the total is $35. The gap is small, so let the room price decide.
+
+### Where the hidden costs sit
+
+Scottsdale's extras come from resorts, such as daily fees and valet parking. Sedona's come from tours and from gas for the longer drive. Our [Scottsdale hotel guide](/places/where-to-stay-in-scottsdale/) shows how to add up a full nightly cost.
+
+## What is there to do besides hiking?
+
+Scottsdale has the longer list, and most of it works in bad weather. Sedona's list is shorter and leans on views and water. Here are the stops that shape a day in each place.
+
+### In Scottsdale
+
+![Taliesin West home page showing Frank Lloyd Wright's desert buildings at dusk](brand:taliesin)
+
+- **[Taliesin West](https://franklloydwright.org/taliesin-west/):** Frank Lloyd Wright's winter home and a World Heritage site. The self-guided audio tour takes 60 to 75 minutes.
+- **Old Town:** galleries, bars and restaurants you can walk between.
+- **Golf:** Golf Digest counts 71 public courses within 15 miles.
+- **Spas and pools:** a good fallback when the heat ends your morning early.
+
+### In Sedona
+
+![Slide Rock State Park page showing the historic homestead in Oak Creek Canyon](brand:slide)
+
+- **[Slide Rock State Park](https://azstateparks.com/slide-rock/):** a natural water slide on an old apple farm. You must arrive by car, since the park bars walk-ins and drop-offs.
+- **Red rock viewpoints:** sunrise and sunset are the times to go.
+- **Jeep and air tours:** several companies run them, and we have not compared prices.
+- **Grand Canyon day trip:** about two hours each way.
+
+Pets are banned from Slide Rock between May 1 and September 30. The park store opens on weekends only from November to March. Bring your own water in winter.
+
 ## What is closed in Sedona right now?
 
 Two well-known stops were shut when we checked. Both closures affect winter plans for 2027, so look again before you book around them.
@@ -91,7 +149,9 @@ Two well-known stops were shut when we checked. Both closures affect winter plan
 - **West Fork Trail:** closed by order through February 28, 2027, according to the [pass guide's update log](https://redrockpass.com/updates/).
 - **Slide Rock State Park:** open, but with no drinking water, and with portable toilets instead of restrooms.
 
-Scottsdale has a closure too. The city shut Tom's Thumb Trailhead on November 18, 2026 to clear loose boulders. We found no reopening date.
+![Red Rock State Park page showing a dirt trail below red cliffs](brand:redrock)
+
+Scottsdale has a closure too. The city shut [Tom's Thumb Trailhead](https://www.scottsdaleaz.gov/preserve) on November 18, 2026 to clear loose boulders. We found no reopening date.
 
 ## Who should pick Scottsdale, and who should pick Sedona?
 
@@ -151,6 +211,14 @@ Scottsdale is easier with small children, because pools and indoor stops fill ho
 ### Does it snow in Sedona?
 
 It can, since normal December and January lows sit near 33 degrees. Scottsdale's normal January low is 46, so snow is not part of the plan there.
+
+### Do you need a pass to hike in Sedona?
+
+You need a Red Rock Pass or a federal pass to park at many trailheads. It costs $5 a day, and the free shuttle avoids it on Thursdays to Sundays.
+
+### How many days do you need in Sedona?
+
+Two nights give you two mornings on the trails, which suits a first visit. Add a third if you want Slide Rock or the Grand Canyon.
 
 ### Do you need a car in Sedona?
 

@@ -7,7 +7,7 @@ slug: things-to-do/best-hikes-in-scottsdale
 category: things-to-do
 status: published
 author: Darlene Aberin
-published: 2026-12-30
+published: 2027-01-02
 reviewed: 2026-12-30
 affiliate: false
 sponsored: false
@@ -44,6 +44,10 @@ Eight trails cover every level from a stroll to a steep climb. The levels are ou
 
 The [south area map](https://www.scottsdaleaz.gov/docs/default-source/scottsdaleaz/preserve/preserve-south-area-trail-map.pdf?sfvrsn=269781e7_2) covers Gateway, Lost Dog Wash and Sunrise. The [north area map](https://www.scottsdaleaz.gov/docs/default-source/scottsdaleaz/preserve/preserve-north-area-trail-map.pdf?sfvrsn=1af6134b_2) covers Brown's Ranch. "About" means we added up the map's segments. The city rounds each one to a tenth of a mile.
 
+![McDowell Sonoran Preserve page showing saguaros at sunset below the mountains](brand:preserve)
+
+Every hike here except Pinnacle Peak sits inside the McDowell Sonoran Preserve. The city describes it as more than 30,500 acres with over 230 miles of trails. The Jane Rau trail and Brown's Mountain start from its northern side.
+
 ### How steep is each climb?
 
 Distance hides effort, so we divided the climb by the uphill miles. This works for trails that go up and come back the same way.
@@ -58,6 +62,40 @@ By that measure, Sunrise Peak is more than twice as steep as Brown's Mountain.
 ### What about Pinnacle Peak?
 
 Pinnacle Peak dips and climbs in both directions, so its numbers work differently. The high point sits only 319 feet above the trailhead. All the ups and downs still add up to about 1,300 feet.
+
+## Which Scottsdale trailhead should you use?
+
+Choose the trailhead first, because it decides your parking, water and drive. Gateway is the best default for visitors. This table lists the addresses to put in your map app.
+
+| Trailhead | Address | Best hikes from here | Status when checked |
+|---|---|---|---|
+| Gateway | 18333 N. Thompson Peak Parkway | Bajada, Saguaro Loop, Gateway Loop | Open |
+| Lost Dog Wash | 12601 N. 124th Street | Lost Dog and Taliesin Overlooks | Open |
+| Sunrise | 12101 N. 145th Way | Sunrise Peak | Open |
+| Brown's Ranch | 30301 N. Alma School Parkway | Jane Rau, Brown's Mountain | Reopened, with new routes |
+| Pinnacle Peak | 26802 N. 102nd Way | Pinnacle Peak Trail | Open |
+| Tom's Thumb | North side of the preserve | Tom's Thumb, the Lookout | Closed |
+
+### What are the rules in the preserve?
+
+The rules are short. These come from the [city's preserve page](https://www.scottsdaleaz.gov/preserve):
+
+- **Hours:** sunrise to sunset, every day, free of charge.
+- **Dogs:** on a handheld leash of six feet or less, with waste carried out.
+- **E-bikes and scooters:** not allowed, apart from approved mobility needs.
+- **Alcohol, smoking and fires:** not allowed.
+- **Photo sessions and group events:** you need a special use permit.
+
+### How do you pick a trail in one minute?
+
+Match your group to one line below, then check the closure notes.
+
+1. **Toddlers or grandparents:** Bajada Nature Trail.
+2. **One hour and a view:** Lost Dog Overlook.
+3. **Two hours and a steady grade:** Taliesin Overlook.
+4. **Two to three hours and real climbing:** Gateway Loop.
+5. **Big views without a dog:** Pinnacle Peak.
+6. **A hard workout:** Sunrise Peak.
 
 ## What are the easy hikes in Scottsdale?
 
@@ -78,13 +116,21 @@ Pick by what you want to see and who is coming. Dogs, bikes and parking differ m
 
 This is the classic first loop, reached from 18333 N. Thompson Peak Parkway. It climbs to Gateway Saddle at 2,375 feet and comes down a different way. Leashed dogs may join you.
 
+Plan about two and a half hours at a relaxed pace, which is our estimate. Either direction takes you over the same saddle.
+
 ### Pinnacle Peak
 
-[Pinnacle Peak Park](https://www.scottsdaleaz.gov/parks/pinnacle-peak-park) sits at 26802 N. 102nd Way, with 90 parking spaces. The city says the trail takes [one and a half to two hours](https://www.scottsdaleaz.gov/parks/find-a-park/pinnacle-peak-park/pinnacle-peak-faq). It allows no dogs or bikes, and the trail itself has no water or restroom.
+[Pinnacle Peak Park](https://www.scottsdaleaz.gov/parks/pinnacle-peak-park) sits at 26802 N. 102nd Way, with 90 parking spaces. The city says the trail takes [one and a half to two hours](https://www.scottsdaleaz.gov/parks/find-a-park/pinnacle-peak-park/pinnacle-peak-faq). It allows no dogs or bikes, and the trail itself has no water or restroom. Both wait for you back at the trailhead.
+
+Do not park on the Jomax Road side, because police issue citations there. Numbered PK markers along the trail help rescuers find you, so notice the last one you passed.
 
 ### Taliesin Overlook
 
 Follow the Lost Dog Wash trail north for about two miles to a viewpoint at 2,092 feet. The grade stays gentle most of the way. It is a good test before you try a peak.
+
+### Brown's Mountain
+
+This is the pick for the far north side of the preserve. The climb is about 540 feet over two miles. Go here if you want to bring a leashed dog, since Pinnacle Peak bans them.
 
 ## What are the hardest hikes in Scottsdale?
 
@@ -96,17 +142,27 @@ Sunrise Peak is the hardest pick here with an open trailhead. You start at 12101
 | Tom's Thumb | 4.4 miles | 1,027 ft | Trailhead closed |
 | The Lookout | 5 miles | 1,045 ft | Same closed trailhead |
 
+![City of Phoenix page for Camelback Mountain with a saguaro in front of the rock](brand:camelback)
+
 [Camelback Mountain](https://www.phoenix.gov/parks/trails/locations/camelback-mountain) is the famous hard climb nearby, but it belongs to Phoenix. Scottsdale describes Pinnacle Peak as easier than Camelback. The Echo Canyon and Cholla trailheads both have water.
 
 ## Which Scottsdale trails are closed right now?
 
-Tom's Thumb Trailhead was closed when we checked. The city shut it on November 18, 2026, so crews could remove boulders loosened by heavy rain. We found no reopening date. That also blocks the usual start for the Lookout and Marcus Landslide trails.
+Tom's Thumb Trailhead was closed when we checked. The [city shut it](https://www.scottsdaleaz.gov/preserve) on November 18, 2026, so crews could remove boulders loosened by heavy rain. It gives no reopening date. That also blocks the usual start for the Lookout and Marcus Landslide trails.
 
 Brown's Ranch reopened on October 30, 2026, according to a [local report citing the city](https://neighborsluxury.com/blog/browns-ranch-reopened-before-its-trail-map-did). Workers rerouted five trail sections near the parking lot. Follow the new signs over an older map. Check the city's [preserve page](https://www.scottsdaleaz.gov/preserve) on the morning you go.
 
 ## When is the best season to hike in Scottsdale?
 
 November to March gives you comfortable temperatures for most of the day. April and October work well before noon. From May to September, finish early or choose something indoors.
+
+Here is how the year breaks down for hikers:
+
+- **December to February:** start any time, and carry a layer for the wind.
+- **March and April:** start by 9 a.m., and expect company.
+- **May and September:** start at first light and stay under two hours.
+- **June to August:** choose a flat trail at dawn, or skip it.
+- **October and November:** mornings are best until the heat breaks in mid-October.
 
 The preserve opens and closes with the sun. These [posted hours](https://www.scottsdaleaz.gov/preserve/preserve-hours) show how much the window moves:
 
@@ -151,6 +207,14 @@ The Bajada Nature Trail at Gateway is the gentlest start. Move up to Lost Dog Ov
 
 Yes, the McDowell Sonoran Preserve is free, and so is parking. It opens every day from sunrise to sunset.
 
+### What is the hardest hike in Scottsdale?
+
+Sunrise Peak is the hardest open hike on our list. It climbs about 1,150 feet in under two miles.
+
+### Which Scottsdale hike has the best views?
+
+Pinnacle Peak gives you wide desert views from a high point of 2,889 feet. Sunrise Peak goes higher, to 3,069 feet, and asks for more effort.
+
 ### Can you bring a dog on Scottsdale trails?
 
 Dogs may use the preserve on a leash of six feet or less. Pinnacle Peak Park does not allow them on its trail.
@@ -161,7 +225,7 @@ The city says one and a half to two hours for the four miles over and back. Your
 
 ### Is Tom's Thumb open?
 
-It was closed when we checked on December 30, 2026. The city had not posted a reopening date that we could find.
+It was closed when we checked on December 30, 2026. The city says it will reopen once crews finish removing boulders.
 
 ### Can you hike in Scottsdale without a car?
 
