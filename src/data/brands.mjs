@@ -1,25 +1,35 @@
-// Screenshots of official pages, used to identify a place a guide discusses.
+// Photos of the brand or place itself. Website screenshots are not used here.
 // In a guide, write ![What the picture shows](brand:key). The caption is built here.
-// Replace the image and `on` together when a page is captured again.
-const b = (name, url, on = '2026-12-30') => ({ name, url, on });
+// Every photo needs a license that allows commercial use, since some guides carry
+// affiliate links. Each file is cropped to 1000 by 625 in public/brands/<key>.webp.
+const BY2 = ['CC BY 2.0', 'https://creativecommons.org/licenses/by/2.0/'];
+const SA2 = ['CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0/'];
+const SA3 = ['CC BY-SA 3.0', 'https://creativecommons.org/licenses/by-sa/3.0/'];
+const SA4 = ['CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0/'];
+const PD = ['public domain'];
+const commons = (file) => `https://commons.wikimedia.org/wiki/File:${file}`;
+const flickr = (path) => `https://www.flickr.com/photos/${path}/`;
+const b = (name, url, by, photo, license, note = '') => ({ name, url, by, photo, license, note });
+const aerial = (name, url) => b(name, url, 'USGS and USDA NAIP', 'https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer', PD, 'seen from the air');
 export const brands = {
-  tpc: b('TPC Scottsdale', 'https://tpc.com/scottsdale/golf/'),
-  troon: b('Troon North Golf Club', 'https://www.troonnorthgolf.com/'),
-  grayhawk: b('Grayhawk Golf Club', 'https://grayhawkgolf.com/'),
-  wekopa: b('We-Ko-Pa Golf Club', 'https://wekopa.com/saguaro-course/'),
-  talking: b('Talking Stick Golf Club', 'https://www.talkingstickgolfclub.com/'),
-  mccormick: b('McCormick Ranch Golf Club', 'https://mccormickranchgolf.com/golf/'),
-  papago: b('Papago Golf Club', 'https://www.papagogolfclub.com/'),
-  short: b('The Short Course at Mountain Shadows', 'https://mountainshadows.com/golf/'),
-  continental: b('Continental Golf Club', 'https://arcisgolf.com/clubs/continental-golf-club/home'),
-  barrett: b('Barrett-Jackson', 'https://www.barrett-jackson.com/2027-scottsdale'),
-  wmpo: b('WM Phoenix Open', 'https://www.wmphoenixopen.com/'),
-  arabian: b('Scottsdale Arabian Horse Show', 'https://www.scottsdaleshow.com/'),
-  giants: b('San Francisco Giants spring training', 'https://www.mlb.com/giants/spring-training'),
-  taliesin: b('Taliesin West', 'https://franklloydwright.org/taliesin-west/'),
-  preserve: b('McDowell Sonoran Preserve', 'https://www.scottsdaleaz.gov/preserve'),
-  camelback: b('Camelback Mountain', 'https://www.phoenix.gov/parks/trails/locations/camelback-mountain'),
-  slide: b('Slide Rock State Park', 'https://azstateparks.com/slide-rock/'),
-  redrock: b('Red Rock State Park', 'https://azstateparks.com/red-rock/'),
-  shuttle: b('Sedona Shuttle', 'https://sedonashuttle.com/trailhead-shuttle'),
+  tpc: b('TPC Scottsdale', 'https://tpc.com/scottsdale/golf/', 'Gage Skidmore', commons('Waste_Management_Phoenix_Open_(51876358748).jpg'), SA2, 'during the 2022 Phoenix Open'),
+  troon: b('Troon North Golf Club', 'https://www.troonnorthgolf.com/', 'Jeff Shewan', flickr('62643310@N05/11975950576'), BY2),
+  grayhawk: aerial('Grayhawk Golf Club', 'https://grayhawkgolf.com/'),
+  wekopa: b('We-Ko-Pa Golf Club', 'https://wekopa.com/saguaro-course/', 'Bernard Gagnon', commons('We-Ko-Pa_Golf_Club_(Cholla)_no_3.jpg'), SA3, 'on hole 3 of the Cholla Course'),
+  talking: aerial('Talking Stick Golf Club', 'https://www.talkingstickgolfclub.com/'),
+  mccormick: b('McCormick Ranch Golf Club', 'https://mccormickranchgolf.com/golf/', 'Dru Bloomfield', flickr('athomeinscottsdale/3915117259'), BY2, 'with Camelback Mountain behind'),
+  papago: aerial('Papago Golf Club', 'https://www.papagogolfclub.com/'),
+  short: aerial('The Short Course at Mountain Shadows', 'https://mountainshadows.com/golf/'),
+  continental: aerial('Continental Golf Club', 'https://arcisgolf.com/clubs/continental-golf-club/home'),
+  barrett: b('Barrett-Jackson', 'https://www.barrett-jackson.com/2027-scottsdale', 'Rbdesimone', commons('Scottsdale_2018_Lot_3010_-_2017_Ford_GT.jpg'), SA4, 'at the 2018 Scottsdale auction'),
+  wmpo: b('WM Phoenix Open', 'https://www.wmphoenixopen.com/', 'Gage Skidmore', commons('Waste_Management_Phoenix_Open_(51876358748).jpg'), SA2, 'in February 2022'),
+  arabian: b('Scottsdale Arabian Horse Show', 'https://www.scottsdaleshow.com/', 'Montanabw', commons('Show_hack_Scottsdale_2_(10).jpg'), SA4, 'in February 2017'),
+  giants: b('San Francisco Giants spring training', 'https://www.mlb.com/giants/spring-training', '5of7', commons('Scottsdale_Stadium.jpg'), SA2, 'at Scottsdale Stadium'),
+  taliesin: b('Taliesin West', 'https://franklloydwright.org/taliesin-west/', 'Teemu008', flickr('43943756@N07/16987324889'), SA2),
+  'taliesin-steps': b('Taliesin West', 'https://franklloydwright.org/taliesin-west/', 'Artotem', flickr('27698646@N04/4131800675'), BY2),
+  preserve: b('McDowell Sonoran Preserve', 'https://www.scottsdaleaz.gov/preserve', 'Dru Bloomfield', flickr('14544437@N07/5048699935'), BY2, 'at the Gateway entrance'),
+  camelback: b('Camelback Mountain', 'https://www.phoenix.gov/parks/trails/locations/camelback-mountain', 'laszlo-photo', flickr('laszlo-photo/306728114'), BY2, 'looking out from the summit'),
+  slide: b('Slide Rock State Park', 'https://azstateparks.com/slide-rock/', 'Coconino National Forest', flickr('coconinonationalforest/26150836039'), PD, 'in October 2017'),
+  redrock: b('Red Rock State Park', 'https://azstateparks.com/red-rock/', 'wenzday01', flickr('42139271@N00/3108564776'), SA2, 'before the current closure'),
+  shuttle: b('Sedona Shuttle', 'https://sedonashuttle.com/trailhead-shuttle', 'Giuseppe Milo', flickr('87690240@N03/25328917544'), BY2, 'stops near Cathedral Rock, shown here'),
 };
