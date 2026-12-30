@@ -66,7 +66,7 @@ Many Sedona lots need a Red Rock Pass. It costs $5 a day, $15 a week or $20 a ye
 
 The free [Sedona Shuttle](https://sedonashuttle.com/trailhead-shuttle) serves five popular trailheads from Thursday to Sunday, all year. It needs no reservation. The [Cathedral Rock lot](https://redrockpass.com/trailheads/) closes to private cars while the shuttle runs. A pass will not get you in then.
 
-![Sedona Shuttle page describing free rides to five trailheads from Thursday to Sunday](brand:shuttle)
+![Cathedral Rock rising above desert grass and juniper near Sedona](brand:shuttle)
 
 Use the route numbers to match a shuttle to your hike:
 
@@ -123,7 +123,7 @@ Scottsdale has the longer list, and most of it works in bad weather. Sedona's li
 
 ### In Scottsdale
 
-![Taliesin West home page showing Frank Lloyd Wright's desert buildings at dusk](brand:taliesin)
+![Steps, lawn and red beams outside Taliesin West](brand:taliesin-steps)
 
 - **[Taliesin West](https://franklloydwright.org/taliesin-west/):** Frank Lloyd Wright's winter home and a World Heritage site. The self-guided audio tour takes 60 to 75 minutes.
 - **Old Town:** galleries, bars and restaurants you can walk between.
@@ -132,7 +132,7 @@ Scottsdale has the longer list, and most of it works in bad weather. Sedona's li
 
 ### In Sedona
 
-![Slide Rock State Park page showing the historic homestead in Oak Creek Canyon](brand:slide)
+![Yellow cottonwoods and red cliffs at Slide Rock State Park](brand:slide)
 
 - **[Slide Rock State Park](https://azstateparks.com/slide-rock/):** a natural water slide on an old apple farm. You must arrive by car, since the park bars walk-ins and drop-offs.
 - **Red rock viewpoints:** sunrise and sunset are the times to go.
@@ -149,7 +149,7 @@ Two well-known stops were shut when we checked. Both closures affect winter plan
 - **West Fork Trail:** closed by order through February 28, 2027, according to the [pass guide's update log](https://redrockpass.com/updates/).
 - **Slide Rock State Park:** open, but with no drinking water, and with portable toilets instead of restrooms.
 
-![Red Rock State Park page showing a dirt trail below red cliffs](brand:redrock)
+![Red rock towers under storm clouds, seen from Red Rock State Park](brand:redrock)
 
 Scottsdale has a closure too. The city shut [Tom's Thumb Trailhead](https://www.scottsdaleaz.gov/preserve) on November 18, 2026 to clear loose boulders. We found no reopening date.
 

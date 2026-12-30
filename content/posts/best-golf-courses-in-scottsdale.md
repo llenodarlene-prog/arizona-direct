@@ -59,7 +59,7 @@ Each profile below gives the designer, the draw, the catch and the booking detai
 
 ### 1. TPC Scottsdale
 
-![TPC Scottsdale golf page showing a green fairway, a lake and the McDowell Mountains](brand:tpc)
+![Bunkers and green fairway beside the grandstands at TPC Scottsdale, with the McDowell Mountains behind](brand:tpc)
 
 This is the course people know from television. Tom Weiskopf and Jay Morrish designed the Stadium Course for the WM Phoenix Open. It opened in 1986, and the club renovated it in 2014. The par-3 16th turns into a packed arena in tournament week.
 
@@ -71,7 +71,7 @@ The second course gets less attention and costs far less. Randy Heckenkemper reb
 
 ### 2. Troon North
 
-![Troon North Golf Club stone entrance sign with desert trees behind it](brand:troon)
+![Green at Troon North set among boulders and desert plants, with mountains in the distance](brand:troon)
 
 Both courses run between giant granite boulders below Pinnacle Peak. Tom Weiskopf designed Monument and Pinnacle. Golf Digest calls Monument tough but good-looking. Golfweek's 2026 public list ranks them 10th and 11th in Arizona, according to the club.
 
@@ -82,7 +82,7 @@ Both courses run between giant granite boulders below Pinnacle Peak. Tom Weiskop
 
 ### 3. Grayhawk
 
-![Grayhawk Golf Club home page with an aerial view of a lake and fairways](brand:grayhawk)
+![Aerial view of Grayhawk fairways curving between north Scottsdale neighborhoods](brand:grayhawk)
 
 Grayhawk opened in 1994 with a strong tournament record to follow. Tom Fazio designed Raptor, while David Graham and Gary Panks designed Talon. Greg Norman and Colin Montgomerie both won here in the 1990s. The club has also hosted the [Frys.com Open and NCAA Championships](https://arcisgolf.com/clubs/grayhawk-golf-club/tournament-history).
 
@@ -92,7 +92,7 @@ Grayhawk opened in 1994 with a strong tournament record to follow. Tom Fazio des
 
 ### 4. We-Ko-Pa
 
-![We-Ko-Pa Golf Club page for the Saguaro Course with green fairways and mountain ridges](brand:wekopa)
+![Green at We-Ko-Pa framed by saguaros and yellow-flowering palo verde trees](brand:wekopa)
 
 Two courses sit on Fort McDowell Yavapai Nation land, east of Scottsdale. No houses or roads line the holes. Scott Miller built Cholla in 2000 and 2001 as a target-style desert course. Bill Coore and Ben Crenshaw added [Saguaro](https://wekopa.com/cholla-vs-saguaro/), which has wider fairways and short walks between holes.
 
@@ -104,7 +104,7 @@ The club says it does not use dynamic pricing or sell through discount sites. Th
 
 ### 5. Talking Stick
 
-![Talking Stick Golf Club home page showing a cart path through desert plants](brand:talking)
+![Aerial view of the two courses at Talking Stick Golf Club beside open desert](brand:talking)
 
 The Salt River Pima-Maricopa Indian Community owns and runs this club, which [opened in 1998](https://www.talkingstickgolfclub.com/history/). Coore and Crenshaw designed both courses here too. O'odham, once called North, is open and wide with no artificial lakes. Piipaash, once called South, is a tree-lined parkland course.
 
@@ -114,7 +114,7 @@ The Salt River Pima-Maricopa Indian Community owns and runs this club, which [op
 
 ### 6. McCormick Ranch
 
-![McCormick Ranch Golf Club page with a photo of fairways, water and Camelback Mountain](brand:mccormick)
+![Fairway and lake at McCormick Ranch Golf Club with Camelback Mountain on the horizon](brand:mccormick)
 
 Desmond Muirhead designed both courses, which [opened in 1972](https://mccormickranchgolf.com/about-us/). Water comes into play on ten holes of the Palm Course. The ninth hole once made a national list of top water holes. One family has owned the club since 1979.
 
@@ -124,7 +124,7 @@ Desmond Muirhead designed both courses, which [opened in 1972](https://mccormick
 
 ### 7. Papago
 
-![Papago Golf Club home page with an aerial view of the course and the red Papago Buttes](brand:papago)
+![Aerial view of Papago Golf Club fairways beside the desert of Papago Park](brand:papago)
 
 Papago belongs to Phoenix, and it sits in Papago Park below the red buttes. Billy Bell designed it, and he also worked on Torrey Pines. It is a full-size test at [7,380 yards from the back tees](https://www.papagogolfclub.com/scorecard/). Arizona State's golf teams play here.
 
@@ -134,7 +134,7 @@ Papago belongs to Phoenix, and it sits in Papago Park below the red buttes. Bill
 
 ### 8. The Short Course at Mountain Shadows
 
-![The Short Course page at Mountain Shadows with the course crest and a booking button](brand:short)
+![Aerial view of the small Mountain Shadows course looping between resort homes](brand:short)
 
 Every hole here is a par 3. Forrest Richardson designed the 18 holes, which play 1,735 to 2,310 yards. A bonus hole called the Forrest Wager comes after the 17th, so groups can settle a bet. The resort sits in Paradise Valley.
 
@@ -144,7 +144,7 @@ Every hole here is a par 3. Forrest Richardson designed the 18 holes, which play
 
 ### 9. Continental
 
-![Continental Golf Club home page with an aerial view of tree-lined fairways in Scottsdale](brand:continental)
+![Aerial view of the long, narrow Continental course running between Scottsdale homes](brand:continental)
 
 Continental is the budget pick close to Old Town. Greg Nash and Jeff Harbin designed the par-60 course. It has 18 holes, but most of them are short. The club also runs Glow Golf nights with balls that light up.
 

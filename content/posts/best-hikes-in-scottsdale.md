@@ -44,7 +44,7 @@ Eight trails cover every level from a stroll to a steep climb. The levels are ou
 
 The [south area map](https://www.scottsdaleaz.gov/docs/default-source/scottsdaleaz/preserve/preserve-south-area-trail-map.pdf?sfvrsn=269781e7_2) covers Gateway, Lost Dog Wash and Sunrise. The [north area map](https://www.scottsdaleaz.gov/docs/default-source/scottsdaleaz/preserve/preserve-north-area-trail-map.pdf?sfvrsn=1af6134b_2) covers Brown's Ranch. "About" means we added up the map's segments. The city rounds each one to a tenth of a mile.
 
-![McDowell Sonoran Preserve page showing saguaros at sunset below the mountains](brand:preserve)
+![Gateway entrance sign at the McDowell Sonoran Preserve with mountains behind](brand:preserve)
 
 Every hike here except Pinnacle Peak sits inside the McDowell Sonoran Preserve. The city describes it as more than 30,500 acres with over 230 miles of trails. The Jane Rau trail and Brown's Mountain start from its northern side.
 
@@ -142,7 +142,7 @@ Sunrise Peak is the hardest pick here with an open trailhead. You start at 12101
 | Tom's Thumb | 4.4 miles | 1,027 ft | Trailhead closed |
 | The Lookout | 5 miles | 1,045 ft | Same closed trailhead |
 
-![City of Phoenix page for Camelback Mountain with a saguaro in front of the rock](brand:camelback)
+![View over Phoenix from the boulders at the top of Camelback Mountain](brand:camelback)
 
 [Camelback Mountain](https://www.phoenix.gov/parks/trails/locations/camelback-mountain) is the famous hard climb nearby, but it belongs to Phoenix. Scottsdale describes Pinnacle Peak as easier than Camelback. The Echo Canyon and Cholla trailheads both have water.
 

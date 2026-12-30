@@ -116,25 +116,25 @@ The tightest squeeze is February 11 to 14. Golf and the horse show run at the sa
 
 ### Barrett-Jackson auction, January 23 to 31
 
-![Barrett-Jackson page announcing the 2027 Scottsdale auction from January 23 to 31](brand:barrett)
+![Ford GT on the auction block at Barrett-Jackson in Scottsdale](brand:barrett)
 
 This nine-day car auction fills WestWorld. The [organizer promises](https://www.barrett-jackson.com/2027-scottsdale) more than 2,000 collector vehicles, plus food and exhibitors. A general admission ticket does not guarantee a seat in the auction arena. Bags must be clear, apart from small clutches.
 
 ### WM Phoenix Open, February 8 to 14
 
-![WM Phoenix Open home page showing the dates February 8 to 14, 2027](brand:wmpo)
+![Grandstands and bunkers at TPC Scottsdale during Phoenix Open week](brand:wmpo)
 
 Expect the biggest crowds of the year around TPC Scottsdale. General admission is [free on Monday and Tuesday](https://www.azfamily.com/2026/10/07/general-admission-tickets-now-sale-2027-wm-phoenix-open/). It costs $75 on Wednesday, Thursday and Sunday, plus fees. Friday and Saturday cost $125 plus fees. Tournament play runs from February 11 to 14.
 
 ### Scottsdale Arabian Horse Show, February 11 to 21
 
-![Scottsdale Arabian Horse Show page with the 2027 dates and free admission for ages 17 and under](brand:arabian)
+![Riders lined up on Arabian horses in the arena under flags from many countries](brand:arabian)
 
 This is the easiest big event for families. Visitors aged 17 and under get in free. The [ticket page](https://www.scottsdaleshow.com/tickets) also lists a free family night on Friday, February 19, after 3:45 p.m. Doors open daily at 7:30 a.m.
 
 ### Spring training, from February 19
 
-![San Francisco Giants page announcing 2027 spring training at Scottsdale Stadium](brand:giants)
+![Fans sitting on the lawn at dusk during a game at Scottsdale Stadium](brand:giants)
 
 The San Francisco Giants play at Scottsdale Stadium, 7408 E. Osborn Road. The team says its [2027 spring training](https://www.mlb.com/giants/spring-training) begins on February 19. The stadium sits near Old Town, so allow extra time for parking on game days. A hotel in Old Town lets you skip the car.
 
@@ -179,7 +179,7 @@ Resort fees do not shrink with the season. Add parking, taxes and the daily fee 
 
 Popular places can sell out in winter, even on weekdays. On December 30, 2026, [Taliesin West](https://franklloydwright.org/taliesin-west/) had sold out for the day. It takes no walk-ups, so buy those tickets before you fly.
 
-![Taliesin West page with a notice that tickets sold out for the day](brand:taliesin)
+![Pool, lawn and stone walls at Taliesin West below the McDowell Mountains](brand:taliesin)
 
 Book in this order for a trip between January and April:
 
