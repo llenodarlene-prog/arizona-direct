@@ -88,12 +88,13 @@ test('guides carry their author, a stock photo caption and matching FAQ markup',
 });
 
 test('scheduled guides wait for their date on the live site and preview on staging', () => {
+  const preview = process.env.BUILD_ENV === 'staging';
   const scheduled = docs.filter((d) => isPost(d) && d.meta.status === 'published' && String(d.meta.published) > (process.env.PUBLISH_DATE || new Date().toISOString().slice(0, 10)));
   const search = readFileSync('dist/search.json', 'utf8');
   const map = readFileSync('dist/sitemap.xml', 'utf8');
   for (const { meta } of scheduled) {
-    assert.equal(existsSync(join('dist', meta.slug, 'index.html')), !production, `${meta.slug} page`);
-    if (production) for (const [where, text] of [['search', search], ['sitemap', map], ...pages.map((p) => [p.f, p.html])]) assert.ok(!text.includes(`/${meta.slug}/`), `${where} mentions ${meta.slug} early`);
+    assert.equal(existsSync(join('dist', meta.slug, 'index.html')), preview, `${meta.slug} page`);
+    if (!preview) for (const [where, text] of [['search', search], ['sitemap', map], ...pages.map((p) => [p.f, p.html])]) assert.ok(!text.includes(`/${meta.slug}/`), `${where} mentions ${meta.slug} early`);
   }
 });
 
