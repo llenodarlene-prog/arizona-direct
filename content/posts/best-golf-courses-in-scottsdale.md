@@ -7,7 +7,7 @@ slug: things-to-do/best-golf-courses-in-scottsdale
 category: things-to-do
 status: published
 author: Darlene Aberin
-published: 2026-12-30
+published: 2027-01-01
 reviewed: 2026-12-30
 affiliate: false
 sponsored: false
@@ -47,7 +47,7 @@ We-Ko-Pa's price comes from its own 2027 rate card. The rest are 2026 peak figur
 
 ### How we chose them
 
-We started with courses that sell tee times to anyone. We then checked each club's own site, and read the [Golf Digest panel list](https://www.golfdigest.com/courses/guides/scottsdale) for outside opinion. A course needed a clear reason to exist on the list.
+We are not ranking these by score. We started with courses that sell tee times to anyone. We then checked each club's own site, and read the [Golf Digest panel list](https://www.golfdigest.com/courses/guides/scottsdale) for outside opinion. A course needed a clear reason to exist on the list.
 
 ### What we left out
 
@@ -55,23 +55,119 @@ Many famous names here are private, including Estancia, Whisper Rock and Desert 
 
 ## What makes each course different?
 
-The four big names all offer 36 holes, so the choice comes down to style. These notes come from the clubs and from Golf Digest's panel.
+Each profile below gives the designer, the draw, the catch and the booking details. The facts come from each club's own site. Opinions come from Golf Digest's panel, and we say so.
 
-### TPC Scottsdale
+### 1. TPC Scottsdale
 
-Tom Weiskopf and Jay Morrish designed the Stadium Course, which opened in 1986. Its par-3 16th becomes a packed arena in tournament week. Golf Digest describes the Champions Course as more forgiving, and it costs far less.
+![TPC Scottsdale golf page showing a green fairway, a lake and the McDowell Mountains](brand:tpc)
 
-### Troon North
+This is the course people know from television. Tom Weiskopf and Jay Morrish designed the Stadium Course for the WM Phoenix Open. It opened in 1986, and the club renovated it in 2014. The par-3 16th turns into a packed arena in tournament week.
 
-Both courses run between giant granite boulders below Pinnacle Peak. Golf Digest calls Monument tough but good-looking. Accuracy counts here, because the desert swallows a loose tee shot.
+The second course gets less attention and costs far less. Randy Heckenkemper rebuilt it in 2007 on the site of the old Desert Course. Golf Digest describes the Champions Course as more forgiving.
 
-### Grayhawk
+- **Pick it for:** playing holes you have watched on TV.
+- **Think twice if:** the green fee would eat the whole golf budget.
+- **Ask when booking:** whether grandstands are still up in January or late February.
 
-Tom Fazio designed Raptor, while David Graham and Gary Panks designed Talon. The club has hosted PGA Tour events and NCAA Championships. It suits a group that wants two rounds without moving the car.
+### 2. Troon North
 
-### We-Ko-Pa
+![Troon North Golf Club stone entrance sign with desert trees behind it](brand:troon)
 
-Saguaro and Cholla sit on Fort McDowell Yavapai Nation land, east of Scottsdale. The club says it does not use dynamic pricing or sell through discount sites. That makes it the easiest course to budget.
+Both courses run between giant granite boulders below Pinnacle Peak. Tom Weiskopf designed Monument and Pinnacle. Golf Digest calls Monument tough but good-looking. Golfweek's 2026 public list ranks them 10th and 11th in Arizona, according to the club.
+
+- **Pick it for:** the classic boulder and saguaro setting.
+- **Think twice if:** you lose a lot of balls, because the desert swallows loose tee shots.
+- **Good to know:** you can book [60 days ahead](https://www.troonnorthgolf.com/first_time_faq/), and range balls come with the green fee.
+- **Travel time:** the club says 35 minutes from Sky Harbor without traffic.
+
+### 3. Grayhawk
+
+![Grayhawk Golf Club home page with an aerial view of a lake and fairways](brand:grayhawk)
+
+Grayhawk opened in 1994 with a strong tournament record to follow. Tom Fazio designed Raptor, while David Graham and Gary Panks designed Talon. Greg Norman and Colin Montgomerie both won here in the 1990s. The club has also hosted the [Frys.com Open and NCAA Championships](https://arcisgolf.com/clubs/grayhawk-golf-club/tournament-history).
+
+- **Pick it for:** a group that wants two rounds and dinner without moving the car.
+- **Think twice if:** you want a quiet clubhouse.
+- **Good to know:** the club runs three places to eat, from morning coffee to Italian.
+
+### 4. We-Ko-Pa
+
+![We-Ko-Pa Golf Club page for the Saguaro Course with green fairways and mountain ridges](brand:wekopa)
+
+Two courses sit on Fort McDowell Yavapai Nation land, east of Scottsdale. No houses or roads line the holes. Scott Miller built Cholla in 2000 and 2001 as a target-style desert course. Bill Coore and Ben Crenshaw added [Saguaro](https://wekopa.com/cholla-vs-saguaro/), which has wider fairways and short walks between holes.
+
+The club says it does not use dynamic pricing or sell through discount sites. That makes it the easiest course to budget. The club also reports that Golfweek ranks Saguaro first among Arizona courses you can play.
+
+- **Pick it for:** walking, wide views and a price you can see in advance.
+- **Think twice if:** you want to be close to Old Town.
+- **Good to know:** the 36-hole package gives you 72 hours to play both courses.
+
+### 5. Talking Stick
+
+![Talking Stick Golf Club home page showing a cart path through desert plants](brand:talking)
+
+The Salt River Pima-Maricopa Indian Community owns and runs this club, which [opened in 1998](https://www.talkingstickgolfclub.com/history/). Coore and Crenshaw designed both courses here too. O'odham, once called North, is open and wide with no artificial lakes. Piipaash, once called South, is a tree-lined parkland course.
+
+- **Pick it for:** two very different rounds on flat, easy ground.
+- **Think twice if:** you came for dramatic desert climbs.
+- **Good to know:** old reviews still use the North and South names.
+
+### 6. McCormick Ranch
+
+![McCormick Ranch Golf Club page with a photo of fairways, water and Camelback Mountain](brand:mccormick)
+
+Desmond Muirhead designed both courses, which [opened in 1972](https://mccormickranchgolf.com/about-us/). Water comes into play on ten holes of the Palm Course. The ninth hole once made a national list of top water holes. One family has owned the club since 1979.
+
+- **Pick it for:** a central address and lower prices late in the day.
+- **Think twice if:** you want raw desert, since this one is lakes and lawns.
+- **Good to know:** the club opens every day of the year. Twilight rates may start at 2 p.m.
+
+### 7. Papago
+
+![Papago Golf Club home page with an aerial view of the course and the red Papago Buttes](brand:papago)
+
+Papago belongs to Phoenix, and it sits in Papago Park below the red buttes. Billy Bell designed it, and he also worked on Torrey Pines. It is a full-size test at [7,380 yards from the back tees](https://www.papagogolfclub.com/scorecard/). Arizona State's golf teams play here.
+
+- **Pick it for:** a serious city course near the airport.
+- **Think twice if:** you want resort service.
+- **Good to know:** the [green fee includes a cart](https://www.papagogolfclub.com/home-papago-golf-club/faq/), and rental clubs cost $87.99 plus tax.
+
+### 8. The Short Course at Mountain Shadows
+
+![The Short Course page at Mountain Shadows with the course crest and a booking button](brand:short)
+
+Every hole here is a par 3. Forrest Richardson designed the 18 holes, which play 1,735 to 2,310 yards. A bonus hole called the Forrest Wager comes after the 17th, so groups can settle a bet. The resort sits in Paradise Valley.
+
+- **Pick it for:** beginners, mixed groups and a short game tune-up.
+- **Think twice if:** you want to hit a driver.
+- **Good to know:** the pro shop rents clubs and opens at 6:30 a.m.
+
+### 9. Continental
+
+![Continental Golf Club home page with an aerial view of tree-lined fairways in Scottsdale](brand:continental)
+
+Continental is the budget pick close to Old Town. Greg Nash and Jeff Harbin designed the par-60 course. It has 18 holes, but most of them are short. The club also runs Glow Golf nights with balls that light up.
+
+- **Pick it for:** a cheap, relaxed round or a night out.
+- **Think twice if:** you want a full par-72 course.
+- **Good to know:** it opens from sunrise to sunset, and beginners get several tee options.
+
+## Who designed each course, and how far ahead can you book?
+
+Designer names tell you a lot about style. This table puts the club facts in one place, so you can compare them before you call. "Not posted" means we could not find a figure on the club's site.
+
+| Course | Holes | Designer | Opened | Public booking window |
+|---|---|---|---|---|
+| TPC Stadium | 18 | Weiskopf and Morrish | 1986 | Not posted |
+| TPC Champions | 18 | Randy Heckenkemper | 2007 rebuild | Not posted |
+| Troon North | 36 | Tom Weiskopf | Not posted | 60 days |
+| Grayhawk | 36 | Fazio, Graham and Panks | 1994 | Not posted |
+| We-Ko-Pa | 36 | Miller, Coore and Crenshaw | 2001 and 2006 | 90 days |
+| Talking Stick | 36 | Coore and Crenshaw | 1998 | Not posted |
+| McCormick Ranch | 36 | Desmond Muirhead | 1972 | Not posted |
+| Papago | 18 | Billy Bell | Not posted | 90 days |
+| The Short Course | 18 | Forrest Richardson | Not posted | Not posted |
+| Continental | 18 | Nash and Harbin | Not posted | Not posted |
 
 ## How much does golf cost in Scottsdale in 2027?
 
@@ -134,7 +230,24 @@ Work through these steps in order:
 4. Ask what the rate includes, such as a cart, range balls or a forecaddie.
 5. Read the cancellation rule before you enter a card.
 
-In 2026, We-Ko-Pa closed Cholla from October 5 to 22 and Saguaro from October 12 to 29. Expect a similar gap in 2027, though we have not seen new dates. Our [month-by-month Scottsdale guide](/things-to-do/best-time-to-visit-scottsdale/) shows how heat and crowds shift through the year.
+### When do Scottsdale courses close for overseeding?
+
+Clubs plant winter grass in fall and shut one course at a time. These were the [Troon North](https://www.troonnorthgolf.com/course/) and We-Ko-Pa dates in 2026. Expect a similar gap in 2027, though we have not seen new dates.
+
+| Course | Closed in fall 2026 |
+|---|---|
+| Troon North, Pinnacle | September 20 to October 8 |
+| Troon North, Monument | October 4 to 24 |
+| We-Ko-Pa, Cholla | October 5 to 22 |
+| We-Ko-Pa, Saguaro | October 12 to 29 |
+
+Troon North closed fully from October 4 to 8. It also shut Monument from June 15 to September 12 for summer work. Check summer dates as well.
+
+### What should you confirm before paying?
+
+Ask three questions on the phone. Which course am I playing? Are all 18 holes and the range open? Do carts have to stay on the path?
+
+Our [month-by-month Scottsdale guide](/things-to-do/best-time-to-visit-scottsdale/) shows how heat and crowds shift through the year.
 
 ## Where should golfers stay?
 
@@ -158,11 +271,19 @@ June to August is cheapest. We-Ko-Pa drops from $329 to $109 between June 14 and
 
 ### Which golf course is closest to Old Town Scottsdale?
 
-Continental, at 7920 E. Osborn Road, is one of the closest. It is a par-60 course, so a round takes less ground than a full 18.
+Continental, at 7920 E. Osborn Road, is one of the closest. It is a par-60 course, so its 18 holes play shorter than a standard course.
 
 ### Is Troon North or TPC Scottsdale better?
 
 Choose Troon North for desert scenery and TPC for tournament history. The Stadium Course usually costs more.
+
+### Do Scottsdale golf courses rent clubs?
+
+Most do. We-Ko-Pa charges $99 plus tax per set, and Papago charges $87.99 plus tax.
+
+### Which Scottsdale golf course is best for walking?
+
+We-Ko-Pa Saguaro is the strongest pick, because its designers placed greens close to the next tee. The club also provides push carts.
 
 ### Do Arizona residents pay less?
 

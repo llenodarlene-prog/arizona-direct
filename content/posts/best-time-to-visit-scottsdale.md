@@ -7,7 +7,7 @@ slug: things-to-do/best-time-to-visit-scottsdale
 category: things-to-do
 status: published
 author: Darlene Aberin
-published: 2026-12-30
+published: 2027-01-01
 reviewed: 2026-12-30
 affiliate: false
 sponsored: false
@@ -48,6 +48,58 @@ Two comfortable seasons sit on either side of a very hot summer. The table shows
 
 Rain rarely decides a trip here. Even the wettest month brings under an inch on average.
 
+## What should you expect each month?
+
+Use these notes once you have two or three months in mind. Trail hours come from the [city's posted preserve hours](https://www.scottsdaleaz.gov/preserve/preserve-hours). The gates move with the sun, so they show how much daylight you get.
+
+### January
+
+Days are mild and evenings are cold, so pack a jacket. Preserve gates open at 7:02 a.m. and close at 5:42 p.m. mid-month. The first three weeks stay calmer than the last one. Barrett-Jackson starts on January 23.
+
+### February
+
+This is the busiest month on the 2027 calendar. The normal high is 71 degrees, which suits golf and long walks. Golf, horses and baseball all land in the same three weeks. Book rooms and dinners first, then flights.
+
+### March
+
+March has a normal high of 78 and a low of 55, which suits almost any plan. Spring training runs until about March 20. Gates open at 6:07 a.m. mid-month, so early hikes get easier. Reserve patio tables ahead.
+
+### April
+
+April is warm and dry, with only 0.22 inches of rain on average. It is the first reliable pool month. The big winter events have ended by then. Start hikes by 8 a.m. late in the month.
+
+### May
+
+The normal high jumps to 95 degrees. Mornings are still pleasant, and gates open before 5 a.m. from mid-month. Golf prices fall in steps, which makes early May a smart trade.
+
+### June
+
+June is the driest month, with 0.02 inches of rain. It is also very hot, with a normal high of 104. Plan the day in two halves, with a long indoor break between them.
+
+### July
+
+July is the hottest month, and storms start to build. The normal low is 85, so nights bring little relief. The preserve closes at noon on July 4. Pick a hotel with shade by the pool.
+
+### August
+
+August is hot and has the most rain of any month, at 0.93 inches. Storms often arrive late in the day. Prices stay low. Leave slack in your plans for late storms.
+
+### September
+
+The normal high is still 100 degrees. The change comes late, so choose the last week if you can. Some golf courses start to close for reseeding around September 20.
+
+### October
+
+The normal high drops to 89, and nights cool to 66. The second half feels like a different season. Golfers should check closures, because several courses reseed this month.
+
+### November
+
+November brings a normal high of 77 and a low of 54. Reseeding closures are mostly over by then. Plan Thanksgiving week early. Taliesin West closes on Thanksgiving Day.
+
+### December
+
+December is the coolest month, at 66 and 45 degrees. It is good for hiking at midday. Gates close at about 5:20 p.m., so finish trails early. Taliesin West closes on Christmas Day, so check other stops too.
+
 ## Which 2027 events change prices and crowds?
 
 Five events shape the first quarter. If your dates overlap one, book the room before the flight. If you do not care about any of them, shift your trip by a week.
@@ -60,7 +112,51 @@ Five events shape the first quarter. If your dates overlap one, book the room be
 | February 19 onward | [Spring training games](https://www.mlb.com/press-release/press-release-mlb-announces-2027-spring-training-schedule) | Scottsdale Stadium and others |
 | March 24 and 25 | Baseball season opens | Big league parks nationwide |
 
-The tightest squeeze is February 11 to 14. Golf and the horse show run at the same time, a few miles apart.
+The tightest squeeze is February 11 to 14. Golf and the horse show run at the same time, a few miles apart. Here is what each event means for a visitor, including people who have no plan to attend.
+
+### Barrett-Jackson auction, January 23 to 31
+
+![Barrett-Jackson page announcing the 2027 Scottsdale auction from January 23 to 31](brand:barrett)
+
+This nine-day car auction fills WestWorld. The [organizer promises](https://www.barrett-jackson.com/2027-scottsdale) more than 2,000 collector vehicles, plus food and exhibitors. A general admission ticket does not guarantee a seat in the auction arena. Bags must be clear, apart from small clutches.
+
+### WM Phoenix Open, February 8 to 14
+
+![WM Phoenix Open home page showing the dates February 8 to 14, 2027](brand:wmpo)
+
+Expect the biggest crowds of the year around TPC Scottsdale. General admission is [free on Monday and Tuesday](https://www.azfamily.com/2026/10/07/general-admission-tickets-now-sale-2027-wm-phoenix-open/). It costs $75 on Wednesday, Thursday and Sunday, plus fees. Friday and Saturday cost $125 plus fees. Tournament play runs from February 11 to 14.
+
+### Scottsdale Arabian Horse Show, February 11 to 21
+
+![Scottsdale Arabian Horse Show page with the 2027 dates and free admission for ages 17 and under](brand:arabian)
+
+This is the easiest big event for families. Visitors aged 17 and under get in free. The [ticket page](https://www.scottsdaleshow.com/tickets) also lists a free family night on Friday, February 19, after 3:45 p.m. Doors open daily at 7:30 a.m.
+
+### Spring training, from February 19
+
+![San Francisco Giants page announcing 2027 spring training at Scottsdale Stadium](brand:giants)
+
+The San Francisco Giants play at Scottsdale Stadium, 7408 E. Osborn Road. The team says its [2027 spring training](https://www.mlb.com/giants/spring-training) begins on February 19. The stadium sits near Old Town, so allow extra time for parking on game days. A hotel in Old Town lets you skip the car.
+
+## What does a trip cost in each season?
+
+Rooms and golf follow demand. Trails stay free all year. This table uses We-Ko-Pa's published 2027 golf rates, because few local prices come with exact dates.
+
+| Season | Golf at We-Ko-Pa | Preserve trails | What you trade |
+|---|---|---|---|
+| Mid-January to late April | $329 to $359 | Free | High prices for the best weather |
+| Late April to mid-May | $239 | Free | Hot afternoons |
+| Mid-May to mid-June | $169 | Free | Very hot from late morning |
+| Mid-June to late August | $109 | Free | Extreme heat and storms |
+| Late August to October 10 | $169 | Free | Heat, then reseeding closures |
+
+### How much could two golfers save by moving a trip?
+
+Take one round each at We-Ko-Pa. In March, two resort rates cost $658 before tax. In early May, the same two rounds cost $478. That saves $180 before you count the room.
+
+### What costs the same all year?
+
+Parking at preserve trailheads is free in every month. So a trip built around hiking loses less by coming in peak season.
 
 ## When is Scottsdale cheapest?
 
@@ -78,6 +174,20 @@ Late April to mid-May is the best value window. We-Ko-Pa's rate falls to $239 on
 ### What to check before you call it a deal
 
 Resort fees do not shrink with the season. Add parking, taxes and the daily fee before you compare two hotels. Our [where to stay guide](/places/where-to-stay-in-scottsdale/) walks through the full nightly cost.
+
+## What should you book ahead, and how early?
+
+Popular places can sell out in winter, even on weekdays. On December 30, 2026, [Taliesin West](https://franklloydwright.org/taliesin-west/) had sold out for the day. It takes no walk-ups, so buy those tickets before you fly.
+
+![Taliesin West page with a notice that tickets sold out for the day](brand:taliesin)
+
+Book in this order for a trip between January and April:
+
+1. **Hotel:** first, because event weeks fill rooms.
+2. **Tee times:** We-Ko-Pa and Papago open public times 90 days ahead, and Troon North opens at 60.
+3. **Taliesin West:** as soon as your dates are firm. It closes on Easter, Thanksgiving and Christmas Day.
+4. **Dinner:** two to three weeks ahead for a weekend table in Old Town.
+5. **Rental car:** last, and only if your plan needs one.
 
 ## Which month suits your kind of trip?
 
@@ -138,6 +248,14 @@ Usually, if your hotel heats its pool. The normal March high is 78 degrees, but 
 ### Is October too hot for Scottsdale?
 
 Early October can still feel like summer, since the monthly normal high is 89 degrees. The second half of the month is a safer pick.
+
+### When is spring training in Scottsdale in 2027?
+
+The Giants begin on February 19, 2027 at Scottsdale Stadium. Games run until about March 20, before the season opens on March 24 and 25.
+
+### What should you pack for Scottsdale in winter?
+
+Bring layers, since a normal January day runs from 46 to 68 degrees. Add sunscreen, a hat and one warm jacket for dinner.
 
 ### Does it rain much in Scottsdale?
 
