@@ -1,5 +1,5 @@
 // Stock photography from Pexels, stored in public/photos at two widths.
-// None of it shows a business or place named in a guide, and captions say so.
+// Unless a record has `shows`, it is not a place named in the guide, and the caption says so.
 const p = (slug, id) => `https://www.pexels.com/photo/${slug}-${id}/`;
 const g = (alt, page, by) => ({ alt, page, by, w: 1400, small: 720, h: 933 });
 const t = (alt, page, by) => ({ alt, page, by, w: 1100, small: 640, h: 1222 });
@@ -12,6 +12,10 @@ export const photos = {
   'things-to-do': g('Saguaro cacti across open desert with mountains behind', p('cacti-in-desert', 18388309)),
   'without-a-car': g('Palm trees beside a midcentury building on a sunny street', p('photo-of-people-walking-near-the-palm-trees', 2961963)),
   'grand-canyon': g('Red rock layers of the Grand Canyon from the rim', p('landscape-of-the-grand-canyon-national-park-arizona-united-states', 17087015), 'I Bautista'),
+  golf: { ...g('A golfer watching a tee shot between two palm trunks in Scottsdale', p('golfer-s-tee-shot-at-scottsdale-golf-course', 39480844), 'Tom Jackson'), shows: ' of a Scottsdale course we have not identified' },
+  sedona: { ...g('Red sandstone cliffs lit by low sun in Sedona', p('red-rock-formation-in-sedona-arizona', 2387616)), shows: ' of red rocks in Sedona' },
+  seasons: g('A tall saguaro among green desert plants under a blue sky', p('cactus-in-a-desert', 11879216)),
+  hikes: g('A hiker with a backpack walking through desert brush in low sun', p('woman-with-backpack-walking-among-bushes', 20522730), 'Alex Moliski'),
   'cost-of-living': g('A couple working through household bills with a calculator', p('couple-looking-at-their-bills', 6964105), 'Mikhail Nilov'),
   neighborhoods: g('Aerial view of a residential neighborhood in the Phoenix area', p('aerial-view-of-residential-neighborhood-in-arizona', 34873755)),
   'where-to-stay': g('A shaded terrace overlooking a pool, palms and mountains', p('luxury-residence-with-swimming-pool-in-tropical-country', 9173341)),

@@ -130,7 +130,7 @@ Compare the full trip, not the room. This order keeps the decision simple.
 
 ### Is it better to stay in Old Town or North Scottsdale?
 
-Old Town is better for walking, food and nightlife. North Scottsdale is better for golf, trails and quiet, with a car.
+Old Town is better for walking, food and nightlife. North Scottsdale is better for [golf](/things-to-do/best-golf-courses-in-scottsdale/), [trails](/things-to-do/best-hikes-in-scottsdale/) and quiet, with a car.
 
 ### Is it better to stay in Scottsdale or Phoenix?
 

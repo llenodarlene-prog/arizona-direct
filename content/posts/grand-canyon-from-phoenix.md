@@ -160,7 +160,7 @@ Yes, Detours American West sells a private trip from $1,100, with a helicopter u
 
 ### How far is the Grand Canyon from Sedona?
 
-The National Park Service lists 119 miles from Sedona to the South Rim. That makes Sedona a useful overnight stop.
+The National Park Service lists 119 miles from Sedona to the South Rim. That makes [Sedona](/places/scottsdale-vs-sedona/) a useful overnight stop.
 
 ### Do you need a reservation to enter the Grand Canyon?
 
