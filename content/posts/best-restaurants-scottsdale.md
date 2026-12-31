@@ -9,6 +9,7 @@ status: published
 author: Darlene Aberin
 published: 2026-12-28
 reviewed: 2026-12-28
+modified: 2026-12-31
 affiliate: false
 sponsored: false
 image: /photos/best-restaurants-1400.webp
@@ -105,7 +106,7 @@ Late January to late March is the tightest stretch. Tourism peaks from January t
 |---|---|---|
 | [Barrett-Jackson auction](https://www.experiencescottsdale.com/event/barrett-jackson-2027-scottsdale-auction/374418/) | January 23 to 31 | North Scottsdale, near WestWorld |
 | [WM Phoenix Open](https://www.experiencescottsdale.com/event/wm-phoenix-open/374417/) | February 8 to 14 | The whole city, with Valentine's Day on the final Sunday |
-| [Spring training](https://www.mlb.com/press-release/press-release-mlb-announces-2027-spring-training-schedule) | From February 19 into late March | Old Town, a short walk from Scottsdale Stadium |
+| [Spring training](https://www.mlb.com/press-release/press-release-mlb-announces-2027-spring-training-schedule) | From February 19 into late March, unless the [lockout](https://sports.yahoo.com/mlb/articles/mlb-lockout-talks-end-no-171544309.html) delays it | Old Town, a short walk from Scottsdale Stadium |
 
 ### If you missed the booking window
 

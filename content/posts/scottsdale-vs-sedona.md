@@ -137,7 +137,7 @@ Scottsdale has the longer list, and most of it works in bad weather. Sedona's li
 - **[Slide Rock State Park](https://azstateparks.com/slide-rock/):** a natural water slide on an old apple farm. You must arrive by car, since the park bars walk-ins and drop-offs.
 - **Red rock viewpoints:** sunrise and sunset are the times to go.
 - **Jeep and air tours:** several companies run them, and we have not compared prices.
-- **Grand Canyon day trip:** about two hours each way.
+- **Grand Canyon day trip:** over two hours each way for now. [Flood damage closed SR 89A](https://kjzz.org/kjzz-news/2026-12-23/state-route-89a-reconstruction-to-begin-in-january-following-flood-damage) north of Slide Rock, so use SR 179 and I-17.
 
 Pets are banned from Slide Rock between May 1 and September 30. The park store opens on weekends only from November to March. Bring your own water in winter.
 
@@ -180,7 +180,7 @@ Here is a five-night outline:
 4. **Night four:** walk a preserve trail, swim, then eat in Old Town.
 5. **Night five:** play golf or book a spa, and pack for a short airport run.
 
-Going on to the canyon? The town lists 114 miles from Sedona to the South Rim. Our [Grand Canyon from Phoenix guide](/things-to-do/grand-canyon-from-phoenix/) covers routes and tours.
+Going on to the canyon? The town lists 114 miles from Sedona to the South Rim. Expect a longer drive while SR 89A is closed in Oak Creek Canyon. Our [Grand Canyon from Phoenix guide](/things-to-do/grand-canyon-from-phoenix/) covers routes and tours.
 
 ### How to do Sedona as a day trip
 
