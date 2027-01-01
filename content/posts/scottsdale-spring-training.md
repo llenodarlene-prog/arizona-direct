@@ -5,8 +5,7 @@ seo_title: "Scottsdale Spring Training 2027: Dates and Stadiums"
 description: Plan Scottsdale spring training 2027 with home dates for two ballparks, shade and parking notes, bag rules and lockout booking tips.
 slug: things-to-do/scottsdale-spring-training
 category: things-to-do
-status: draft
-draft: true
+status: published
 author: Darlene Aberin
 published: 2027-01-12
 reviewed: 2026-12-31

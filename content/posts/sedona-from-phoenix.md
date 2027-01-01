@@ -5,8 +5,7 @@ seo_title: "Sedona from Phoenix: Drive, Shuttle or Guided Tour"
 description: Compare ways to reach Sedona from Phoenix by time, cost for two and last return, with current road closures, stops and a one-day plan.
 slug: things-to-do/sedona-from-phoenix
 category: things-to-do
-status: draft
-draft: true
+status: published
 author: Darlene Aberin
 published: 2027-01-14
 reviewed: 2026-12-31
