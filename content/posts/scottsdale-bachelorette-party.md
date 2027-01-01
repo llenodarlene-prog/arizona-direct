@@ -222,7 +222,7 @@ Split the drinks bill from the food bill on shared nights. It is a small step, a
 
 ## Frequently asked questions
 
-### How much does a Scottsdale bachelorette party cost per person?
+### What is a fair budget for each guest?
 
 Plan on about $800 to $2,200 for three nights, before flights. Budget guides start near $400 for a shorter or simpler weekend.
 
