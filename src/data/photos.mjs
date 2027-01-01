@@ -19,6 +19,8 @@ export const photos = {
   'property-tax': g('A single-story house with a wide driveway and palm trunks, seen from above', p('an-aerial-shot-of-a-house-with-a-driveway', 10854909)),
   'arizona-llc': g('A business owner filling in a form beside packing boxes and a laptop', p('woman-sitting-among-cardboard-boxes-and-writing-on-a-piece-of-paper-on-a-desk-with-a-laptop', 7857531)),
   waymo: { ...g('A white self-driving car with roof sensors on a city street', p('autonomous-self-driving-car-on-urban-street', 35076289)), shows: ' of a self-driving car, not taken in the Phoenix area' },
+  balloon: g('A colorful hot air balloon filling with air at sunrise', p('hot-air-balloon', 9791189)),
+  bachelorette: g('Friends in sun hats and flower garlands laughing at a pool party', p('people-talking-and-laughing', 7294041)),
   'sedona-from-phoenix': { ...g('Tall red sandstone towers in Sedona under a pale sky', p('natural-red-rocks-formation-in-sedona-national-park', 6332524)), shows: ' of red rocks in Sedona' },
   seasons: g('A tall saguaro among green desert plants under a blue sky', p('cactus-in-a-desert', 11879216)),
   hikes: g('A hiker with a backpack walking through desert brush in low sun', p('woman-with-backpack-walking-among-bushes', 20522730), 'Alex Moliski'),
