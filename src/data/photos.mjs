@@ -17,6 +17,7 @@ export const photos = {
   'spring-training': g('A baseball player rounding a base in front of a full stand', p('baseball-player-number-14-chasing-goal-on-baseball-field', 209804)),
   'power-bills': g('Tall power line towers on red desert rock under a wide sky', p('power-lines', 1579363)),
   'property-tax': g('A single-story house with a wide driveway and palm trunks, seen from above', p('an-aerial-shot-of-a-house-with-a-driveway', 10854909)),
+  'arizona-llc': g('A business owner filling in a form beside packing boxes and a laptop', p('woman-sitting-among-cardboard-boxes-and-writing-on-a-piece-of-paper-on-a-desk-with-a-laptop', 7857531)),
   'sedona-from-phoenix': { ...g('Tall red sandstone towers in Sedona under a pale sky', p('natural-red-rocks-formation-in-sedona-national-park', 6332524)), shows: ' of red rocks in Sedona' },
   seasons: g('A tall saguaro among green desert plants under a blue sky', p('cactus-in-a-desert', 11879216)),
   hikes: g('A hiker with a backpack walking through desert brush in low sun', p('woman-with-backpack-walking-among-bushes', 20522730), 'Alex Moliski'),
