@@ -5,8 +5,7 @@ seo_title: "How Much Does a Pool Cost in Arizona? (2027)"
 description: See what a pool costs in Arizona over ten years, from the build price to water, power and resurfacing, plus the state fence rules and a quote checklist.
 slug: home-living/arizona-pool-cost
 category: home-living
-status: draft
-draft: true
+status: published
 author: Darlene Aberin
 published: 2027-03-18
 reviewed: 2027-01-01

@@ -5,8 +5,7 @@ seo_title: "Scottsdale Bachelorette Party: Plan and Budget"
 description: Plan a Scottsdale bachelorette party with a budget per person, the six-adult rental rule, a weekend plan and a fair way to split the bill.
 slug: things-to-do/scottsdale-bachelorette-party
 category: things-to-do
-status: draft
-draft: true
+status: published
 author: Darlene Aberin
 published: 2027-02-09
 reviewed: 2027-01-01

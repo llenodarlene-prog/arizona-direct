@@ -5,8 +5,7 @@ seo_title: "Best Places to Retire in Arizona: Cost, Heat, Care"
 description: Compare eight places to retire in Arizona by home value, normal July high, elevation and miles to a hospital, with the state's rules on retirement tax.
 slug: places/best-places-to-retire-in-arizona
 category: places
-status: draft
-draft: true
+status: published
 author: Darlene Aberin
 published: 2027-03-09
 reviewed: 2027-01-01

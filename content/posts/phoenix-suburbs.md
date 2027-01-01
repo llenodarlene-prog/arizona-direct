@@ -5,8 +5,7 @@ seo_title: "Phoenix Suburbs Compared: Commute, Price, Power"
 description: Compare ten Phoenix suburbs by home value, average commute, distance to downtown and power company, all on the same dates and the same sources.
 slug: places/phoenix-suburbs
 category: places
-status: draft
-draft: true
+status: published
 author: Darlene Aberin
 published: 2027-02-25
 reviewed: 2027-01-01

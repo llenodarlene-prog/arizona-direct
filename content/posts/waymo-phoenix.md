@@ -5,8 +5,7 @@ seo_title: "Waymo in Phoenix: Area, Airport and Freeway Status"
 description: Waymo in Phoenix covers Scottsdale and Sky Harbor, day and night. Check the freeway status, airport pickup spots, rider rules and when to choose Uber.
 slug: local-services/waymo-phoenix
 category: local-services
-status: draft
-draft: true
+status: published
 author: Darlene Aberin
 published: 2027-02-02
 reviewed: 2027-01-01
