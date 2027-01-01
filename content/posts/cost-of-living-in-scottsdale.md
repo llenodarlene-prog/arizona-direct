@@ -9,6 +9,7 @@ status: published
 author: Darlene Aberin
 published: 2026-12-28
 reviewed: 2026-12-28
+modified: 2026-12-31
 affiliate: false
 sponsored: false
 image: /photos/cost-of-living-1400.webp
@@ -65,7 +66,7 @@ Arizona charges a yearly vehicle license tax. The [state formula](https://www.az
 
 ## How much does electricity cost in Scottsdale?
 
-Budget for a high summer and a mild winter, not for an average month. [EnergySage](https://www.energysage.com/local-data/electricity-cost/az/maricopa-county/phoenix/) puts the Phoenix average near $276 a month. Its users may use more power than most. Scottsdale homes use APS or SRP, depending on the address. APS bills rise in January 2027, so an old bill understates the cost.
+Budget for a high summer and a mild winter, not for an average month. [EnergySage](https://www.energysage.com/local-data/electricity-cost/az/maricopa-county/phoenix/) puts the Phoenix average near $296 a month. Its users may use more power than most. Scottsdale homes use APS or SRP, depending on the address. APS bills rise in January 2027, so an old bill understates the cost.
 
 APS told regulators that typical home bills will [rise 9.65 percent on average](https://www.azfamily.com/2026/12/23/aps-says-typical-residential-bill-will-rise-nearly-10-under-new-rates/) from January 1, 2027. A $300 July bill from 2026 would become about $329 on the same use. Duke University research found that [average cooling costs](https://www.kjzz.org/the-show/2026-08-20/cooling-cost-for-average-phoenix-area-household-went-up-120-in-just-6-years-report-says) in the Phoenix area rose $120 in six years.
 

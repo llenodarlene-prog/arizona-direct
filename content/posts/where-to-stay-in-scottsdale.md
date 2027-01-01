@@ -9,6 +9,7 @@ status: published
 author: Darlene Aberin
 published: 2026-12-28
 reviewed: 2026-12-28
+modified: 2026-12-31
 affiliate: false
 sponsored: false
 image: /photos/where-to-stay-1400.webp
@@ -86,7 +87,7 @@ Summer is usually cheapest, and January to April is usually the most expensive. 
 |---|---|---|
 | January 23 to 31 | [Barrett-Jackson](https://www.experiencescottsdale.com/event/barrett-jackson-2027-scottsdale-auction/374418/) at WestWorld | North Scottsdale and the Airpark |
 | February 8 to 14 | [WM Phoenix Open](https://www.experiencescottsdale.com/event/wm-phoenix-open/374417/) at TPC Scottsdale | North Scottsdale and Kierland |
-| From February 19 into late March | [Spring training](https://www.mlb.com/press-release/press-release-mlb-announces-2027-spring-training-schedule) at Scottsdale Stadium | Old Town on game days |
+| From February 19 into late March | [Spring training](https://www.mlb.com/press-release/press-release-mlb-announces-2027-spring-training-schedule) at Scottsdale Stadium, unless the [player lockout](https://sports.yahoo.com/mlb/articles/mlb-lockout-talks-end-no-171544309.html) delays it | Old Town on game days |
 
 We did not find verified month-by-month hotel rates, so we do not quote any. Check the same hotel on three dates and you will see your own pattern.
 

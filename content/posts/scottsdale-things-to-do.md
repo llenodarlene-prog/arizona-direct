@@ -9,6 +9,7 @@ status: published
 author: Darlene Aberin
 published: 2026-12-28
 reviewed: 2026-12-28
+modified: 2026-12-31
 affiliate: false
 sponsored: false
 image: /photos/things-to-do-1400.webp
@@ -68,11 +69,11 @@ The pool prices come from [Experience Scottsdale's day pass list](https://www.ex
 
 ## What events are on in Scottsdale in early 2027?
 
-Three large events run between late January and late March 2027. Barrett-Jackson fills WestWorld from January 23 to 31. The WM Phoenix Open runs from February 8 to 14. Spring training games start on February 19. Hotels, restaurants and rideshares all get busier around them.
+Three large events run between late January and late March 2027. Barrett-Jackson fills WestWorld from January 23 to 31. The WM Phoenix Open runs from February 8 to 14. Spring training is due to start on February 19. Hotels, restaurants and rideshares all get busier around them.
 
 - **[Barrett-Jackson](https://www.experiencescottsdale.com/event/barrett-jackson-2027-scottsdale-auction/374418/):** over 2,000 vehicles cross the block at 16601 N. Pima Road. Gates usually open at 8 a.m.
 - **[WM Phoenix Open](https://www.experiencescottsdale.com/event/wm-phoenix-open/374417/):** the golf tournament plays at TPC Scottsdale, 17020 N. Hayden Road.
-- **[Spring training](https://www.mlb.com/press-release/press-release-mlb-announces-2027-spring-training-schedule):** the San Francisco Giants play home games at Scottsdale Stadium, 7408 E. Osborn Road.
+- **[Spring training](https://www.mlb.com/press-release/press-release-mlb-announces-2027-spring-training-schedule):** the San Francisco Giants play home games at Scottsdale Stadium, 7408 E. Osborn Road. A [player lockout](https://sports.yahoo.com/mlb/articles/mlb-lockout-talks-end-no-171544309.html) could delay the February 19 start.
 
 Not a fan of crowds? Visit in the first half of January, or in April after the games end.
 

@@ -9,6 +9,7 @@ status: published
 author: Darlene Aberin
 published: 2026-12-28
 reviewed: 2026-12-28
+modified: 2026-12-31
 affiliate: false
 sponsored: false
 image: /photos/airport-1400.webp
@@ -113,7 +114,7 @@ Work backward from your flight:
 3. Take off your drive time, using a live map for that hour.
 4. Take off 15 more minutes if you return a rental car.
 
-The [WM Phoenix Open](https://www.experiencescottsdale.com/event/wm-phoenix-open/374417/) runs February 8 to 14, 2027, and spring training starts February 19. Book the return ride a day ahead in those weeks.
+The [WM Phoenix Open](https://www.experiencescottsdale.com/event/wm-phoenix-open/374417/) runs February 8 to 14, 2027, and spring training is due to start February 19. Book the return ride a day ahead in those weeks.
 
 ## Which option suits children, groups or late arrivals?
 

@@ -31,5 +31,8 @@ export const brands = {
   camelback: b('Camelback Mountain', 'https://www.phoenix.gov/parks/trails/locations/camelback-mountain', 'laszlo-photo', flickr('laszlo-photo/306728114'), BY2, 'looking out from the summit'),
   slide: b('Slide Rock State Park', 'https://azstateparks.com/slide-rock/', 'Coconino National Forest', flickr('coconinonationalforest/26150836039'), PD, 'in October 2017'),
   redrock: b('Red Rock State Park', 'https://azstateparks.com/red-rock/', 'wenzday01', flickr('42139271@N00/3108564776'), SA2, 'before the current closure'),
+  'salt-river': aerial('Salt River Fields', 'https://saltriverfields.com/'),
+  montezuma: b('Montezuma Castle National Monument', 'https://www.nps.gov/moca/index.htm', 'Sharlot Hart, National Park Service', 'https://www.nps.gov/moca/index.htm', PD),
+  chapel: b('Chapel of the Holy Cross', 'https://chapeloftheholycross.com/', 'Nheyob', commons('Chapel_of_the_Holy_Cross_(Sedona,_Arizona),_exterior_and_landscape.jpg'), SA3),
   shuttle: b('Sedona Shuttle', 'https://sedonashuttle.com/trailhead-shuttle', 'Giuseppe Milo', flickr('87690240@N03/25328917544'), BY2, 'stops near Cathedral Rock, shown here'),
 };
