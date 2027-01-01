@@ -3,6 +3,7 @@
 // Every photo needs a license that allows commercial use, since some guides carry
 // affiliate links. Each file is cropped to 1000 by 625 in public/brands/<key>.webp.
 const BY2 = ['CC BY 2.0', 'https://creativecommons.org/licenses/by/2.0/'];
+const BY4 = ['CC BY 4.0', 'https://creativecommons.org/licenses/by/4.0/'];
 const SA2 = ['CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0/'];
 const SA3 = ['CC BY-SA 3.0', 'https://creativecommons.org/licenses/by-sa/3.0/'];
 const SA4 = ['CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0/'];
@@ -35,6 +36,7 @@ export const brands = {
   aps: b('Palo Verde Generating Station, which APS operates', 'https://www.aps.com/', 'Cuhlik', commons('PaloVerdeNuclearGeneratingStation.jpg'), PD, 'seen from the air'),
   maricopa: b('Maricopa County Courthouse', 'https://www.maricopa.gov/', 'Visitor7', commons('Maricopa_County_Courthouse-1.jpg'), SA3),
   'az-capitol': b('Arizona State Capitol', 'https://az.gov/', 'Wars', commons('AZ_State_Capitol_Building_80635.JPG'), SA3),
+  waymo: b('Waymo', 'https://waymo.com/rides/phoenix/', 'Dllu', commons('Waymo_Jaguar_I-Pace_in_San_Francisco_2023_dllu.jpg'), BY4, 'in San Francisco in 2023'),
   'salt-river': aerial('Salt River Fields', 'https://saltriverfields.com/'),
   montezuma: b('Montezuma Castle National Monument', 'https://www.nps.gov/moca/index.htm', 'Sharlot Hart, National Park Service', 'https://www.nps.gov/moca/index.htm', PD),
   chapel: b('Chapel of the Holy Cross', 'https://chapeloftheholycross.com/', 'Nheyob', commons('Chapel_of_the_Holy_Cross_(Sedona,_Arizona),_exterior_and_landscape.jpg'), SA3),
