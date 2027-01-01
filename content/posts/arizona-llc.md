@@ -5,8 +5,7 @@ seo_title: "How to Form an Arizona LLC: Costs and Steps (2027)"
 description: Form an Arizona LLC for a $50 state fee. See which steps are required, when you need a newspaper notice and what filing services sell as extras.
 slug: business-professionals/arizona-llc
 category: business-professionals
-status: draft
-draft: true
+status: published
 author: Darlene Aberin
 published: 2027-01-28
 reviewed: 2027-01-01

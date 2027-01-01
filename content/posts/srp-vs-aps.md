@@ -5,8 +5,7 @@ seo_title: "SRP vs APS: One Home, Two Power Bills (2027)"
 description: See SRP vs APS for the same home in 2027, with every charge worked out from official rate sheets, plus how to check which utility serves an address.
 slug: home-living/srp-vs-aps
 category: home-living
-status: draft
-draft: true
+status: published
 author: Darlene Aberin
 published: 2027-01-19
 reviewed: 2027-01-01

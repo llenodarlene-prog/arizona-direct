@@ -5,8 +5,7 @@ seo_title: "Arizona Property Tax: How Your Bill Is Worked Out"
 description: Follow one Arizona property tax bill from value to total using real 2026 Scottsdale rates, plus 2027 due dates, owner credits and rental rules.
 slug: real-estate/arizona-property-tax
 category: real-estate
-status: draft
-draft: true
+status: published
 author: Darlene Aberin
 published: 2027-01-21
 reviewed: 2027-01-01
