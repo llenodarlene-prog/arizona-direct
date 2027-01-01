@@ -54,7 +54,7 @@ Arizona taxes personal income at one flat rate. The state listed [2.5 percent fo
 
 You will also pay sales tax on most purchases. The [combined rate in Scottsdale](https://www.scottsdaleaz.gov/taxes) is 8 percent, and the city's share is 1.7 percent. On a $1,000 sofa, that adds $80.
 
-Property tax depends on the parcel, so look up the exact address with the county. The city's own share was $0.9124 per $100 of assessed value for 2025/26. Schools and the county add more on top.
+Property tax depends on the parcel, so look up the exact address with the county. The city's own share is $0.8975 per $100 of assessed value in the [2026 county tax table](https://www.maricopa.gov/DocumentCenter/View/122845/Tax-Levy-2026-PDF). Schools and the county add more on top.
 
 ### Taxes on groceries and rent
 
@@ -154,6 +154,6 @@ Yes, but only by the city, at 1.7 percent. Arizona and Maricopa County do not ta
 
 ### How much is property tax in Scottsdale?
 
-It depends on the parcel, the school district and the assessed value. The city's own part was $0.9124 per $100 of assessed value for 2025/26.
+It depends on the parcel, the school district and the assessed value. The city's own part is $0.8975 per $100 of assessed value on 2026 bills.
 
 This guide gives general information, not tax or lending advice. If you are weighing a move, send us [the cost you cannot pin down](/contact/#guide).

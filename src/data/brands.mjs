@@ -33,6 +33,7 @@ export const brands = {
   redrock: b('Red Rock State Park', 'https://azstateparks.com/red-rock/', 'wenzday01', flickr('42139271@N00/3108564776'), SA2, 'before the current closure'),
   srp: b('Theodore Roosevelt Dam, which SRP operates', 'https://www.srpnet.com/', 'Nicholas Hartmann', commons('Roosevelt_Dam,_Arizona.jpg'), SA4),
   aps: b('Palo Verde Generating Station, which APS operates', 'https://www.aps.com/', 'Cuhlik', commons('PaloVerdeNuclearGeneratingStation.jpg'), PD, 'seen from the air'),
+  maricopa: b('Maricopa County Courthouse', 'https://www.maricopa.gov/', 'Visitor7', commons('Maricopa_County_Courthouse-1.jpg'), SA3),
   'salt-river': aerial('Salt River Fields', 'https://saltriverfields.com/'),
   montezuma: b('Montezuma Castle National Monument', 'https://www.nps.gov/moca/index.htm', 'Sharlot Hart, National Park Service', 'https://www.nps.gov/moca/index.htm', PD),
   chapel: b('Chapel of the Holy Cross', 'https://chapeloftheholycross.com/', 'Nheyob', commons('Chapel_of_the_Holy_Cross_(Sedona,_Arizona),_exterior_and_landscape.jpg'), SA3),
