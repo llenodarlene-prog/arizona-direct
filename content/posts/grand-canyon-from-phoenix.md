@@ -9,6 +9,7 @@ status: published
 author: Darlene Aberin
 published: 2026-12-28
 reviewed: 2026-12-28
+modified: 2026-12-31
 affiliate: false
 sponsored: false
 image: /photos/grand-canyon-1400.webp
@@ -56,7 +57,7 @@ Use the stops to break up the drive:
 
 ### Is it worth going through Sedona?
 
-Yes, if you stay a night. The [Sedona tourism office](https://visitsedona.com/trip-planning/getting-to-sedona/) lists about 114 miles from Sedona to the canyon. A slow drive through Oak Creek Canyon makes it a poor shortcut on a one-day trip.
+Yes, if you stay a night. The [Sedona tourism office](https://visitsedona.com/trip-planning/getting-to-sedona/) lists about 114 miles from Sedona to the canyon. It is a poor shortcut on a one-day trip. [Flood damage closed SR 89A](https://kjzz.org/kjzz-news/2026-12-23/state-route-89a-reconstruction-to-begin-in-january-following-flood-damage) in upper Oak Creek Canyon, and repairs could run through much of 2027. Leave Sedona by SR 179 and I-17 instead.
 
 ### Which entrance has shorter lines?
 
@@ -160,7 +161,7 @@ Yes, Detours American West sells a private trip from $1,100, with a helicopter u
 
 ### How far is the Grand Canyon from Sedona?
 
-The National Park Service lists 119 miles from Sedona to the South Rim. That makes [Sedona](/places/scottsdale-vs-sedona/) a useful overnight stop.
+The National Park Service lists 119 miles from Sedona to the South Rim. The SR 89A closure adds distance for now. That makes [Sedona](/places/scottsdale-vs-sedona/) a useful overnight stop.
 
 ### Do you need a reservation to enter the Grand Canyon?
 

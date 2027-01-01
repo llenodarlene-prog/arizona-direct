@@ -62,7 +62,7 @@ This is the busiest month on the 2027 calendar. The normal high is 71 degrees, w
 
 ### March
 
-March has a normal high of 78 and a low of 55, which suits almost any plan. Spring training runs until about March 20. Gates open at 6:07 a.m. mid-month, so early hikes get easier. Reserve patio tables ahead.
+March has a normal high of 78 and a low of 55, which suits almost any plan. Spring training runs until about March 20, if the league ends its lockout in time. Gates open at 6:07 a.m. mid-month, so early hikes get easier. Reserve patio tables ahead.
 
 ### April
 
@@ -109,7 +109,7 @@ Five events shape the first quarter. If your dates overlap one, book the room be
 | January 23 to 31 | [Barrett-Jackson auction](https://www.experiencescottsdale.com/event/barrett-jackson-2027-scottsdale-auction/374418/) | WestWorld |
 | February 8 to 14 | [WM Phoenix Open](https://www.wmphoenixopen.com/) | TPC Scottsdale |
 | February 11 to 21 | [Scottsdale Arabian Horse Show](https://www.scottsdaleshow.com/) | WestWorld |
-| February 19 onward | [Spring training games](https://www.mlb.com/press-release/press-release-mlb-announces-2027-spring-training-schedule) | Scottsdale Stadium and others |
+| February 19 onward | [Spring training games](https://www.mlb.com/press-release/press-release-mlb-announces-2027-spring-training-schedule) | Scottsdale Stadium and others. A lockout could delay these |
 | March 24 and 25 | Baseball season opens | Big league parks nationwide |
 
 The tightest squeeze is February 11 to 14. Golf and the horse show run at the same time, a few miles apart. Here is what each event means for a visitor, including people who have no plan to attend.
@@ -137,6 +137,8 @@ This is the easiest big event for families. Visitors aged 17 and under get in fr
 ![Fans sitting on the lawn at dusk during a game at Scottsdale Stadium](brand:giants)
 
 The San Francisco Giants play at Scottsdale Stadium, 7408 E. Osborn Road. The team says its [2027 spring training](https://www.mlb.com/giants/spring-training) begins on February 19. The stadium sits near Old Town, so allow extra time for parking on game days. A hotel in Old Town lets you skip the car.
+
+The dates could still move. Owners locked out the players on December 2, and [talks ended the year without a deal](https://sports.yahoo.com/mlb/articles/mlb-lockout-talks-end-no-171544309.html). Choose refundable rooms and flights if baseball is your main reason to come.
 
 ## What does a trip cost in each season?
 
@@ -196,7 +198,7 @@ Match the month to the thing you would hate to miss. Pool lovers and hikers want
 - **Golf:** January to April for conditions. Watch for reseeding closures in October. The [Scottsdale golf course guide](/things-to-do/best-golf-courses-in-scottsdale/) has rates by date.
 - **Hiking:** November to March for daytime walks. See our [hikes by skill and season](/things-to-do/best-hikes-in-scottsdale/).
 - **Pools:** April, May and October. Winter water needs heating, so ask the hotel.
-- **Baseball:** February 19 to about March 20.
+- **Baseball:** February 19 to about March 20, if the lockout ends in time.
 - **Patio dinners:** March, April, October and November. These [Scottsdale patio restaurants](/food-scene/scottsdale-patio-restaurants/) are a good start.
 - **Families tied to school breaks:** spring break has the best weather, and summer has the best prices.
 
@@ -251,7 +253,7 @@ Early October can still feel like summer, since the monthly normal high is 89 de
 
 ### When is spring training in Scottsdale in 2027?
 
-The Giants begin on February 19, 2027 at Scottsdale Stadium. Games run until about March 20, before the season opens on March 24 and 25.
+The Giants begin on February 19, 2027 at Scottsdale Stadium. Games run until about March 20, before the season opens on March 24 and 25. A player lockout was still on at the end of December, so those dates could slip.
 
 ### What should you pack for Scottsdale in winter?
 
