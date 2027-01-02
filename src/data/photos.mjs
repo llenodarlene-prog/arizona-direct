@@ -52,6 +52,12 @@ export const photos = {
   'hub-things': t('Saguaro and barrel cacti on a desert slope', p('cacti-in-the-desert', 19874667)),
   'hub-services': t('A mover carrying stacked boxes through a house', p('men-carrying-boxes-inside-the-house', 7464232), 'RDNE Stock project'),
   'hub-business': t('Two people signing papers at a wooden table', p('a-person-signing-a-contract', 7641842), 'Alena Darmel'),
+  'barrett-jackson': g('A row of polished red and blue vintage sports cars in a showroom', p('vintage-sports-cars-in-a-showroom-lineup', 29831803)),
+  'phoenix-open': g('A golfer playing a shot while a caddie waits beside the bag', p('professional-golfer-hitting-from-fairway-in-tournament', 40647238)),
+  'happy-hour': g('Friends raising colorful cocktails over a restaurant table', p('group-of-people-doing-cheers', 544961)),
+  scorpions: { ...g('A pale scorpion on gravel between small stones', p('close-up-shot-of-a-scorpion', 14625314)), shows: ' of a scorpion we have not identified' },
+  'day-trips': { ...g('An orange vintage car leading traffic on a desert highway in Arizona', p('cars-on-road', 612888), 'Quintin Gellar'), shows: ' of an Arizona highway' },
+  brunch: g('Pancakes, an egg dish and coffee on a cafe table', p('delicious-food-served-in-a-cafe', 13591747)),
   'hub-places': t('A tall saguaro in front of a desert hill', p('green-saguaro-cactus-on-brown-field', 4061938)),
 };
 export const src = (name, wide = true) => `/photos/${name}-${wide ? photos[name].w : photos[name].small}.webp`;

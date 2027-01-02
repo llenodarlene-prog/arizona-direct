@@ -6,6 +6,7 @@ description: Form an Arizona LLC for a $50 state fee. See which steps are requir
 slug: business-professionals/arizona-llc
 category: business-professionals
 status: published
+review_pending: true
 author: Darlene Aberin
 published: 2027-01-28
 reviewed: 2027-01-01
@@ -71,7 +72,7 @@ Work through these steps in order:
 3. **Decide who runs the company.** Pick member-managed or manager-managed.
 4. **File the Articles of Organization.** Start from the [Corporations Division page](https://azcc.gov/corporations/home).
 5. **Save the approval.** Read the letter for any publishing instructions.
-6. **Handle the notice if you need one.** You have 60 days from filing.
+6. **Handle the notice if you need one.** You have 60 days after the Commission files your articles.
 7. **Get a federal tax ID.** Apply on the IRS website.
 8. **Sort out licenses and banking.** Check city, state and trade rules before you open.
 
@@ -134,11 +135,11 @@ You could miss a lawsuit or a state warning. The Commission can also close an LL
 
 Choose member-managed if the owners run the business together. Choose manager-managed if you want one or more named people in charge. A single owner can use either one.
 
-Two-owner companies need extra care. Without an agreement, both owners must agree on each decision, because neither has a majority. The Commission gives that warning in its own instructions.
+Companies with two equal owners need extra care. Without an agreement, both must agree on bigger decisions, because neither holds a majority. The Commission gives that warning in its own instructions.
 
 ### Do you need an operating agreement?
 
-Arizona does not require one. It is still worth having when there is more than one owner. Without it, state law gives each member one vote, even if one person owns 60 percent.
+Arizona does not require one. It is still worth having when there is more than one owner. Without it, [state law](https://www.azleg.gov/ars/29/03407.htm) lets a majority decide most bigger questions. That majority is measured by [shares of the profits](https://www.azleg.gov/ars/29/03102.htm), not by headcount. Some acts, such as changing the operating agreement, need every member.
 
 A useful agreement should answer these questions:
 

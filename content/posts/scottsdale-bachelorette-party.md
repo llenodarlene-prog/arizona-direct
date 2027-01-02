@@ -6,6 +6,7 @@ description: Plan a Scottsdale bachelorette party with a budget per person, the 
 slug: things-to-do/scottsdale-bachelorette-party
 category: things-to-do
 status: published
+review_pending: true
 author: Darlene Aberin
 published: 2027-02-09
 reviewed: 2027-01-01

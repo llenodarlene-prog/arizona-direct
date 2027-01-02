@@ -6,6 +6,7 @@ description: Compare eight places to retire in Arizona by home value, normal Jul
 slug: places/best-places-to-retire-in-arizona
 category: places
 status: published
+review_pending: true
 author: Darlene Aberin
 published: 2027-03-09
 reviewed: 2027-01-01

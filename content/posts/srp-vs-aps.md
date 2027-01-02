@@ -6,6 +6,7 @@ description: See SRP vs APS for the same home in 2027, with every charge worked 
 slug: home-living/srp-vs-aps
 category: home-living
 status: published
+review_pending: true
 author: Darlene Aberin
 published: 2027-01-19
 reviewed: 2027-01-01

@@ -98,6 +98,15 @@ test('scheduled guides wait for their date on the live site and preview on stagi
   }
 });
 
+test('guides waiting for review never reach the live site, even after their date', () => {
+  const preview = process.env.BUILD_ENV === 'staging';
+  const held = docs.filter((d) => isPost(d) && String(d.meta.review_pending) === 'true');
+  for (const doc of held) assert.equal(existsSync(join('dist', doc.meta.slug, 'index.html')), preview, `${doc.meta.slug} page`);
+  const post = (extra) => ({ file: 'content/posts/x.md', meta: { status: 'published', published: '2026-01-01', ...extra } });
+  assert.equal(isPublished(post({ review_pending: true })), preview);
+  assert.equal(isPublished(post({})), true);
+});
+
 test('brand and place photos are credited, described and in the build', () => {
   for (const { f, html } of pages) for (const [fig, src, alt] of html.matchAll(/<figure class="brand-shot"><img src="([^"]+)" alt="([^"]*)".*?<\/figure>/gs)) {
     assert.ok(existsSync(join('dist', src)), `${f} -> ${src}`);

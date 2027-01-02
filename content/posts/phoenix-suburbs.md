@@ -6,6 +6,7 @@ description: Compare ten Phoenix suburbs by home value, average commute, distanc
 slug: places/phoenix-suburbs
 category: places
 status: published
+review_pending: true
 author: Darlene Aberin
 published: 2027-02-25
 reviewed: 2027-01-01
