@@ -66,4 +66,9 @@ export const brands = {
   'desert-garden-organ-pipe': b('Desert Botanical Garden', 'https://dbg.org/', 'Dave Pape', commons('Stenocereus_thurberi_-_Desert_Botanical_Garden.jpg'), PD, 'in March 2007'),
   'picacho-peak': b('Picacho Peak', 'https://azstateparks.com/picacho/', 'Kevin Dooley', commons('Picacho_Peak.jpg'), BY2, 'in March 2009'),
   'tucson': b('Downtown Tucson', 'https://www.visittucson.org/', 'Davin Brumwell', commons('Downtown_Tucson_2013.JPG'), SA4, 'from the west in January 2013'),
+  'flagstaff-snow': b('Flagstaff', 'https://www.flagstaffarizona.org/', 'Coincidence Cafe', commons('Snowy_street_Flagstaff_January_2019.jpg'), BY2, 'in January 2019'),
+  flagstaff: b('Downtown Flagstaff', 'https://www.flagstaffarizona.org/', 'Christopher Amrich', commons('Downtown_Flagstaff_(7177849494).jpg'), SA2, 'in May 2012'),
+  snowbowl: b('Arizona Snowbowl', 'https://www.snowbowl.ski/', 'Frederick Dennstedt', commons('Snowbowl_Skilift,_2008.jpg'), SA2, 'in December 2008'),
+  'railroad-park': b('McCormick-Stillman Railroad Park', 'https://www.therailroadpark.com/', 'Richard N Horne', commons('The_McCormick-Stillman_Railroad_Park_in_Scottsdale,_Arizona.jpg'), SA4, 'in December 2022'),
+  'butterfly-wonderland': b('Butterfly Wonderland', 'https://www.butterflywonderland.com/', 'Richard N Horne', commons('Butterfly_Wonderland_Scottsdale_Arizona.jpg'), SA4, 'in July 2022'),
 };

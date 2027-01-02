@@ -63,6 +63,11 @@ export const photos = {
   'saguaro-lake': { ...g('A long desert lake with bare hills on both sides, seen from above', p('arizona', 28034910), 'ifti u'), shows: ' of Lake Mead, not Saguaro Lake' },
   'desert-garden': { ...g('Barrel cacti and tall saguaros among rocks in low sun', p('cacti-in-the-desert', 19874667)), shows: ' of wild Arizona desert, not the garden' },
   'tucson-road': { ...g('Cars on a straight desert road heading toward mountains', p('cars-on-a-straight-road', 2288351), 'Vincent Gerbouin'), shows: ' of an Arizona road, not Interstate 10' },
+  'mexican-table': { ...g('Tacos topped with avocado beside pickled onion and salsa', p('table-with-mexican-cuisine', 15434318), 'Betsai Ekmeiro'), shows: ' of a Mexican meal, not a listed restaurant' },
+  'snow-road': { ...g('A snowy two-lane road between tall pines, seen from a car', p('through-windshield-snowy-road-between-frozen-coniferous-trees', 6395358), 'Adrien Olichon'), shows: ' of a winter road, not Interstate 17' },
+  'kids-aquarium': { ...g('Two children in silhouette watching fish in a large tank', p('child-watching-fish-in-aquarium', 5531403), 'Rachel Claire'), shows: ' of an aquarium, not OdySea' },
+  'steak-dinner': { ...g('A thick steak on mashed potato with roasted vegetables', p('steak-garnished-with-vegetables-and-puree-served-on-table-with-wineglass', 7627420), 'Taha Samet Arslan'), shows: ' of a steak dinner, not a listed restaurant' },
+  'car-desert': { ...g('A silver car parked in the desert below rocky mountains', p('scenic-desert-drive-with-car-and-mountain-view', 30198121), 'Rain Zou'), shows: ' of a car in the desert' },
   'hub-places': t('A tall saguaro in front of a desert hill', p('green-saguaro-cactus-on-brown-field', 4061938)),
 };
 export const src = (name, wide = true) => `/photos/${name}-${wide ? photos[name].w : photos[name].small}.webp`;
