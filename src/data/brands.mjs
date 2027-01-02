@@ -59,4 +59,11 @@ export const brands = {
   'meteor-crater': b('Meteor Crater', 'https://meteorcrater.com/', 'dconvertini', commons('Barringer_Meteor_Crater,_Arizona,_USA_2024_11.jpg'), SA2, 'in May 2024'),
   'petrified-forest': b('Petrified Forest National Park', 'https://www.nps.gov/pefo/index.htm', 'dconvertini', commons('Petrified_Forest_National_Park,_Blue_Mesa,_Arizona,_USA.jpg'), SA2, 'at Blue Mesa in May 2024'),
   'arts-district': b('Scottsdale Arts District', 'https://www.experiencescottsdale.com/', "Bobak Ha'Eri", commons('20080409-ScottsdaleAZ-ArtsDistrict.jpg'), BY3, 'in Old Town in April 2008'),
+  'renfest': b('Arizona Renaissance Festival', 'https://arizona.renfestinfo.com/', 'ksblack99', commons('Joust_Strike_(13831706613).jpg'), PD, 'in March 2014'),
+  'saguaro-lake': b('Saguaro Lake', 'https://www.fs.usda.gov/r03/tonto/recreation/saguaro-lake', '2candle', commons('Saguaro_Lake-Arizona-and_marina.jpg'), SA3, 'and its marina in March 2007'),
+  'saguaro-lake-boat': b('Saguaro Lake', 'https://www.fs.usda.gov/r03/tonto/recreation/saguaro-lake', 'Nicholas Hartmann', commons('Saguaro_Lake_boating_1.jpg'), SA4, 'in April 2017'),
+  'desert-garden': b('Desert Botanical Garden', 'https://dbg.org/', 'Bernard Gagnon', commons('Cacti,_Desert_Botanical_Garden.jpg'), SA3, 'in February 2009'),
+  'desert-garden-organ-pipe': b('Desert Botanical Garden', 'https://dbg.org/', 'Dave Pape', commons('Stenocereus_thurberi_-_Desert_Botanical_Garden.jpg'), PD, 'in March 2007'),
+  'picacho-peak': b('Picacho Peak', 'https://azstateparks.com/picacho/', 'Kevin Dooley', commons('Picacho_Peak.jpg'), BY2, 'in March 2009'),
+  'tucson': b('Downtown Tucson', 'https://www.visittucson.org/', 'Davin Brumwell', commons('Downtown_Tucson_2013.JPG'), SA4, 'from the west in January 2013'),
 };
