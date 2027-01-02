@@ -98,6 +98,8 @@ These are starting prices at two sellers, and they change by season and hour. On
 
 Sometimes. [Navajo Nation Parks](https://navajonationparks.org/guided-tour-operators/antelope-canyon-tour-operators/) charges $15 a person, for each location, each day. Some sellers build it in, and others add it at checkout or at the desk. Two canyons in one day means two fees.
 
+![Navajo Nation Parks says a guide is required and entry costs $15 per person, per location, per day](source:navajo-fee)
+
 Ask one question before you pay. Does this price cover the Navajo entry fee and tax?
 
 ### Does Lower Antelope Canyon close?

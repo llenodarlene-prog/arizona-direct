@@ -84,6 +84,8 @@ Here is the tax for a married couple with wages only, no children and the standa
 
 At $80,000, California's income tax is a little lower than Arizona's. The state also takes [1.4 percent of wages in 2027](https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/) for disability insurance. That pushes the total above Arizona.
 
+![California sets its disability insurance rate at 1.4 percent of all wages for 2027](source:edd-sdi)
+
 ### How did we work this out?
 
 We used 2026 tax tables and the 2027 disability rate. You can repeat it with your own pay:

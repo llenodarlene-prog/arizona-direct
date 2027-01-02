@@ -111,6 +111,8 @@ A seller's list usually includes these:
 
 No more than $400 in total for the resale documents and other transfer services. It can add up to $100 for a rush within 72 hours. Both limits are in [state law for planned communities](https://www.azleg.gov/ars/33/01806.htm).
 
+![State law caps HOA resale paperwork at $400, plus up to $100 for a rush](source:hoa-fee)
+
 A separate transfer fee can still apply if the community's own rules allow it. The association has to disclose that fee, so read the packet when it arrives.
 
 ![Arizona's State Capitol in Phoenix, where lawmakers set the recording and HOA fee limits](brand:az-capitol)

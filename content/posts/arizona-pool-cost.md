@@ -97,6 +97,8 @@ A variable-speed pump can cut the power line. So can running the pump outside yo
 
 The City of Chandler says an average pool can lose [20,000 gallons a year to evaporation](https://www.chandleraz.gov/residents/water/water-conservation/education-and-resources/for-residents/outdoor-water-savings/pool-care). Its estimate is for a 400 square foot pool. Splashing and filter cleaning add more.
 
+![Chandler's table shows pool water loss by month, adding up to 19,664 gallons a year](source:chandler-pool)
+
 A cover helps most. The EPA says a cover can [prevent up to 95 percent of evaporation](https://www.epa.gov/watersense/pool-water-efficiency). You have to use it, though, so pick one that a single person can handle.
 
 Watch for leaks too. Chandler says a stuck fill valve can waste up to 30,000 gallons in a month.

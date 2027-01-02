@@ -107,6 +107,14 @@ test('brand and place photos are credited, described and in the build', () => {
   }
 });
 
+test('source screenshots are labelled, dated, linked and in the build', () => {
+  for (const { f, html } of pages) for (const [fig, src, alt] of html.matchAll(/<figure class="source-shot"><img src="([^"]+)" alt="([^"]*)".*?<\/figure>/gs)) {
+    assert.ok(existsSync(join('dist', src)), `${f} -> ${src}`);
+    assert.ok(alt.length > 15, `${f} ${src} alt text`);
+    assert.match(fig, /<figcaption>Screenshot of <a href="https:[^"]+">[^<]+<\/a>, taken [A-Z][a-z]+ \d{1,2}, \d{4}\./, `${f} ${src} caption`);
+  }
+});
+
 test('every photo a page asks for is in the build', () => {
   for (const { f, html } of pages) for (const src of html.matchAll(/\/photos\/[\w-]+\.webp/g)) assert.ok(existsSync(join('dist', src[0])), `${f} -> ${src[0]}`);
 });

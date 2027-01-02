@@ -39,6 +39,8 @@ Choose by what you want to see, not by price. Only the audio tour and the Behind
 | Apprentice Shelter Hike | $65 | $32.50 | 90 minutes | Desert shelters built by students |
 | Desert Plant Hike and Tasting | $85 | $42.50 | 90 minutes | Desert trail, with small bites |
 
+![The tour page lists $44 for adults and $22 for ages 6 to 17 from October to May](source:taliesin-prices)
+
 A fifth choice, the Golden Hour Sunset Hike, has ended for this season. It cost $65 when it ran.
 
 ![Taliesin West's stone and redwood buildings beside the pool](brand:taliesin)
