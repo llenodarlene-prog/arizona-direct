@@ -44,6 +44,8 @@ export const brands = {
   gilbert: b('Gilbert', 'https://www.gilbertaz.gov/', 'Cygnusloop99', commons('Gilbert_Watertower_-_NEC_-_2009-09-14.jpg'), SA3, 'water tower in September 2009'),
   yuma: b('Yuma', 'https://www.visityuma.com/', 'Ken Lund', commons('Downtown_Yuma_Arizona_(3).jpg'), SA2, 'in February 2010'),
   payson: b('Payson', 'https://adventurepayson.com/', 'Richard N Horne', commons('Green_Valley_Park,_Payson_Arizona.jpg'), SA4, 'at Green Valley Park in July 2020'),
+  'antelope-ladder': b('Lower Antelope Canyon', 'https://navajonationparks.org/guided-tour-operators/antelope-canyon-tour-operators/', 'Glysiak', commons('Antelope_Canyon_-_the_ladder.jpg'), SA3, 'in September 2011'),
+  'horseshoe-bend': b('Horseshoe Bend', 'https://www.nps.gov/glca/planyourvisit/horseshoe-bend.htm', 'National Park Service', commons('Glen_Canyon_National_Recreation_Area_P1013147.jpg'), PD),
   'salt-river': aerial('Salt River Fields', 'https://saltriverfields.com/'),
   montezuma: b('Montezuma Castle National Monument', 'https://www.nps.gov/moca/index.htm', 'Sharlot Hart, National Park Service', 'https://www.nps.gov/moca/index.htm', PD),
   chapel: b('Chapel of the Holy Cross', 'https://chapeloftheholycross.com/', 'Nheyob', commons('Chapel_of_the_Holy_Cross_(Sedona,_Arizona),_exterior_and_landscape.jpg'), SA3),
