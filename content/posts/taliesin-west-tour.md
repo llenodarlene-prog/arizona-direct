@@ -5,8 +5,7 @@ seo_title: "Taliesin West Tours 2027: Which One to Book"
 description: Compare every Taliesin West tour for 2027 by price, length, walking and rooms you see, with family totals and the access details to check first.
 slug: things-to-do/taliesin-west-tour
 category: things-to-do
-status: draft
-draft: true
+status: published
 author: Darlene Aberin
 published: 2027-02-11
 reviewed: 2027-01-01

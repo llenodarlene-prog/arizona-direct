@@ -5,8 +5,7 @@ seo_title: "Closing Costs in Arizona: Who Pays What (2027)"
 description: See who pays which closing costs in Arizona, with a buyer's cash example, the seller's list, the HOA fee cap and the fees that cannot rise.
 slug: real-estate/arizona-closing-costs
 category: real-estate
-status: draft
-draft: true
+status: published
 author: Darlene Aberin
 published: 2027-03-16
 reviewed: 2027-01-01

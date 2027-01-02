@@ -5,8 +5,7 @@ seo_title: "Arizona vs California Cost of Living: One Budget"
 description: Compare the cost of living in Arizona vs California with one household budget, covering rent, home prices, state tax, power and gas from dated sources.
 slug: places/arizona-vs-california-cost-of-living
 category: places
-status: draft
-draft: true
+status: published
 author: Darlene Aberin
 published: 2027-03-04
 reviewed: 2027-01-01

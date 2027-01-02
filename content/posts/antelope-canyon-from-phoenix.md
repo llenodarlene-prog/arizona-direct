@@ -5,8 +5,7 @@ seo_title: "Antelope Canyon From Phoenix: Is One Day Enough?"
 description: See if Antelope Canyon from Phoenix works as a day trip, with an hour-by-hour plan, tour prices, the Navajo permit and the case for staying in Page.
 slug: things-to-do/antelope-canyon-from-phoenix
 category: things-to-do
-status: draft
-draft: true
+status: published
 author: Darlene Aberin
 published: 2027-02-23
 reviewed: 2027-01-01
