@@ -58,6 +58,11 @@ export const photos = {
   scorpions: { ...g('A pale scorpion on gravel between small stones', p('close-up-shot-of-a-scorpion', 14625314)), shows: ' of a scorpion we have not identified' },
   'day-trips': { ...g('An orange vintage car leading traffic on a desert highway in Arizona', p('cars-on-road', 612888), 'Quintin Gellar'), shows: ' of an Arizona highway' },
   brunch: g('Pancakes, an egg dish and coffee on a cafe table', p('delicious-food-served-in-a-cafe', 13591747)),
+  renaissance: g('A knight in armor riding a decorated horse with a striped lance', p('medieval-knight-jousting-tournament-action', 29189101), 'Jordan Besson'),
+  emissions: g('Exhaust drifting from the tailpipe of a parked white car', p('car-exhaust-pipe', 5233282), 'Khunkorn Laowisit'),
+  'saguaro-lake': { ...g('A long desert lake with bare hills on both sides, seen from above', p('arizona', 28034910), 'ifti u'), shows: ' of Lake Mead, not Saguaro Lake' },
+  'desert-garden': { ...g('Barrel cacti and tall saguaros among rocks in low sun', p('cacti-in-the-desert', 19874667)), shows: ' of wild Arizona desert, not the garden' },
+  'tucson-road': { ...g('Cars on a straight desert road heading toward mountains', p('cars-on-a-straight-road', 2288351), 'Vincent Gerbouin'), shows: ' of an Arizona road, not Interstate 10' },
   'hub-places': t('A tall saguaro in front of a desert hill', p('green-saguaro-cactus-on-brown-field', 4061938)),
 };
 export const src = (name, wide = true) => `/photos/${name}-${wide ? photos[name].w : photos[name].small}.webp`;
