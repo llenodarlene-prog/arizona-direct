@@ -51,6 +51,8 @@ export function slugOf(doc) {
 export function isPublished(doc) {
   // A post dated in the future stays out of the live site until its date arrives.
   // Staging is noindex and shows scheduled posts so they can be reviewed first.
+  // A post with review_pending: true stays off the live site whatever its date.
+  if (isPost(doc) && process.env.BUILD_ENV!=='staging' && String(doc.meta.review_pending)==='true') return false;
   const today=process.env.PUBLISH_DATE||new Date().toISOString().slice(0,10);
   if (isPost(doc) && process.env.BUILD_ENV!=='staging' && String(doc.meta.published||'')>today) return false;
   return String(doc.meta.status||'draft').toLowerCase()==='published' && doc.meta.draft!==true;

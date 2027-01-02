@@ -3,6 +3,8 @@
 // Every photo needs a license that allows commercial use, since some guides carry
 // affiliate links. Each file is cropped to 1000 by 625 in public/brands/<key>.webp.
 const BY2 = ['CC BY 2.0', 'https://creativecommons.org/licenses/by/2.0/'];
+const BY3 = ['CC BY 3.0', 'https://creativecommons.org/licenses/by/3.0/'];
+const BY4 = ['CC BY 4.0', 'https://creativecommons.org/licenses/by/4.0/'];
 const SA2 = ['CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0/'];
 const SA3 = ['CC BY-SA 3.0', 'https://creativecommons.org/licenses/by-sa/3.0/'];
 const SA4 = ['CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0/'];
@@ -31,8 +33,30 @@ export const brands = {
   camelback: b('Camelback Mountain', 'https://www.phoenix.gov/parks/trails/locations/camelback-mountain', 'laszlo-photo', flickr('laszlo-photo/306728114'), BY2, 'looking out from the summit'),
   slide: b('Slide Rock State Park', 'https://azstateparks.com/slide-rock/', 'Coconino National Forest', flickr('coconinonationalforest/26150836039'), PD, 'in October 2017'),
   redrock: b('Red Rock State Park', 'https://azstateparks.com/red-rock/', 'wenzday01', flickr('42139271@N00/3108564776'), SA2, 'before the current closure'),
+  srp: b('Theodore Roosevelt Dam, which SRP operates', 'https://www.srpnet.com/', 'Nicholas Hartmann', commons('Roosevelt_Dam,_Arizona.jpg'), SA4),
+  aps: b('Palo Verde Generating Station, which APS operates', 'https://www.aps.com/', 'Cuhlik', commons('PaloVerdeNuclearGeneratingStation.jpg'), PD, 'seen from the air'),
+  maricopa: b('Maricopa County Courthouse', 'https://www.maricopa.gov/', 'Visitor7', commons('Maricopa_County_Courthouse-1.jpg'), SA3),
+  'az-capitol': b('Arizona State Capitol', 'https://az.gov/', 'Wars', commons('AZ_State_Capitol_Building_80635.JPG'), SA3),
+  waymo: b('Waymo', 'https://waymo.com/rides/phoenix/', 'Dllu', commons('Waymo_Jaguar_I-Pace_in_San_Francisco_2023_dllu.jpg'), BY4, 'in San Francisco in 2023'),
+  'old-town': b('Old Town Scottsdale', 'https://www.experiencescottsdale.com/', 'Dru Bloomfield', commons('Old_town_scottsdale_sign.jpg'), BY2, 'in August 2009'),
+  'valley-ho': b('Hotel Valley Ho', 'https://www.hotelvalleyho.com/', 'Binksternet', commons('HotelValleyHo-at-dawn.jpg'), SA3, 'in December 2009'),
+  'balloon-anthem': b('Anthem', 'https://www.anthemcouncil.com/', 'D Guisinger', commons('Hot_Air_Balloon_10_(2891968831).jpg'), BY2, 'with balloons in February 2005'),
+  'anthem-aerial': b('Anthem', 'https://www.anthemcouncil.com/', 'D Guisinger', commons('Hot_Air_Balloon_12_(2892811068).jpg'), BY2, 'from the air in February 2005'),
+  gilbert: b('Gilbert', 'https://www.gilbertaz.gov/', 'Cygnusloop99', commons('Gilbert_Watertower_-_NEC_-_2009-09-14.jpg'), SA3, 'water tower in September 2009'),
+  yuma: b('Yuma', 'https://www.visityuma.com/', 'Ken Lund', commons('Downtown_Yuma_Arizona_(3).jpg'), SA2, 'in February 2010'),
+  payson: b('Payson', 'https://adventurepayson.com/', 'Richard N Horne', commons('Green_Valley_Park,_Payson_Arizona.jpg'), SA4, 'at Green Valley Park in July 2020'),
+  'antelope-ladder': b('Lower Antelope Canyon', 'https://navajonationparks.org/guided-tour-operators/antelope-canyon-tour-operators/', 'Glysiak', commons('Antelope_Canyon_-_the_ladder.jpg'), SA3, 'in September 2011'),
+  'horseshoe-bend': b('Horseshoe Bend', 'https://www.nps.gov/glca/planyourvisit/horseshoe-bend.htm', 'National Park Service', commons('Glen_Canyon_National_Recreation_Area_P1013147.jpg'), PD),
   'salt-river': aerial('Salt River Fields', 'https://saltriverfields.com/'),
   montezuma: b('Montezuma Castle National Monument', 'https://www.nps.gov/moca/index.htm', 'Sharlot Hart, National Park Service', 'https://www.nps.gov/moca/index.htm', PD),
   chapel: b('Chapel of the Holy Cross', 'https://chapeloftheholycross.com/', 'Nheyob', commons('Chapel_of_the_Holy_Cross_(Sedona,_Arizona),_exterior_and_landscape.jpg'), SA3),
   shuttle: b('Sedona Shuttle', 'https://sedonashuttle.com/trailhead-shuttle', 'Giuseppe Milo', flickr('87690240@N03/25328917544'), BY2, 'stops near Cathedral Rock, shown here'),
+  'bark-scorpion': b('Arizona bark scorpion', 'https://azpoison.com/venom/scorpions', 'Gary M. Stolz, U.S. Fish and Wildlife Service', commons('Arizona_bark_scorpion_centruroides_sculpturatus.jpg'), PD),
+  'bark-scorpion-uv': b('Arizona bark scorpion', 'https://azpoison.com/venom/scorpions', 'Therringshaw', commons('Arizona_Bark_Scorpion_under_blacklight.jpg'), BY4, 'under a blacklight in June 2015'),
+  'tonto-bridge': b('Tonto Natural Bridge State Park', 'https://azstateparks.com/tonto/', 'Aznaturalist', commons('Tonto-Natural-Bridge_south-opening.jpg'), SA3, 'in September 2013, before the current closure'),
+  jerome: b('Jerome', 'https://azstateparks.com/jerome/', 'Mike McBey', commons('Jerome_Arizona_(27544564988).jpg'), BY2),
+  'casa-grande': b('Casa Grande Ruins National Monument', 'https://www.nps.gov/cagr/index.htm', 'Goldmoney10', commons('Casa_Grand_Ruins_14.jpg'), PD, 'in October 2024'),
+  'meteor-crater': b('Meteor Crater', 'https://meteorcrater.com/', 'dconvertini', commons('Barringer_Meteor_Crater,_Arizona,_USA_2024_11.jpg'), SA2, 'in May 2024'),
+  'petrified-forest': b('Petrified Forest National Park', 'https://www.nps.gov/pefo/index.htm', 'dconvertini', commons('Petrified_Forest_National_Park,_Blue_Mesa,_Arizona,_USA.jpg'), SA2, 'at Blue Mesa in May 2024'),
+  'arts-district': b('Scottsdale Arts District', 'https://www.experiencescottsdale.com/', "Bobak Ha'Eri", commons('20080409-ScottsdaleAZ-ArtsDistrict.jpg'), BY3, 'in Old Town in April 2008'),
 };
