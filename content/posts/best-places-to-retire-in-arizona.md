@@ -129,6 +129,8 @@ Arizona does not tax Social Security benefits. It does tax many other kinds of r
 
 The $2,500 limit and the military rule are in [state law](https://www.azleg.gov/ars/43/01022.htm). In general, pension income that is taxable on your federal return is taxable here too. Ask a tax professional about your own mix before you move.
 
+![State law lists Social Security and railroad retirement benefits as item 10](source:ret-law)
+
 ### What paperwork changes after a move?
 
 Plan for more than a new license. Wills, powers of attorney and health care papers from another state may need a review. Our guide to [choosing an estate planning attorney](/business-professionals/estate-planning-attorney-scottsdale/) lists what to ask.

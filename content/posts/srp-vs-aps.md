@@ -113,6 +113,8 @@ They are small per-kWh charges that APS lists apart from the energy price. They 
 
 APS raised its rates on January 1. State regulators had approved the change 3 to 2 on December 17. The company says the [average home bill rises about 9.65 percent](https://www.aps.com/en/Utility/Regulatory-and-Legal/Rate-case). It puts the increase below $14 a month for a typical home that uses 1,000 kWh.
 
+![APS says the average home bill rises about 9.65 percent from January 1, 2027](source:aps-rate)
+
 The base energy price rose faster on the fixed plan. The small tier went up 8.9 percent. The medium tier rose 12.7 percent and the large tier 12.1 percent. Your total depends on your plan, your use and the adjustments.
 
 Two more changes could affect you:

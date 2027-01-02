@@ -3,6 +3,7 @@
 import { Marked } from 'marked';
 import { readDocuments, slugOf, isPublished, isPost } from '../../scripts/lib/content.mjs';
 import { brands } from './brands.mjs';
+import { sources } from './sources.mjs';
 import affiliate from '../../data/affiliate.json' with { type: 'json' };
 
 const all = await readDocuments();
@@ -32,6 +33,12 @@ const md = new Marked({
       return `<a href="${esc(href)}"${rel}>${this.parser.parseInline(tokens)}</a>`;
     },
     image({ href, text }) {
+      if (href.startsWith('source:')) {
+        const src = sources[href.slice(7)];
+        if (!src) throw new Error(`Guide image ${href} is not in src/data/sources.mjs`);
+        const day = new Date(`${src.taken}T00:00:00Z`).toLocaleDateString('en-US', { dateStyle: 'long', timeZone: 'UTC' });
+        return `<figure class="source-shot"><img src="/sources/${href.slice(7)}.webp" alt="${esc(text)}" width="${src.width}" height="${src.height}" loading="lazy" decoding="async"><figcaption>Screenshot of <a href="${esc(src.url)}">${esc(src.name)}</a>, taken ${day}.${src.note ? ` ${esc(src.note)}` : ''}</figcaption></figure>`;
+      }
       const shot = brands[href.replace('brand:', '')];
       if (!href.startsWith('brand:') || !shot) throw new Error(`Guide image ${href} is not in src/data/brands.mjs`);
       const [license, terms] = shot.license;

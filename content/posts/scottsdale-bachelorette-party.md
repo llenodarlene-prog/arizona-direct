@@ -71,6 +71,8 @@ The worked example of [what a Scottsdale hotel really costs](/places/where-to-st
 
 You can rent a house as a place to sleep, with no more than six adults. You cannot use it as a party venue. [Scottsdale's guide for visitors](https://scottsdaleaz.gov/docs/default-source/scottsdaleaz/codes---ordinances/str/good-neighbor-guide---visitors.pdf?sfvrsn=5e7b2d96_2) sets the limit at six adults and their dependent children.
 
+![Scottsdale's visitor guide limits a rental to six adults and their dependent children](source:str-limit)
+
 The same guide says rentals cannot host large parties, weddings or corporate events. An [older city guide from May 2023](https://ww2.scottsdaleaz.gov/Assets/ScottsdaleAZ/Codes+and+Ordinances/short-term-rental-guide.pdf) is blunter. It says you cannot rent a home only for a bachelor or bachelorette party.
 
 Many party guides still split a big house ten ways. That math does not fit the city's limit. WePartyNow lists villas at $600 to $1,000 a night, or $60 to $100 each for ten. With six adults, the same house costs $100 to $167 each.

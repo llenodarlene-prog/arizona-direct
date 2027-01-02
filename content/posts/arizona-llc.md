@@ -86,6 +86,8 @@ The [formation law](https://www.azleg.gov/ars/29/03201.htm) lists the details. H
 - Whether members or managers run the company.
 - The names and addresses of the people the law asks you to list.
 
+![State law lists the details that Articles of Organization must include](source:llc-form)
+
 For a member-managed LLC, you list every member. For a manager-managed LLC, you list each manager and any member who owns 20 percent or more.
 
 ### What can you call the company?

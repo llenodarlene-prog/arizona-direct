@@ -44,6 +44,8 @@ Each half of that bill would be about $1,167. The result is roughly 0.58 percent
 
 Full cash value is close to what the county thinks the home would sell for. Limited property value is the lower number that most owners pay tax on. It [rises 5 percent a year](https://www.azleg.gov/ars/42/13301.htm) and can never pass the full cash value.
 
+![State law sets the limited property value at last year's value plus five percent](source:limited-value)
+
 The gap can be wide on a home that gained value quickly. That is why a tax estimate based on the sale price is often too high.
 
 ### Does every home use the 10 percent ratio?

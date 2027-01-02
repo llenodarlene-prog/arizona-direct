@@ -101,6 +101,8 @@ Keep a second option ready for an early flight. Check the Waymo price and wait a
 
 The app shows your price before you book. Waymo does not publish a Phoenix rate, so treat any "average fare" you read with care. Its [pricing page](https://support.google.com/waymo/answer/9059184?hl=en) says the price depends on a minimum charge, distance, time and demand.
 
+![Waymo says each price depends on a minimum charge, distance and time](source:waymo-price)
+
 Some parts of the price are worth knowing:
 
 - **Detours:** if the car takes an unexpected route, your price stays the same.

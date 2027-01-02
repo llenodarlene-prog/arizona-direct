@@ -100,6 +100,8 @@ Our [Scottsdale cost of living breakdown](/places/cost-of-living-in-scottsdale/)
 
 Two large companies split the Valley, and the address decides which one you get. [Maricopa County says](https://www.maricopa.gov/1869/Electrical-Sewer-and-Water-Service) service comes from SRP or APS, depending on location. You cannot pick between them.
 
+![Maricopa County says SRP or APS provides electricity, depending on location](source:county-power)
+
 This table shows what the cities' own pages name:
 
 | Suburb | Power company named by the city |
