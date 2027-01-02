@@ -6,6 +6,7 @@ description: Compare the cost of living in Arizona vs California with one househ
 slug: places/arizona-vs-california-cost-of-living
 category: places
 status: published
+review_pending: true
 author: Darlene Aberin
 published: 2027-03-04
 reviewed: 2027-01-01

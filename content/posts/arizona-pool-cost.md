@@ -6,6 +6,7 @@ description: See what a pool costs in Arizona over ten years, from the build pri
 slug: home-living/arizona-pool-cost
 category: home-living
 status: published
+review_pending: true
 author: Darlene Aberin
 published: 2027-03-18
 reviewed: 2027-01-01

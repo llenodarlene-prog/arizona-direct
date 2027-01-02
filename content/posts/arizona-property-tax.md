@@ -6,6 +6,7 @@ description: Follow one Arizona property tax bill from value to total using real
 slug: real-estate/arizona-property-tax
 category: real-estate
 status: published
+review_pending: true
 author: Darlene Aberin
 published: 2027-01-21
 reviewed: 2027-01-01

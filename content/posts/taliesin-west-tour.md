@@ -6,6 +6,7 @@ description: Compare every Taliesin West tour for 2027 by price, length, walking
 slug: things-to-do/taliesin-west-tour
 category: things-to-do
 status: published
+review_pending: true
 author: Darlene Aberin
 published: 2027-02-11
 reviewed: 2027-01-01

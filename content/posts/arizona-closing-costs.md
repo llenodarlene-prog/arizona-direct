@@ -6,6 +6,7 @@ description: See who pays which closing costs in Arizona, with a buyer's cash ex
 slug: real-estate/arizona-closing-costs
 category: real-estate
 status: published
+review_pending: true
 author: Darlene Aberin
 published: 2027-03-16
 reviewed: 2027-01-01

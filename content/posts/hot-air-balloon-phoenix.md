@@ -6,6 +6,7 @@ description: A hot air balloon in Phoenix runs about $159 to $325 a person on pu
 slug: things-to-do/hot-air-balloon-phoenix
 category: things-to-do
 status: published
+review_pending: true
 author: Darlene Aberin
 published: 2027-02-16
 reviewed: 2027-01-01

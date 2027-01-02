@@ -6,6 +6,7 @@ description: Waymo in Phoenix covers Scottsdale and Sky Harbor, day and night. C
 slug: local-services/waymo-phoenix
 category: local-services
 status: published
+review_pending: true
 author: Darlene Aberin
 published: 2027-02-02
 reviewed: 2027-01-01
